@@ -1,0 +1,27 @@
+{
+  "name": "sifirlama-asistani",
+  "version": "1.0.0",
+  "description": "MPT-76 ve Piyade Tüfekleri için Nişangah Sıfırlama Asistanı",
+  "main": "index.html",
+  "scripts": {
+    "android": "npx cap open android",
+    "sync": "npx cap sync",
+    "build-apk": "cd android && ./gradlew assembleDebug",
+    "build-release": "cd android && ./gradlew assembleRelease"
+  },
+  "keywords": [
+    "mpt76",
+    "sifirlama",
+    "nisangah",
+    "silah"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@capacitor/android": "^5.5.1",
+    "@capacitor/core": "^5.5.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^5.5.1"
+  }
+}

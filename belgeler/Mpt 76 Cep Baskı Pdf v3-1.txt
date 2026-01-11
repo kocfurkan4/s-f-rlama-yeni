@@ -1,0 +1,1718 @@
+﻿İçindekiler
+3 MPT-76 MİLLÎ PİYADE TÜFEĞİ
+4 Teknik Özellikler
+6 Temel Özellikler
+
+7 MPT-76 MİLLÎ PİYADE TÜFEĞİ
+8 GÜVENLİK KURALLARI
+9 SİLAHIN ANA PARÇALARI (MONTAJ GRUPLARI)
+
+11 SİLAHIN KULLANICI SEVİYESİNDE SÖKÜLMESİ
+12 Şarjörün Çıkarılması
+13 Askı Kayışının Çıkarılması
+14 Alt Gövde - Dipçik Komplesi ile Üst Gövde - Namlu Komplesinin 
+
+Birbirinden Ayrılması
+16 1
+
+Mekanizma ve Kurma Kolunun Çıkarılması
+18 El Kundağının Çıkarılması
+19 Tapa, Gaz Pistonu ve Gaz Piston Milinin Çıkarılması
+20 Tamponun Çıkarılması
+21 İrca Yayının Çıkarılması
+
+22 SİLAHIN KULLANICI SEVİYESİNDE TAKILMASI
+23 KASATURANIN SİLAHA TAKILMASI
+24 KASATURANIN SİLAHTAN ÇIKARILMASI
+25 KASATURANIN MAKAS OLARAK KULLANILMASI
+26 SİLAHIN ASKI KAYIŞI İLE KULLANIMI
+29 SİLAH EMNİYETİ VE ATEŞ ETME
+29 Silahı Emniyete Alma
+30 Silahla Ateş Etme
+
+1
+
+
+
+32 SİLAHIN DOLDURULMASI
+
+34 MEKANİZMANIN EL İLE AYAKLATILMASI
+
+36 SİLAHIN SESSİZ KURULMASI
+
+37 SİLANIN BOŞALTILMASI
+
+37 SİLAHIN BAKIMI
+38 Silah Temizleme Kiti
+43 Günlük Bakım
+43 Haftalık Bakım
+44 Atış Öncesi Bakım
+44 Atış Sonrası Bakım
+47 Koruyucu Bakım
+48 Silahın Farklı İklim Şartlarında Bakımı
+53 Muayene
+53 Silahın Yağlanması
+57 NİŞANGÂH AYARLAMALARI
+57 Mesafe Ayarı
+57 Aletli Kaba Sıfırlama
+58 Sıfırlama
+62 Sıfırlama Tablosu (Mekanik Nişangâh)
+62 25 Metre Sıfırlama Atışı için Örnek
+65 100 Metre Sıfırlama Atışı için Örnek
+68 NİŞAN ALMA
+70 25 METRE HEDEF KAĞIDINDA NİŞANGÂHIN KONUMU
+71 MUHAREBE NİŞANGÂHI MUKAYESE CETVELİ
+72 MEKANİK NİŞANGÂH RÜZGAR DÜZELTME CETVELİ
+74 TUTUKLUKLAR VE GİDERİLMESİ
+78 ARIZA SINIFLARI
+
+2
+
+
+
+MPT-76 Millî Piyade Tüfeği
+
+3
+
+Resim-1 MPT-76 Millî Piyade Tüfeği (Aksesuarsız)
+
+MPT-76 Millî Piyade Tüfeği; Türk Silahlı Kuvvetlerinin piyade tüfeği ihtiyacının 
+karşılanması amacıyla üretilmiştir. Mevcut son nesil piyade tüfeklerinin en 
+iyi özellikleri tek bir tüfekte toplanarak tamamen özgün yerli bir piyade 
+tüfeği tasarlanmıştır.
+
+3
+
+
+
+Teknik Özellikler
+ÇALIŞMA SİSTEMİ Kısa çarpmalı, gaz piston hareketli, döner başlı kilitlemeli
+ÇAP 7,62 mm X 51 NATO
+NAMLU UZUNLUĞU 406 mm
+SİLAH UZUNLUĞU (DİPÇİK AÇIK) 1000 mm
+SİLAH UZUNLUĞU (DİPÇİK KAPALI) 900 mm
+KASATURALI SİLAH UZUNLUĞU (DİPÇİK AÇIK) 1045 mm
+SİLAH AĞIRLIĞI (ŞARJÖRSÜZ) 4200 g
+ATIŞ MODU Tek / Seri
+DAĞILIM 100 m‘de 4 MOA (12 cm)
+YİV / SET 6
+ATIŞ SÜRATİ 700 Atım / Dakika
+İLK HIZ 800 m / s
+ETKİLİ MENZİL 600 m
+AZAMİ MENZİL 3800 m
+TETİK KUVVETİ 20 / 30 Newton
+ŞARJÖR KAPASİTESİ 20
+DİPÇİK Ayarlanabilir (teleskobik), 100 mm, 12 kademe
+NAMLU ÖMRÜ 12000 atım
+
+4
+
+
+
+5
+
+5
+
+
+
+Temel Özellikler
+•	 Sağ ve sol el ile kullanım için özgün tasarım (şarjör mandalı, emniyet 
+
+mandalı ve kurma kolu).
+•	 Yatar-kalkar sabit bir mekanik nişangâh sistemi.
+•	 Tek ve seri ateşleme modu.
+•	 Kullanım ve taşıma kolaylığı sağlayan ergonomik yapı.
+•	 Kısa çarpmalı, gaz piston hareketli, döner başlı kilitlemeli çalışma sistemi.
+•	 Aşırı ısınmayı ve kirlenmeyi önleyici tasarım.
+•	 Yaysız ve segmansız piston sistemi.
+•	 Serbest salınımlı namlu sistemi.
+•	 Soğuk dövme modu ile üretilmiş namlu.
+•	 Modüler monte tertibatı.
+•	 Bombaatar ve otomatik pompalı tüfek arayüzleri.
+•	 20 fişek kapasiteli yüksek darbe dayanımlı kompozit şarjör.
+•	 Her şarjör bitiminde silahın tekrar kurulmasını gerektirmeyen, çabuk atış 
+
+imkanı sağlayan tasarım sistemi.
+•	 12 noktadan kilitlemeli özgün ayarlanabilir (teleskobik) dipçik sistemi.
+
+6
+
+
+
+Uyarılar
+•	 Silahı dikkatli bir şekilde taşıyın.
+•	 Kitapçığı inceledikten, açıklamaları tam olarak anladıktan sonra, mekanik 
+
+ve nişancılık eğitimini almaya müteakip silahı kullanın.
+•	 Silahın boş veya emniyette olduğundan emin olun.
+•	 Atış esnasında fişeğin atım yatağında kilitlendiğinden emin olun.
+•	 Ateşleme esnasında ellerinizin veya parmaklarınızın namlunun ağzında 
+
+olmadığından emin olun. 7
+
+Silahı her zaman emniyetli bir yere doğru tutun!
+Silahla şaka yapmayın!
+
+7
+
+
+
+Güvenlik Kuralları
+•	 Silahı kullanmadan veya temizlemeden önce;
+
+Mekanizmanın kilitli olduğundan,
+Atım yatağının boş olduğundan,
+Namlu içinin boş olduğundan emin olun.
+
+•	 Silahı asla bir dost unsura doğru tutmayın.
+•	 Silahı muhafaza ederken, çevresinde mühimmat bırakmayın.
+•	 Silahı doldurma, boşaltma ve tutuş sırasında parmaklarınızı tetikten 
+
+uzakta tutun.
+•	 Silahı sökerken, temizlerken ve takarken asla zorlamayın.
+•	 Atış esnasında oluşacak yüksek sesten dolayı kulaklarınıza koruyucu önlem alın.
+•	 Atış esnasında namlu ağzında herhangi bir engel olmadığından emin olun.
+•	 Hasar görmemiş 7,62 mm X 51 NATO fişek kullanın.
+•	 Yan yana atış durumlarında yandaki silahtan çıkan boş kovanların atıcılara 
+
+zarar vermemesi için atış yapanlar arasında uygun mesafe olmasına 
+dikkat edin.
+
+•	 Mekanizma ayaklama konumunda iken parmaklarınızı boş kovan 
+penceresinden uzak tutun.
+
+8
+
+
+
+Silahın Ana Parçaları (Montaj Grupları)
+Ana Kompleler & Aksesuarlar
+
+7 13
+8
+
+5
+
+1
+2
+
+4
+
+10
+9
+
+11
+16
+
+3
+14
+
+6 15
+
+12
+9
+
+Resim-2 Silahın Ana Parçaları (Montaj Grupları)
+
+9
+
+
+
+Ana Kompleler Aksesuarlar
+
+1. Üst Gövde - Namlu Komplesi 9.   Askı Kayışı Komplesi
+
+2. Mekanizma Komplesi 10. El Destek Parçası Komplesi
+
+3. Alt Gövde - Dipçik Komplesi 11. Çatal Ayaklı El Tutamağı Komplesi
+
+4. El Kundağı Komplesi 12. Kasatura Komplesi
+
+5. Kurma Kolu Komplesi 13. Taşıma Kolu Komplesi
+
+6. Şarjör Komplesi 14. Manevra Cihazı Komplesi
+
+7. Gez Komplesi 15. Manevra Şarjörü Komplesi
+
+8. Arpacık Komplesi 16. Temizlik Kiti Komplesi
+
+10
+
+
+
+Silahın Kullanıcı Seviyesinde Sökülmesi
+1. Şarjör
+
+2. Askı Kayışı
+
+4. Üst Gövde-Namlu
+3. Alt Gövde-Dipçik
+
+11
+
+7. El Kundağı
+
+5. Mekanizma 6. Kurma Kolu
+
+8. Tapa 9. Gaz Pistonu 10. Gaz Piston Mili 11. Tampon 12. İrca Yayı
+
+Resim-3 Silahın Kullanıcı Seviyesinde Sökülmesi
+
+11
+
+
+
+1. Şarjörün Çıkarılması
+Sağ veya sol şarjör mandallarından birine basın (Resim-4, a). Şarjörü el ile 
+tutarak silahtan çıkarın (Resim-4, b).
+
+a. Şarjör mandalına basılması b. Şarjörün çıkarılması
+
+Resim-4 Şarjörün Çıkarılması
+
+12
+
+
+
+1. Şarjörün Çıkarılması 2. Askı Kayışının Çıkarılması
+Askı kayışı üzerindeki askı kayışı kilidini, kilit üzerindeki butona basarak 
+silahtan çıkarın (Resim-5, a ). El kundağı yan rayındaki ray bağlantı parçasına 
+sabitlenen askı kayışı kilidini, üzerindeki butona basarak silahtan çıkarın 
+(Resim-5, b).
+
+a. Askı kayışının silahtan çıkarılması b. Askı kayışının silahtan çıkarılması
+
+Kilitleme Kilitleme
+Butonu Butonu
+
+13
+
+Resim-5 Askı Kayışının Silahtan Çıkarılması
+
+13
+
+
+
+3. Alt Gövde - Dipçik Komplesi ile Üst Gövde - 
+Namlu Komplesinin Birbirinden Ayrılması
+El destek parçasını, üzerindeki kilit parçasına basarak ok yönünde itin (Resim-6, 
+a ve b). Üst gövde ile alt gövdeyi birbirine sabitleyen, arka bağlantı pimi ile 
+ön bağlantı pimlerini ok yönünde itin (Resim-6, c). Silahın diğer yüzünden 
+arka bağlantı pimi ile ön bağlantı pimlerini kendini durduruncaya kadar çekin 
+(Resim-6, d). Alt gövde-dipçik komplesi ile üst gövde namlu komplesini 
+birbirinden ayırın (Resim-6, e).
+
+a. Kilitleme parçasına basılması b. El destek parçasının itilmesi
+
+14
+
+
+
+c. Ön ve arka bağlantı pimlerinin itilmesi d. Ön ve arka bağlantı pimlerinin durana 
+kadar çekilmesi
+
+15
+e. Alt gövde ile üst gövdenin birbirinden ayrılması
+
+Resim-6 Alt Gövde-Dipçik Komplesi ile Üst Gövde-Namlu Komplesinin 
+Birbirinden Ayrılması
+
+15
+
+
+
+4. Mekanizma ve Kurma Kolunun Çıkarılması
+Üst gövde namlu komplesi içinde kalan mekanizma komplesi çıkana kadar, 
+kurma kolu komplesini, kurma kolu kilit mandalına basarak geriye doğru 
+çekin (Resim-7, a). Mekanizmayı elle tutarak çıkarın (Resim-7, b). Kurma 
+kolu tırnağı ile gövdedeki tırnak yatağı hizalanıncaya kadar kurma kolunu 
+çekin ve kurma kolunu aşağıya doğru çekerek çıkarın (Resim-7, c ve d).
+
+a. Kurma kolunun kilit mandalına b. Mekanizmanın çıkarılması
+    basılarak geri çekilmesi
+
+Kilit Mandalı
+
+16
+
+
+
+c. Kurma kolunun çekilmesi
+
+Üst Gövdedeki 
+Kurma Kolu  
+Tırnak Yatağı
+
+d. Kurma kolunun çıkarılması
+17
+
+Resim-7 Mekanizma ve Kurma Kolunun Çıkarılması
+
+El kundağı, tapa, gaz pistonu, gaz piston mili, tampon 
+ve irca yayının sökümü sadece atış sonrası temizleme 
+amacıyla yapılacaktır !
+
+17
+
+
+
+5. El Kundağının Çıkarılması
+Arpacık hamilini arpacık kilidini yukarı çekerek ok yönünde yatırın (Resim-8, a). 
+El kundağı bağlama vidasını sökün (Resim-8, b). El kundağını öne doğru 
+hareket ettirerek çıkarın (Resim-8, c).
+
+a. Arpacık hamilinin yatırılması b. El kundağı bağlama vidasının sökülmesi
+
+Arpacık Kilidi El Kundağı Bağlama Vidası
+c. El kundağının çıkarılması
+
+Resim-8 El Kundağının Çıkarılması
+
+18
+
+
+
+6. Tapa, Gaz Pistonu ve Gaz Piston Milinin Çıkarılması
+Arpacık hamilini, arpacık kilidini yukarı çekerek ok yönünde kaldırın 
+(Resim-9, a). Tapayı Allen Anahtar ile sökün (Resim-9, b). Gaz pistonu ve 
+gaz piston milini öne doğru çekerek çıkartın (Resim-9, c).
+
+a. Arpacık hamilinin kaldırılması b. Tapanın sökülmesi
+
+19
+
+c. Gaz pistonu ve gaz piston milinin çıkarılması
+Tapa
+
+Gaz Piston Mili
+Gaz Pistonu
+
+Resim-9 Tapa, Gaz Pistonu ve Gaz Piston Milinin Çıkarılması
+
+19
+
+
+
+7. Tamponun Çıkarılması
+Tampon durdurucu pimine ok yönünde basın (Resim-10, a). Pime 
+basılmasıyla tampon ve irca yayı, yay kuvvetinin etkisiyle öne doğru 
+geldikten sonra tamponu çıkarın (Resim-10, b).
+
+a. Tampon durdurucu pimine basılması b. Tamponun çıkarılması
+Tampon
+
+Tampon 
+Durdurucu 
+
+Pimi
+
+Resim-10 Tamponun Çıkarılması
+
+Tampon komplesi irca yayından dolayı oldukça büyük 
+yay basıncına maruzdur. Tamponu ve irca yayını 
+dikkatli ve yavaşça çıkarın !
+
+20
+
+
+
+8. İrca Yayının Çıkarılması
+Tamponun çıkarılması ile irca yayı dipçik içerisinde serbest kalır. İrca yayını 
+çekerek çıkarın (Resim-11, a ve b).
+
+a. İrca yayının çekilmesi b. İrca yayının çıkarılması
+İrca Yayı
+
+21
+
+Resim-11 İrca Yayının Çıkarılması
+
+İrca yayını çıkartırken tampon durdurucu piminin irca 
+yayı ile temasını engellemek için irca yayını yukarıya 
+doğru (ok yönünde) çekerek çıkarın !
+
+21
+
+
+
+Silahın Kullanıcı Seviyesinde Takılması
+Silah, en son sökülen parça ilk önce takılmak suretiyle, sökme işleminin 
+tersi uygulanarak takılır.
+
+İrca yayı ve tampon takılmadan silah asla toplanmayacaktır. Aksi takdirde silah 
+sökülemez hale gelir ve silahı birlik bakım kademesine ve/veya fabrikaya sevk etmek 
+gerekir.
+
+Silah her sökme-takma işleminden sonra aşağıda belirtilen şekilde işlerlik testine 
+tabi tutulacaktır.
+•	 Şarjörü çıkar.
+•	 Emniyet mandalını T (tek atış) konumuna getir.
+•	 Kurma kolunu çek ve atım yatağının boş olduğunu kontrol et.
+•	 Kurma kolunu bırak.
+•	 Tetik düşür.
+•	 Kurma kolunu çek ve bırak.
+•	 Emniyet mandalını “E”(emniyet) konumuna getir.
+•	 Şarjörü tak.
+
+Silahı sökerken, temizlerken ve takarken asla zorlamayın!
+
+Tapayı takarken, atış sonrasında tapanın gevşememesi için tapayı kuvvetli bir şekilde 
+sıkın!
+
+El kundağını takarken el kundağı bağlama vidasını aşırı kuvvet uygulamadan sıkın!
+
+22
+
+
+
+Kasaturanın Silaha Takılması
+Kasatura bıçak komplesi üzerinde bulunan kasatura bıçak hamilini, alev 
+gizleyenden geçirin (Resim-12, a). Kasaturanın arkasında bulunan kasatura 
+kilit parçasını gaz piston hamilindeki kasatura kilitleme arayüzüne iterek 
+takın (Resim-12, b).
+
+a. Kasatura bıçak hamilinin alev gizleyenden geçirilmesi
+
+Kasatura Bıçak Hamili Kasatura 
+Kilitleme 
+Arayüzü 23
+
+Kasatura Kilit 
+Mandalları
+
+b. Kasaturanın kasatura kilitleme arayüzüne takılması
+
+Resim-12 Kasaturanın Silaha Takılması
+
+23
+
+
+
+Kasaturanın Silahtan Çıkarılması
+Sağ ve sol kasatura kilit mandallarına basarak kasaturayı sürükleyerek 
+silahtan (alev gizleyene doğru) çıkarın (Resim-13, a ve b).
+
+a. Kasatura kilit mandallarına basılması b. Kasaturanın silahtan çıkarılması 
+
+Resim-13 Kasaturanın Silahtan Çıkarılması
+
+24
+
+
+
+Kasaturanın Makas Olarak Kullanılması
+Kasatura bıçak komplesinde bulunan pim yuvasını, kın komplesi üzerinde 
+bulunan faturalı pime takın (Resim-14, a). Kasatura kınını ve kasaturayı ok 
+yönünde kapatıp açarak makas olarak kullanın (Resim-14, b).
+
+a. Pim yuvasının faturalı pime takılması b. Kasaturanın makas olarak kullanılması
+
+Kesme Bölgesi
+
+Makas Pimi
+
+25
+
+Resim-14 Kasaturanın Makas Olarak Kullanılması
+
+25
+
+
+
+Silahın Askı Kayışı ile Kullanımı
+Askı kayışının uzunluğu kullanıcıya uyacak şekilde kayış tokalarından ayarlanabilir. 
+Silahı atışa hazır durumda taşımak için, kayışın 1 numaralı kısmı atıcının 
+arkasından geçmeli, 2 numaralı kısmı da göğüsünün üstünde bulunmalıdır.
+
+1 numaralı kısım
+
+Kayış tokası
+2 numaralı kısım
+
+Kilit
+
+Kayış tokası
+
+a. Askı kayışının kullanıcıya göre ayarlanması
+
+26
+
+
+
+Kilide basılması
+
+b. Kilit parçasına basılarak atış pozisyonunda taşımanın elde edilmesi 27
+
+c. Çapraz taşıma pozisyonu d. Çapraz taşıma pozisyonu
+
+27
+
+
+
+f. Çift omuz sırtta taşıma pozisyonu
+
+e. Omuzdan askı taşıma 
+pozisyonu g. Elde taşıma pozisyonu
+
+28
+
+
+
+Silah Emniyeti ve Ateş Etme
+Silahı Emniyete Alma
+Alt gövdenin her iki tarafında da bulunan emniyet mandalı “E” (emniyet) 
+konumuna getirilir. Bu durumda tetik tertibatı kilitlenmiş olur. Silahı 
+emniyete almak için silahın kurulu olması gerekmektedir.
+
+29
+
+Resim-15 Emniyet Mandalının “E” Konumuna Getirilmesi
+
+29
+
+
+
+Silahla Ateş Etme
+
+a. Tek Atış
+Emniyet mandalı “T” (tek atış) konumuna 
+getirilir. Bu durumda tetiğe her dokunuşta 
+silah tek fişek atar.
+
+Resim-16 Emniyet Mandalının “T” Konumuna Getirilmesi
+
+b. Seri Atış
+Emniyet mandalı “S” (seri atış) konumuna 
+getirilir. Bu durumda tetiğe her dokunuşta 
+silah birden fazla fişek atar.
+
+Resim-17 Emniyet Mandalının “S” Konumuna Getirilmesi
+
+30
+
+
+
+Silahın Doldurulması
+Silah şarjörsüz ve mekanizma ileri pozisyonda kilitli konumdadır.
+•	 Emniyet mandalını, “E” (emniyet) konumuna getirin. Eğer silah emniyet 
+
+konumuna gelmiyor ise silahı kurun ve emniyete alın.
+•	 Şarjör yuvasına dolu şarjörü yerleştirin (Resim-18, a).
+•	 Kurma kolunu tam olarak geriye doğru çekin ve bırakın (Resim-18, b).
+•	 Silah şu an doludur. Silahın “Emniyet” pozisyonunu kontrol edin.
+
+a. Dolu şarjörün silaha takılması b. Kurma kolunun çekilip bırakılması 31
+
+Şarjör 
+Yuvası
+
+Resim-18 Silahın Doldurulması
+
+31
+
+
+
+Silahın Tekrar Doldurulması
+Dolu şarjördeki fişeklerin bitmesi ile mekanizma ayaklama konumuna 
+geçer (Resim-19, a ve b).
+•	 Emniyet mandalını, “E” (emniyet) konumuna getirin.
+•	 Sağ veya sol tarafta bulunan şarjör mandallarından birine basarak boş 
+
+şarjörü şarjör yuvasından çıkarın (Resim-19, c).
+•	 Şarjör yuvasına dolu şarjörü yerleştirin (Resim-19, d).
+•	 Mekanizmayı serbest bırakmak ve fişeğin atım yatağına sürülmesini 
+
+sağlamak için mekanizma ayaklama mandalına basın veya kurma kolunu 
+biraz geri çekip bırakın (Resim-19, e).
+
+•	 Silah şu an doludur. Silahın “Emniyet” pozisyonunu kontrol edin.
+
+32
+
+
+
+a. Mekanizmanın ayaklanmış konumu b. Mekanizmanın ayaklanmış konumu
+ (ayaklama mandalı dışta)  (mekanizma geride)
+
+Mekanizma 
+Geride
+
+Ayaklama 
+Mandalı 
+
+Dışta
+33
+
+c. Boş şarjörün çıkarılması d. Dolu şarjörün silaha takılması
+
+33
+
+
+
+e. Ayaklama mandalına basılması
+
+Resim-19 Silahın Tekrar Doldurulması
+
+Mekanizmanın El ile Ayaklatılması
+El ile silahı ayaklama konumuna getirmek için;
+•	 Emniyet mandalını, “E” (emniyet) konumuna getirin.
+•	 Kurma kolunu tam olarak geriye çekin ve çekili konumda tutun. 
+•	 Mekanizmayı kilitlemek (geride tutmak) için mekanizma ayaklama 
+
+mandalını dışa doğru çekin (Resim-20, a).
+•	 Kurma kolunu iterek yuvasına kilitleyin (Resim-20, b).
+•	 Silah ayaklama konumundadır. (Mekanizma grubu geridedir).
+
+34
+
+
+
+a. Kurma kolunun çekilerek ayaklama b. Kurma kolunun ileriye doğru itilmesi ve 
+mandalının dışa doğru çekilmesi yuvasına kilitlenmesi
+
+35
+
+Resim-20 Mekanizmanın El ile Ayaklatılması
+
+Mekanizma ayaklama konumunda iken parmaklarınızı 
+boş kovan penceresinden uzak tutun !
+
+35
+
+
+
+Silahın Sessiz Kurulması
+Silahı sessiz bir şekilde doldurmak için kurma kolunu yavaşça (ses 
+yapmadan) çekip bırakın (Resim-21, a). Sessiz kurmaya kademeli bir şekilde 
+ok yönünde basarak fişeğin atım yatağına tam olarak oturmasını sağlayın 
+(Resim-21, b).
+
+a. Kurma kolunun çekilip bırakılması b. Sessiz kurmaya basılması
+
+Sesiz 
+Kurma
+
+Resim-21 Silahın sesiz kurulması
+
+36
+
+
+
+Silahın Boşaltılması
+Şarjörün Çıkarılması: Silahın sağ ve sol tarafında bulunan şarjör 
+mandalından birine basarak şarjörü çıkarın.
+Atım Yatağı Kontrolü: Boş kovan atacak penceresini yere doğru çevirin, 
+atım yatağının boşalmasını sağlamak için kurma kolunu geriye doğru 
+çekin ve bırakın. Kurma kolunu tekrar geri çekerek boş kovan atacak 
+penceresinden atım yatağını görün ve atım yatağında fişek veya boş kovan 
+olup olmadığını kontrol edin.
+Emniyet: Emniyet mandalını “emniyet” pozisyonuna getirin. Silah şu an 37
+boştur.
+
+Silahın Bakımı
+Silahın bakımı, sistemin en üst çalışma durumunda olmasını sağlamak için 
+yapılır. Bakım, inceleme, tamir, temizleme ve yağlamayı içerir. İnceleme 
+ile tamir, temizleme veya yağlama ihtiyacı ortaya çıkarılır.
+
+37
+
+
+
+Silah Temizleme Kiti
+
+1
+
+12
+
+2 3 8 9 10 11
+
+4 5 6 7 15 13
+
+16
+
+14
+
+17
+
+Resim-22 Temizlik Kiti Parçaları
+
+38
+
+
+
+1.	 Harbi Çubuğu: Harbi çubuğu sap kısmı ve 5 adet parçadan 
+oluşmaktadır. Parçalar birbirine vidalanmak suretiyle harbi boyu 
+istenen uzunluğa getirilebilmektedir. Harbi çubuğuna bronz fırça, 
+pamuklu fırça, plastik fırça, temizlik fırçaları, hazne fırçası ve piston 
+fırçası vidalanarak silahın temizliği yapılabilmektedir. Ayrıca harbi 
+çubuğunun uç kısmına, harbi başlığı vidalanıp, harbi başlığına harbi 
+bezi takılarak namlu içi temizlenmektedir.
+
+2.	 Temizlik Fırçası Kalın (Çelik Tel): Parçalı harbi çubuğunun uç 
+kısmına vidalanmak suretiyle kullanılmaktadır. Atış sonrası oluşan 
+barut artıkları, barut külleri, karbon ve metal kirlerinin temizlenmesi 39
+için kullanılmaktadır.
+
+3.	 Temizlik Fırçası İnce (Çelik Tel): Parçalı harbi çubuğunun uç 
+kısmına vidalanmak suretiyle kullanılmaktadır. Atış sonrası oluşan 
+barut artıkları, barut külleri, karbon ve metal kirlerinin temizlenmesi 
+için kullanılmaktadır.
+
+4.	 Temizlik Fırçası Kalın (Plastik): Parçalı harbi çubuğunun uç kısmına 
+vidalanmak suretiyle kullanılmaktadır. Atış sonrası oluşan barut artıkları, 
+barut külleri, karbon ve metal kirlerinin temizlenmesi için kullanılmaktadır.
+
+39
+
+
+
+5.	 Temizlik Fırçası İnce (Plastik): Parçalı harbi çubuğunun uç kısmına 
+vidalanmak suretiyle kullanılmaktadır. Atış sonrası oluşan barut artıkları, 
+barut külleri, karbon ve metal kirlerinin temizlenmesi için kullanılmaktadır.
+
+6.	 Hazne Fırçası: Parçalı harbi çubuğunun uç kısmına vidalanmak 
+suretiyle kullanılmaktadır. Atım yatağı içerisinde atış sonrası oluşan 
+barut artıkları, barut külleri, karbon ve metal kirlerinin temizlenmesi 
+için kullanılmaktadır.
+
+7.	 Piston Fırçası: Parçalı harbi çubuğunun uç kısmına vidalanmak suretiyle 
+kullanılmaktadır. Gaz piston hamili içerisinde atış sonrası oluşan barut 
+artıkları, barut külleri, karbon ve metal kirlerinin temizlenmesi için 
+kullanılmaktadır.
+
+8.	 Bronz Fırça: Parçalı harbi çubuğunun veya harbi telinin uç kısmına 
+vidalanmak suretiyle kullanılmaktadır. Namlu içerisinde atış sonrası 
+oluşan barut artıkları, barut külleri, karbon ve metal kirlerinin 
+temizlenmesi için kullanılmaktadır.
+
+9.	 Pamuklu Fırça: Parçalı harbi çubuğunun veya harbi telinin uç kısmına 
+vidalanmak suretiyle kullanılmaktadır. Namlu içerisinin kurulanması 
+amacıyla kullanılmaktadır.
+
+40
+
+
+
+10.	 Plastik Fırça: Parçalı harbi çubuğunun veya harbi telinin uç kısmına 
+vidalanmak suretiyle kullanılmaktadır. Namlu içerisinde atış sonrası 
+oluşan barut artıkları, barut külleri, karbon ve metal kirlerinin 
+temizlenmesi için kullanılmaktadır.
+
+11.	 Yağdanlık Tüpü: Yağdanlık tüpü içerisinde silah bakım yağı bulunmakta 
+olup, silahın temizlenmesinden sonra yağlanması için kullanılmaktadır.
+
+12.	 Harbi Teli: Harbi telinin her iki ucuna da, bronz fırça, pamuklu fırça 
+ve plastik fırça vidalanıp namlu içi temizlenebilmektedir. Ayrıca harbi 
+teli uçlarına, harbi başlığı vidalanıp, harbi bezi takılarak namlu içi 
+temizlenmektedir. 41
+
+13.	 Harbi Başlığı: Harbi teli ve harbi çubuğunun uç kısmına vidalanmak 
+suretiyle kullanılmaktadır. Harbi başlığına, harbi bezi takılarak namlu 
+içi temizlenmektedir.
+
+14.	 Allen Anahtar: Silahın bakımı sırasında, el kundağı ve tapanın 
+sökülmesinde kullanılmaktadır.
+
+15.	 Ray Koruyucu: Üst gövde ve el kundağı rayları üzerine aksesuarların 
+takılmadığı durumlarda raylar üzerine takılarak, rayların dış darbelerden 
+korunması amacıyla kullanılmaktadır.
+
+41
+
+
+
+16.	 Harbi Bezi: Namlu içinin temizlenmesi amacıyla kullanılmaktadır. 
+Harbi teli ve harbi çubuğunun uç kısmına harbi başlığı vidalanarak 
+harbi başlığına harbi bezi takılır ve namlu içi temizlenir.
+
+17.	 Temizlik Kiti Çantası: Silah temizliği için gerekli olan ve yukarıda 
+açıklanan bütün malzemeler temizlik kiti çantası içerisine 
+yerleştirilmektedir.
+
+Silahı sökerken, temizlerken ve takarken asla 
+zorlamayın!
+
+Harbi fırçası ve harbi beziyle namlu içini temizlerken 
+hiç bir zaman namlu ucundan atım yatağına doğru 
+harbi çekmeyin!
+
+42
+
+
+
+1. Günlük Bakım
+Bu bakımda silahın dipçiği, kabzası, kurma kolu, mekanizma ve şarjörünün 
+fonksiyonel kontrolü yapılır. Silahın normal çalışıp çalışmadığı, parçalarda 
+bir anormallik olup olmadığı ve temizlikleri kontrol edilir. Bir anormallik 
+varsa sebebi araştırılıp giderilmeye çalışılır. Toz, kir, nem, pas vb. yabancı 
+maddeler varsa bunlar temizlenir ve gerekirse silah hafifçe yağlanır.
+
+2. Haftalık Bakım
+Haftalık bakım için silahı kullanıcı seviyesinde sökün ve aşağıdaki işlemleri yapın.
+•	 Parçalı harbi çubuğunun ucuna bronz fırçayı vidalayın ve bakım yağı ile 43
+
+nemlendirin. Atım yatağından namlu ucuna doğru harbi çekin. Sonra harbi 
+telinin ucuna harbi başlığını vidalayın. Harbi başlığına harbi bezini sıkıştırın 
+ve atım yatağından namlu ucuna doğru harbi çekin. Bu işlemleri namlu içi 
+temizlenene kadar tekrarlayın.
+
+•	 Parçalı harbi çubuğunun ucuna hazne fırçasını vidalayarak atım yatağı içinde 
+oluşabilecek toz, kir, nem, pas vb. maddeleri temizleyin.
+
+•	 Parçalı harbi çubuğunun ucuna temizlik fırçasını (çelik veya plastik) vidalayın 
+ve mekanizma, alt gövde, üst gövde ve kurma kolu üzerinde oluşabilecek, 
+toz, kir, nem, pas vb. maddeleri fırçalayın ve bir bez yardımıyla temizleyin. 
+
+43
+
+
+
+Temizlediğiniz yüzeyleri yağlayın.
+•	 Haftalık bakım işlemi tamamlandıktan sonra sökme işleminin tersini 
+
+uygulayarak silahı takın ve silaha işlerlik testi yapın.
+
+3. Atış Öncesi Bakım
+Bu bakımda, atıştan önce silahın normal çalışıp çalışmadığı araştırılır. Silahın 
+çalışmasına engel olacak toz, kir ve namlu içinde yabancı maddelerin 
+olup olmadığı kontrol edilir.
+4. Atış Sonrası Bakım
+Ateş etmeyle birlikte barut artıkları, barut külleri, karbon ve metal kirleri 
+oluşacağından silah ateş edildikten sonra temizlenmelidir. Modern 
+mühimmat temizlenmesi kolay ve korozyona sebep olmayan barut 
+içermesine rağmen bu kirler giderilmediğinde tüfeğin paslanmasına sebep 
+olur. Silah, ateşleme bittikten sonra birkaç saat mertebesinde bir zaman 
+dilimi içinde temizlenmelidir. Silahla birlikte kullanılan dürbünler, günlük 
+bakımda değil sadece kesin bir gereklilik olduğunda sökülmelidir.
+Atış sonrası bakım için silahı kullanıcı seviyesinde sökün (el kundağı, tapa, 
+gaz pistonu, gaz piston mili, tampon ve irca yayı dahil) ve aşağıdaki işlemleri 
+yapın.
+
+44
+
+
+
+a. Namlu Temizliği
+•	 Namlu ağzı hedefi göstermeyecek şekilde, silahı temizleme 
+
+masasının veya başka bir düz yüzeyin üzerine koyun. Silahın ağzını 
+ve dürbünü masaya çarpmamaya dikkat edin.
+
+•	 Namlu temizliğini her zaman atım yatağından silah ağzına doğru 
+yapın, bunu yaparken silah ağzını daha aşağıda tutarak bakım yağının 
+doldurma ve ateşleme mekanizmalarına gelmesini engelleyin.
+
+•	 Silahı düz bir yüzeye sabitleyin.
+•	 Mekanizmayı çıkartın. 45
+•	 Namlu temizliğine başlamadan önce harbiyi iyice temizleyin.
+•	 Harbi ile namluyu temizlerken mutlaka atım yatağından namlu 
+
+ucuna doğru işlem yapın. Harbi namlu ucundan çıktıktan sonra bezi 
+çıkarın ve harbi ucunu sökün. Daha sonra harbiyi geriye doğru çekin 
+ve işlemi tekrarlayın.
+
+•	 Öncelikle harbiye kuru ve temiz bir bez takın ve birkaç kez kuru 
+olarak namlunun kaba temizliğini yapın.
+
+•	 Bakım yağı ile nemlendirilmiş bir bezi harbi ucuna takın ve namlu 
+içini yağlayın.
+
+45
+
+
+
+•	 Bakım yağının namlu içindeki artıkları sökmesi için 15-20 dakika 
+bekleyin.
+
+•	 Bronz namlu fırçasını harbi ucuna takın ve yağ ile nemlendirin.
+•	 Harbileme işlem sayısı, her 3 atıma karşılık 1 kez bronz namlu fırçası 
+
+ile olacak şekilde hesaplanır ve bu sayı kadar uygulanır.
+•	 Harbiye kuru ve temiz bir bez takın ve temiz çıkana kadar işlemi 
+
+tekrarlayın.
+•	 Namlu atım yatağının temizliği için, harbi ucuna hazne fırçasını takın 
+
+ve atım yatağını fırçalayın. 
+
+b. Mekanizma, Kurma Kolu, Şarjör, Alt Gövde ve Üst 
+Gövdenin Temizliği
+Ateş etmeyle birlikte, Mekanizma, Kurma Kolu, Şarjör, Alt Gövde ve Üst 
+Gövde yüzeylerinde, barut artıkları, barut külleri, karbon ve metal kirleri 
+oluşacağından temizlik fırçalarıyla (çelik veya plastik) fırçalayın ve bir bez 
+yardımıyla temizleyin.
+
+46
+
+
+
+c. Gaz Piston Hamili, Piston, Piston Mili ve Tapanın Temizliği
+Ateş etmeyle birlikte, Gaz Piston Hamili, Piston, Piston Mili ve Tapa 
+yüzeylerinde, barut artıkları, barut külleri, karbon ve metal kirleri 
+oluşacağından temizlik fırçalarıyla (çelik veya plastik) fırçalayın. Gaz 
+Piston Hamili içini harbi ucuna piston fırçasını takarak fırçalayın ve bir 
+bez yardımıyla temizleyin.
+
+d. İrca Yayı, Dipçik Tüpü İç Yüzeyi ve Tamponun Temizliği
+
+Ateş etmeyle birlikte, İrca yayı, Dipçik Tüpü içi ve Tampon yüzeylerinde, 47
+
+barut artıkları, barut külleri, karbon ve metal kirleri oluşacağından temizlik 
+fırçalarıyla (çelik veya plastik) fırçalayın ve bir bez yardımıyla temizleyin.
+Atış sonrası bakım işlemi tamamlandıktan sonra sökme işleminin tersini 
+uygulayarak silahı takın ve silaha işlerlik testi yapın.
+
+5. Koruyucu Bakım
+Uzun süre kullanılmayacak silahlar bakımı yapıldıktan sonra ambalaj 
+şartlarında (silah çantası veya silah sandığı) saklanmalıdır.
+
+47
+
+
+
+Silahın Farklı İklim Şartlarında Bakımı
+1. Sıcak ve Rutubetli İklimlerde Bakım
+•	 Tüfeğe normal bakımını yapın.
+•	 Daha sık kontrol, bakım ve yağlama yapın.
+•	 Tüfeğin iç yüzeylerini paslanma ve korozyona karşı sürekli kontrol 
+
+edin.
+•	 Yiv ve setlere özel önem gösterin. Mümkünse namlu içini sürekli 
+
+yağlı bırakın.
+•	 Bakım yağını daha sık kullanın.
+•	 Şarjörlerinizi sık sık boşaltın ve içini ve şarjör yayını kontrol edin.
+•	 Mümkün olduğu müddetçe silahlarınızı kapalı olarak muhafaza 
+
+etmeye çalışın.
+•	 Deniz suyu ve tuzlu su ile temastan sakının. Tüfek tuzlu suya maruz 
+
+kalırsa süratle komple söküm yapın her parçayı içme suyu ile yıkayın. 
+Tüm parçaları kurulayın ve normal bakım prosedürünü uygulayın.
+
+48
+
+
+
+2. Sıcak ve Kuru İklimlerde Bakım
+Sıcak kuru ve çöl iklimi taşıyan araziler rüzgâr ile uçuşan kum taneciklerine 
+sebebiyet verir. Toz ve kum tüfek parçaları arasına ve şarjöre girerek 
+tutukluklara sebebiyet verir.
+
+•	 Tüfek bakımını sık sık uygulayın.
+
+•	 Tüfeğin aşırı yağlanması tüfek üzerinde çamur oluşturacağı için 
+yağlamaya dikkat edilmelidir.
+
+•	 Tüfek iç yüzeyi mekanizma ve çalışan parçalar yağlanmalı ancak tüfek 49
+dış yüzeyi kuru bırakılmalıdır.
+
+•	 Paslanma ve korozyona bu tip arazilerde pek rastlanmaz ancak tüfeği 
+yine de kontrol edin.
+
+•	 Mümkün olduğu müddetçe silahlar kapalı olarak muhafaza edilmelidir.
+
+•	 Namlu içi toz ve kum tanelerine karşı sürekli olarak harbilenmeli ve 
+kuru bırakılmalıdır.
+
+•	 Tüfeği kumdan korumak için taşıma çantası veya sandığı içinde tutun.
+
+49
+
+
+
+•	 Silah kullanılmadığı zamanlarda toz kapağının kapalı konumda olmasına 
+dikkat edin.
+
+•	 Namlu ve atım yatağını her gün temizleyin.
+
+•	 Namlu ucuna ve yedek şarjörlere kum girmesini engelleyin.
+
+•	 Silahı iyice kurulayıp hafifçe yağlamak, ellerin ve yanağın terlemesi ile 
+oluşan sıvının paslanmaya sebep olmasını engeller. 
+
+3. Aşırı Soğuk İklimlerde Bakım
+
+•	 Mümkünse tüfek bakımını kapalı ve ılık bir mekanda tüfek oda sıcaklığında 
+iken uygulayın.
+
+•	 Tüfeğin iç yüzeylerini, mekanizma gibi çalışan parçaları, irca yayını ve 
+tetik grubu içini yağlayın. Ancak tüfek dış yüzeyini mümkün olduğunca 
+kuru bırakın.
+
+•	 Tüfek oda sıcaklığından dışarıya soğuk havaya çıkarılırken mutlaka 
+sarılmalı ve örtülmelidir. Aksi takdirde ani sıcaklık değişimi nedeniyle 
+tüfek üzerinde nem tabakası oluşabilir ve paslanmaya sebebiyet verebilir.
+
+50
+
+
+
+•	 Soğuk ortamdan sıcak ortama girildiğinde (çadır vb.) tüfeği sökerek 
+kurulayın.
+
+•	 Mümkün olduğu ölçüde silahlarınızı kuru olarak muhafaza etmeye çalışın.
+
+•	 Şarjörler kuru tutulmalıdır. Nem donmaya ve tutukluğa sebebiyet verir.
+
+•	 Tüfekle aşırı soğuk havalarda aniden SERİ ATIŞ YAPILMAMALI ilk birkaç 
+mermiden sonra seri atışa alınmalıdır. 
+
+•	 Aşırı soğuk havalarda parçaların donmasına karşı her 30 dakikada bir 
+işlerlik testi yapın. 51
+
+•	 Sıcak ve atış yapmış tüfeği asla kar ve buz üzerine bırakmayın.
+
+•	 Silahı; odada depolarken oda sıcaklığının, dışarıdaki sıcaklığa eşit 
+olması ani sıcaklık değişikliklerinin oluşturabileceği olumsuzluklara karşı 
+koruyabilir.
+
+•	 Eğer tüfeği, sıcak bir ortama sokarsanız tekrar soğuğa çıkarmadan önce 
+nemini alın, silahı temizleyin ve kurulayın. Aksi takdirde, yoğunlaşmadan 
+dolayı metal yüzeylerde buzlanma olabilir.
+
+51
+
+
+
+4. Yağışlı Havalar ve Nehir Geçişlerinde Bakım
+•	 Silah yağışlı havalarda namlusu aşağı gelecek şekilde taşınmalıdır. Nehir 
+
+geçişlerinde silah mutlaka vücut seviyesinden yukarıda tutulmalı ve su 
+ile mücadele edilmelidir. 
+
+•	 Silahı muhafaza içinde ve kuru tutmaya gayret edin. Namlunun içine 
+su girmemesine çalışın. Namlunun içine su girdiği takdirde hemen 
+boşaltılmalı ve mümkünse kuru bir bezle harbi çekilmelidir. Namlu su 
+dolduğu takdirde tüfek namlu aşağı gelecek şekilde eğilmeli ve kurma 
+kolu geri çekilerek suyun boşaltılması sağlanmalıdır.
+
+•	 Su tüfek dipçiği içerisine dolmuş ise mutlaka boşaltılmalıdır. Silah en 
+kısa zamanda bakıma alınmalıdır.
+
+•	 Olumsuz iklim şartları sonrası silah mutlaka bakıma alınmalıdır.
+
+52
+
+
+
+Muayene
+Silahı her temizlediğinizde, söktüğünüzde veya silahta bir problem 
+olduğunda gözle muayene her zaman önerilir. Namlu, piston, piston mili, 
+kurma kolu, mekanizma gövdesi ve mekanizma başında çatlak, eğilme 
+veya kırılma olup olmadığını tespit etmek için detaylı bir şekilde inceleyin. 
+Boş kovan atacağının yay basıncını ve tırnak yay basıncını inceleyin ve 
+herhangi bir çatlak, eğilme veya kırık olup olmadığını kontrol edin.
+
+Silahın Yağlanması
+53
+
+Yağlamadan önce, silahı temizleyin. Temiz bir bez kullanarak silahın aşağıda 
+belirtilen (Yağlama Yapılacak Parça ve Bölgeler) kısımlarını yağlayın.
+
+Yağlama yapılacak parça ve bölgeler için üretici 
+tarafından tavsiye edilen NSN S-761 bakım yağı 
+kullanın!
+
+53
+
+
+
+Acil durumlarda NSN S-761 bakım yağı yerine 
+VV-L 800 C bakım yağı kullanılabilir. Ancak acil 
+durum sona erdiğinde bakım esaslarına göre silah 
+temizlenip NSN S-761 bakım yağı ile yağlanmalıdır.
+
+Yağlama Yapılmayacak Parça ve Bölgeler;
+Plastik veya kauçuk bileşenler, Askı Kayışı, Optikler
+
+Yağlama Yapılacak Parça ve Bölgeler
+a. Atış Öncesi, Atış Sonrası ve Haftalık Bakımda Yağlanacak Parça ve Bölgeler
+
+• Mekanizma  • Atım Yatağı • Üst gövde içi (kurma kolu ve mekanizmanın 
+yataklandığı bölge) • Alt gövde (atış tertibatının bulunduğu bölge) • Kurma 
+kolu
+
+54
+
+
+
+Mekanizma 
+başını ileri-geri 
+
+hareket ettirerek 
+iç yüzeylere 
+
+yağ geçmesini 
+sağlayın.
+
+55
+
+Tampon komplesini 
+ileri-geri hareket 
+ettirerek dipçik 
+
+tüpünün iç kısmına yağ 
+geçmesini sağlayın.
+
+Resim-23 Atış Öncesi, Atış Sonrası ve Haftalık Bakımda Yağlanacak Parça ve Bölgeler
+
+55
+
+
+
+b. Atış Sonrası Yağlanacak Parça ve Bölgeler
+Atış öncesi, atış sonrası ve haftalık bakımda yağlama yapılacak parça 
+ve bölgelere ilave olarak atış sonrasında irca yayı, tampon ve piston da 
+yağlanacaktır.
+
+ Resim-24 Atış Sonrası Yağlama Yapılacak Parça ve Bölgeler
+
+Gaz pistonu, tampon ve irca yayı sadece atış sonrası 
+yağlanacaktır. Bu parçaların yağlaması yapılırken, 
+gaz pistonunun tozlanmasına sebep olmayacak 
+ortam şartları sağlanmalı ve gaz pistonu yağlandıktan 
+sonra kurulanmalıdır !
+
+56
+
+
+
+Nişangâh Ayarlamaları
+Mesafe Ayarı
+•	 Mesafe ayarı (100 metreden 600 metreye kadar) gez ile yapılır.
+•	 100 metreden 600 metreye kadar olan ara mesafeler için (ör: 50 metre, 
+
+350 metre vs.) ara çıtlar mevcuttur.
+•	 Gez tamburu üzerindeki rakamlar atış mesafesini gösterir.
+•	 Atış mesafesi, gez tamburu ile alt kaide üzerindeki ok işareti çakıştırılarak 
+
+ayarlanır.
+•	 Muharebe nişangâhı 300 metredir. 57
+Aletli Kaba Sıfırlama
+•	 Gez mesafe ayarı 3 (üç) konumuna getirilir.
+•	 Atım yatağına veya namlu ağzına lazerli nişan hattı ayar aparatı 
+
+yerleştirilir.
+•	 Gez ve arpacıktan (mekanik nişangâh) 25 metre mesafedeki hedefe 
+
+bakılır.
+•	 Mekanik nişangâhla bakılan yer ile lazer ışığının hedefte aynı noktada 
+
+olması sağlanır.
+•	 Gez ile sağ-sol, arpacık ile aşağı-yukarı ayarı yapılır. 
+
+57
+
+
+
+Sıfırlama
+•	 Sıfırlama arpacık ve gez ile yapılır.
+•	 Arpacık ile yükseliş ayarı (aşağı-yukarı), gez ile rüzgar düzeltmesi 
+
+(tamburadan yapılan yan ayarı) (sağ-sol) yapılmaktadır. 
+•	 Gez mesafe ayarı 3 (üç) konumuna getirilir (Resim-26, a ve b). 
+•	 25 metre mesafedeki hedefe 3 atış yapılır. 
+•	 Orta vuruş noktası (OVN) işaretlenir. 
+•	 Hedef kağıdındaki orta vuruş noktasının (OVN) konumuna göre aşağıdaki 
+
+işlemler yapılır.
+a. Yükseliş Ayarı (Arpacıktan Yapılan);
+•	 Orta vuruş noktası (OVN), hedefin altında ise arpacık aşağı indirilir. 
+
+Arpacığın aşağı hareketi için, arpacık ayarlama aparatını, arpacık hamilinin 
+üst kısmında bulunan delikten geçirerek arpacığa sabitleyin (Resim-25, 
+a). Arpacık ayarlama aparatı yardımıyla arpacığı saat yönünde çevirin 
+(Resim-25, b).
+
+•	 Orta vuruş noktası (OVN), hedefin üstünde ise arpacık yukarı kaldırılır. 
+Arpacığın yukarı hareketi icin, arpacık ayarlama aparatını, arpacık hamilinin 
+üst kısmında bulunan delikten geçirerek arpacığa sabitleyin (Resim-25, 
+a). Arpacık ayarlama aparatı yardımıyla arpacığı saat yönünün tersine 
+çevirin (Resim-25, c).
+
+58
+
+
+
+a. Arpacık ayarlama b. Arpacık ayarlama c. Arpacık ayarlama 
+aparatının arpacığa aparatının saat yönünde aparatının saatin tersi 
+
+sabitlenmesi çevrilmesi yönünde çevrilmesi
+
+Arpacık Arpacık
+Ayarlama 
+Aparatı
+
+59
+Resim-25 Yükseliş Ayarı ( Arpacıktan Yapılan )
+
+b. Rüzgar Düzeltmesi (Tamburadan Yapılan Yan Ayarı);
+•	 Orta vuruş noktası (OVN), hedefin solunda ise gez sağa kaydırılır. 
+
+Gezi sağa kaydırmak için, gez tamburunun üzerinde gösterilen sağ 
+ok yönünde (saat yönü), gez tamburu çevrilir.
+
+•	 Orta vuruş noktası (OVN), hedefin sağında ise gez sola kaydırılır.
+Gezi sola kaydırmak için, gez tamburunun üzerinde gösterilen sol 
+ok yönünde (saat yönü tersi), gez tamburu çevrilir.
+
+59
+
+
+
+Sıfırlama işlemi yapıldıktan sonra, yüksük kapağı üzerinde bulunan çıt 
+vidaları gevşetilir (Resim-26, c). Konumlama yüksüğü gevşetilir, konumlama 
+yüksüğü üzerindeki ok işareti, gez alt kaidesi üzerindeki çizgiyi gösterecek 
+şekilde ayarlanır (Resim-26, d). Çıt vidaları sabitlenerek sıfırlama işlemi 
+tamamlanır (Resim-26, e).
+
+Daha hassas sıfırlama için 100 metreden de atışlı deneme yapılarak sıfırlama 
+yapılabilir. 100 metrede sıfırlama yapabilmek için, gez mesafe ayarı 1 
+(bir) konumuna getirilir. Atışlar sonucunda, Orta vuruş noktasının (OVN) 
+konumuna göre, yukarıda belirtildiği üzere, yükseliş ayarı (arpacıktan 
+yapılan) ve rüzgar düzeltmesi (tamburadan yapılan yan ayarı) yapılarak 
+sıfırlama işlemleri tamamlanır.
+
+Sıfırlama işlemi 25 metre ve 100 metre sıfırlama atışları için sayfa 62 ve 
+65'de örneklerle detaylı olarak anlatılmaktadır.
+
+60
+
+
+
+a. Gez mesafe ayarının b. Gez mesafe ayarının c. Çıt vidalarının 
+3 (üç) konumuna 3 (üç) konumuna gevşetilmesi
+
+getirilmesi getirilmesi
+
+Çıt Vidaları
+
+d. Sıfırlamanın yapılması e. Sıfırlamanın tamamlanması 61
+Konumlama 
+
+Yüksüğü
+
+Yüksük Kapağı
+
+ Resim-26 Rüzgar Düzeltmesi (TamburadanYapılan Yan Ayarı)
+
+61
+
+
+
+Sıfırlama Tablosu (Mekanik Nişangâh)
+SIFIRLAMA 25 m 100 m 200 m 300 m 400 m 500 m 600 m
+TABLOSU 4 Çıt 1 Çıt 1 Çıt 1 Çıt 1 Çıt 1 Çıt 1 Çıt
+
+YÜKSELİŞ AYARI 
+(Arpacıktan Yapılan) 1 cm 1 cm 2 cm 3 cm 4 cm 5 cm 6 cm
+(Aşağı-Yukarı)
+
+RÜZGAR 
+DÜZELTMESİ  
+(Tamburadan 1 cm 1 cm 2 cm 3 cm 4 cm 5 cm 6 cm
+Yapılan Yan Ayarı)  
+(Sağ-Sol)
+
+25 Metre Sıfırlama Atışı için Örnek;
+Aşağıda vuruşlar 25 metre hedef kağıdının a1, a2 ve a3 noktalarında 
+gerçekleşmiştir. a1, a2 ve a3 noktalarının orta vuruş noktası (OVN), hedefin 
+sağ-üst tarafında (x=5 cm , y=6 cm) gerçekleşmiştir. 
+Yapılacak düzenlenme: 5 cm sol taraftan ve 6 cm aşağı taraftan vuruş 
+yapılacak şekilde mekanik nişangâh ayarlanmalıdır.
+
+62
+
+
+
+GEZ GEZ 
+a1
+
+ARPACIK SAĞ SOL ARPACIK
+SOL SOL
+
+OVN
+
+a2
+63
+
+a3
+
+UYARI: Orta vuruş noktasına (OVN) arpacığı götür.
+ Gezi de orta vuruş noktasının (OVN) tersine götür.
+
+63
+
+
+
+Yükseliş Ayarı (arpacıktan yapılan) (aşağı-yukarı)
+Arpacık ile yapılmaktadır.
+Orta vuruş noktası (OVN), nişan noktasının sağında ve yukarısında 
+bulunmaktadır. Hedef kağıdının sağında ve yukarısında gösterilen arpacık 
+düzeltme şekline göre arpacık sola çevrilmelidir (yukarı kaldırılmalıdır).
+Orta vuruş noktası (OVN), hedef kağıdındaki arpacık çıt sayısını gösteren 
+sayılardan 24 ile çakışmıştır. Arpacığı yukarı kaldırmak için, arpacık saat 
+yönünün tersine arpacık ayarlama aparatı ile 24 çıt çevrilmelidir.
+
+Rüzgar Düzeltmesi 
+(tamburadan yapılan yan ayarı) (sağ-sol)
+Gez ile yapılmaktadır.
+Orta vuruş noktası (OVN), nişan noktasının sağında ve yukarısında 
+bulunmaktadır. Hedef kağıdının sağında ve yukarısında gösterilen gez 
+düzeltme şekline göre gez sola kaydırılmalıdır.
+Orta vuruş noktası (OVN), hedef kağıdındaki gez çıt sayısını gösteren 
+sayılardan 20 ile çakışmıştır. Gezi sola kaydırmak için, gez tamburunun 
+üzerinde gösterilen sol ok yönünde, gez tamburu 20 çıt çevrilmelidir.
+
+64
+
+
+
+100 Metre Sıfırlama Atışı için Örnek;
+Aşağıda vuruşlar 100 metre hedef kağıdının a1, a2 ve a3 noktalarında 
+gerçekleşmiştir. a1, a2 ve a3 noktalarının orta vuruş noktası (OVN), 
+hedefin sol-alt tarafında (x=7 cm , y=6 cm) gerçekleşmiştir. 
+
+Yapılacak düzenlenme: 7 cm sağ taraftan ve 6 cm yukarı taraftan vuruş 
+yapılacak şekilde mekanik nişangâh ayarlanmalıdır.
+
+65
+
+65
+
+
+
+a1
+
+OVN
+
+a3
+
+a2
+
+GEZ GEZ 
+SAĞ SOL
+
+ARPACIK ARPACIK
+SAĞ SAĞ
+
+66
+
+
+
+Yükseliş Ayarı (arpacıktan yapılan) (aşağı-yukarı)
+Arpacık ile yapılmaktadır.
+Orta vuruş noktası (OVN), nişan noktasının solunda ve aşağısında 
+bulunmaktadır. Hedef kağıdının solunda ve aşağısında gösterilen arpacık 
+düzeltme şekline göre arpacık sağa çevrilmelidir (aşağı indirilmelidir).
+Orta vuruş noktası (OVN), hedef kağıdındaki arpacık çıt sayısını gösteren 
+sayılardan 6 ile çakışmıştır. Arpacığı aşağı indirmek için, arpacık saat 
+yönünde arpacık ayarlama aparatı ile 6 çıt çevrilmelidir.
+
+Rüzgar Düzeltmesi  67
+
+(tamburadan yapılan yan ayarı) (sağ-sol)
+Gez ile yapılmaktadır.
+Orta vuruş noktası (OVN), nişan noktasının solunda ve aşağısında 
+bulunmaktadır. Hedef kağıdının solunda ve aşağısında gösterilen gez 
+düzeltme şekline göre gez sağa kaydırılmalıdır.
+vuruş noktası (OVN), hedef kağıdındaki gez çıt sayısını gösteren sayılardan 
+7 ile çakışmıştır. Gezi sağa kaydırmak için, gez tamburunun üzerinde 
+gösterilen sağ ok yönünde, gez tamburu 7 çıt çevrilmelidir.
+
+67
+
+
+
+Nişan Alma
+Doğru Nişan Resmi
+
+Her taraftan eşit ışık boşluğu bırakın
+
+Vuruş Noktası
+Gez
+
+Gez Deliği
+Işık Boşluğu
+
+Arpacık
+
+68
+
+
+
+Yanlış Nişan Resimleri
+
+Vuruş Solda Vuruş Sağda Vuruş Yukarıda 69
+
+Vuruş Aşağıda Vuruş Aşağıda ve Solda Vuruş Aşağıda ve Sağda
+
+69
+
+
+
+25 Metre Hedef Kağıdında Nişangâhın Konumu
+
+Gez mesafe ayarı 
+"3" konumuna 
+getirilir. 
+
+Arpacık üst silme 
+tepesi, 25 metre 
+hedef kağıdındaki 
+ters U'nun altına 
+hizalanır.
+
+Vuruşlar, nişan 
+noktasında 
+toplanmalıdır.
+
+70
+
+
+
+Muharebe Nişangâhı Mukayese Cetveli
+Fişek : 7,62 mm x 51 NATO M-80 Balistik Sürtünme Katsayısı (B.C.): 0.4
+
+İlk Hızı (m/sn): 800 Basınç (mm/Hg): 667
+
+Namlu/Mekanik Nişangâh Eksen 
+Yüksekliği (cm): 7,1 Rakım: 1000 m
+
+Sıcaklık (°C): 15 Bağıl Nem: %50
+
+Atış Mesafesi (m) 25 100 200 300 350 400 450 500 550 600
+Sapma Değerleri (cm) ** 0 +15 +18 0 -18 -44 -78 -121 -174 -236 71
+
+* Gez mesafe ayarı muharebe nişangâhı olan 3 konumunda iken sıfırlanan 
+silahlar ile farklı mesafelerdeki hedeflere atış yapıldığında meydana gelen 
+sapma değerleridir.
+
+** Sapma değerleri satırında belirtilen "+" işareti, nişan noktasına göre 
+vuruş noktasının, tabloda belirtilen değer kadar yukarısını vurduğunu, "-" 
+işareti, nişan noktasına göre vuruş noktasının, tabloda belirtilen değer 
+kadar aşağısını vurduğunu belirtmektedir.
+
+71
+
+
+
+Mekanik Nişângah Rüzgar Düzeltme Cetveli
+İlk Hızı (m/sn): 800 Rüzgar İstikameti: 3/9
+Çekirdek Ağırlığı (gram): 9.55 Basınç (mm/Hg): 667
+Namlu/Mekanik Nişangâh Eksen Yüksekliği Rüzgar Hızı (km/s ve m/s): 0-50,4 km/saat 
+(cm): 7,1 ve 0-14 m/s
+Sıfırlama Mesafesi: 100m Balistik Sürtünme Katsayısı (B.C.): 0.4
+Sıcaklık (°C): 15 Bağıl Nem: %50
+Rakım: 1000 m
+
+0 m/s 1 m/s 2 m/s 3 m/s 4 m/s 5 m/s 6 m/s
+0 km/saat 3,6 km/saat 7,2 km/saat 10,8 km/saat 14,4 km/saat 18 km/saat 21,6 km/saat
+
+İstikamet 3 9 3 9 3 9 3 9 3 9 3 9 3 9
+100 m 0 0 1 -1 1 -1 2 -2 2 -2 2 -2 3 -3
+200 m 0 0 1 -1 2 -2 3 -3 5 -5 5 -5 7 -7
+300 m 0 0 2 -2 3 -3 5 -5 7 -7 8 -8 11 -11
+400 m 0 0 2 -2 5 -5 7 -7 9 -9 12 -12 13 -13
+500 m 0 0 3 -3 6 -6 9 -9 13 -13 16 -16 19 -19
+600 m 0 0 4 -4 8 -8 12 -12 16 -16 20 -20 23 -23
+
+72
+
+
+
+Bu rüzgar düzeltme cetveli 3 ve 9 istikametlerinden esen tam tesirli rüzgar hızları için 
+hazırlanmıştır.
+6 ve 12 istikametinde esen rüzgarlar için rüzgar değeri 0 kabul edilmelidir.
+01, 05, 07, 11 istikametinde esen rüzgarlar için cetveldeki rüzgar değerinin 1/2'si esas 
+alınmalıdır.
+10:30, 01:30, 04:30, 07:30 istikametinde esen rüzgarlar için cetveldeki rüzgar değerinin 
+3/4'ü dikkate alınmalıdır.
+Mekanik Nişangâhta 100 metre mesafede bir çıt 1 cm olarak hesaplanmıştır.
+Mekanik Nişangâhta vuruşlar solda ise gez tamburunun üzerinde gösterilen sağ ok 
+yönünde(+), vuruşlar sağda ise gez tamburunun üzerinde gösterilen sol ok yönünde(-) 
+çevrilerek düzeltme yapılmaktadır.
+
+7 m/s 8 m/s 9 m/s 10 m/s 11 m/s 12 m/s 13 m/s 14 m/s 73
+25,2 km/saat 28,8 km/saat 32,4 km/saat 36 km/saat 39,6 km/saat 43,2 km/saat 46,8 km/saat 50,4 km/saat
+
+3 9 3 9 3 9 3 9 3 9 3 9 3 9 3 9
+3 -3 4 -4 4 -4 5 -5 5 -5 5 -5 6 -6 6 -6
+8 -8 8 -8 10 -10 11 -11 12 -12 13 -13 14 -14 15 -15
+12 -12 14 -14 14 -14 17 -17 19 -19 20 -20 22 -22 24 -24
+17 -17 19 -19 21 -21 23 -23 26 -26 28 -28 30 -30 32 -32
+22 -22 25 -25 28 -28 31 -31 35 -35 38 -38 41 -41 44 -44
+27 -27 32 -32 35 -35 39 -39 43 -43 47 -47 51 -51 55 -55
+
+73
+
+
+
+Tutukluklar ve Giderilmesi
+S.NO ARIZA TÜRÜ OLASI NEDEN
+
+Kurma kolunun tam olarak geri çekilememesi
+Atım yatağına fişek sürerken mekanizmanın Şarjörün, yuvasına tam olarak oturtulamaması
+
+1
+fişeği almadan gitmesi Fişeklerin, şarjöre doğru şekilde 
+
+yerleştirilememesi
+
+Şarjörün, yuvasına tam olarak oturtulamaması
+Ayaklama mandalı ve/veya yayının işlev 
+
+Son fişekte mekanizmanın
+2 yapamaması
+
+ayaklamaması (geride kalmaması)
+Gerdel ve/veya şarjör yayının işlev yapamaması
+Şarjör mandalı ve/veya yayının işlev yapamaması
+
+Boş kovan atacağı ve/veya yayının işlev 
+Boş kovan hatası (boş kovanın mekanizma yapamaması
+
+3
+tarafından boş kovan penceresinde sıkışması) Tırnak ve/veya yayının işlev yapamaması
+
+Fişek basıncının düşük olması
+
+Kurma kolunun tam olarak geri çekilememesi
+Şarjörün, yuvasına tam olarak oturtulamaması
+
+Silahın doldurulması veya atış esnasında 
+4
+
+fişeğin atım yatağına sürülememesi Ön veya arka bağlantı pimlerinin takılmaması
+Fişeklerin, şarjöre doğru şekilde yerleştirilememesi
+
+74
+
+
+
+S.NO ARIZA TÜRÜ OLASI NEDEN DÜZELTİCİ İŞLEM
+
+Kurma kolunun tam olarak geri çekilememesi Kurma kolunu tam olarak geri çekerek tekrar silahı doldurmayı deneyin.
+Atım yatağına fişek sürerken mekanizmanın Şarjörün, yuvasına tam olarak oturtulamaması Şarjörün, yuvasına tam olarak oturduğundan emin olun.
+
+1
+fişeği almadan gitmesi Fişeklerin, şarjöre doğru şekilde Şarjörün doğru şekilde doldurulduğundan emin olun.
+
+yerleştirilememesi Arızanın devamı halinde birlik bakım kademesine sevk edin.
+
+Şarjörün, yuvasına tam olarak oturtulamaması Şarjörün, yuvasına tam olarak oturduğundan emin olun.
+Ayaklama mandalı ve/veya yayının işlev Silaha boş şarjörü takın ve kurma kolunu çekerek ayaklamanın sağlandığını tespit edin. 
+
+Son fişekte mekanizmanın
+2 yapamaması Ayaklama mandalının çalışmasına engel bir durumun olup olmadığını kontrol edin.
+
+ayaklamaması (geride kalmaması)
+Gerdel ve/veya şarjör yayının işlev yapamaması Arızanın devamı halinde birlik bakım kademesine sevk edin.
+Şarjör mandalı ve/veya yayının işlev yapamaması 75
+
+Boş kovan atacağı ve/veya yayının işlev Hasarsız, uygun fişeklerin kullanıldığından emin olun.
+Boş kovan hatası (boş kovanın mekanizma yapamaması Arızanın devamı halinde birlik bakım kademesine sevk edin.
+
+3
+tarafından boş kovan penceresinde sıkışması) Tırnak ve/veya yayının işlev yapamaması
+
+Fişek basıncının düşük olması
+
+Kurma kolunun tam olarak geri çekilememesi Kurma kolunu tam olarak geri çekerek tekrar silahı doldurmayı deneyin.
+Şarjörün, yuvasına tam olarak oturtulamaması Şarjörün, yuvasına tam olarak oturduğundan emin olun.
+
+Silahın doldurulması veya atış esnasında 
+4 Ön ve arka bağlantı pimlerinin tam olarak takıldığından emin olun.
+
+fişeğin atım yatağına sürülememesi Ön veya arka bağlantı pimlerinin takılmaması
+Fişeklerin, şarjöre doğru şekilde yerleştirilememesi Şarjörün doğru şekilde doldurulduğundan emin olun.
+
+Arızanın devamı halinde birlik bakım kademesine sevk edin.
+
+75
+
+
+
+S.NO ARIZA TÜRÜ OLASI NEDEN
+
+Fişekte kapsül hatası
+İğne ve/veya yayının işlev yapamaması
+
+Atış esnasında iğnenin kapsüle vurması ancak Mekanizma Başında bulunan iğne çıkma 
+5
+
+patlatamaması deliğinde tıkanıklık olması.
+Tetik ve horoz düzeneğinin işlev 
+yapamaması
+
+Kurma kolunun tam olarak geri çekilememesi
+Mekanizma başındaki kilitleme çenelerinde 
+
+Silahın doldurulması veya atış esnasında tahribat
+6 mekanizma başının namlu başlığına 
+
+kilitlenememesi (ezilme, çapak vb.) veya kirlenme olması
+Gaz pistonu ve/veya milinde tahribat (ezilme, 
+çapak vb.) veya kirlenme olması
+
+Tırnak ve/veya yayının işlev yapamaması
+
+Boş kovan hatası (boş kovanın atım yatağında Fişek basıncının düşük olması
+7
+
+sıkışması) Boş kovan atacağı ve/veya yayının işlev 
+yapamaması
+
+76
+
+
+
+DÜZELTİCİ İŞLEM
+
+Kurma kolunu tam olarak geri çekerek tekrar silahı doldurmayı deneyin.
+Şarjörün, yuvasına tam olarak oturduğundan emin olun.
+Ön ve arka pimlerinin tam olarak takıldığından emin olun.
+Şarjörün doğru şekilde doldurulduğundan emin olun.
+Arızanın devamı halinde birlik bakım kademesine sevk edin.   
+
+Kurma kolunu tam olarak geri çekerek tekrar silahı doldurmayı deneyin.
+Mekanizma başının temiz ve tahribatsız olduğundan emin olun.
+Gerekiyorsa temizlik ve yağlama yapın.
+Gaz pistonu ve/veya milinin temiz ve tahribatsız olduğundan emin olun.
+Gerekiyorsa temizlik ve yağlama yapın. 77
+Arızanın devamı halinde birlik bakım kademesine sevk edin.
+
+Boş kovan atım yatağında sıkışmış ise; alt gövde ile üst gövdeyi birbirinden ayırın. Temizlik kitinden 
+parçalı çubuk harbiyi çıkartarak birleştirin. Namlu ucundan atım yatağına doğru harbiyi itin ve boş 
+kovanı çıkartın.
+Boş kovan atım yatağında sıkışmış ve tırnağın boş kovanı yırtmış olması durumunda silahı birlik bakım 
+kademesine sevk edin.
+
+77
+
+
+
+NOT: Sorun giderme listesi literatüre ve yapılan testlere göre 
+hazırlanmıştır. Silahın, birliklerde kullanımı sonucu oluşabilecek arıza 
+türlerine göre güncelleme yapılabilecektir.
+
+Arıza Sınıfları
+Sınıf-1 Arıza: 10 saniye içinde kullanıcının yanında taşıdığı alet ve donanımı 
+kullanarak anlık işlem ile silahın çalışır hale getirilebildiği durumları kapsar.
+Sınıf-2 Arıza: 10 saniyeden daha fazla sürede bir kullanıcının yanında taşıdığı alet 
+ve donanımı kullanarak silahın çalışır hale getirilebildiği durumları kapsar.
+Sınıf-3 Arıza: Kullanıcının düzeltebileceğinden daha yüksek seviyeli onarım 
+yapılarak veya askerin yanında taşımaya yetkisi olmayan alet ve ekipmanların 
+kullanılarak silahın çalışır hale getirilebildiği durumları kapsar.
+Sınıf-4 Arıza: Sahada düzeltilemeyecek, silahın toplatılacağı, tamir edilemeyeceği 
+veya hurdaya ayrılacağı durumları kapsar.
+
+Not 1: Tekrarlayan Sınıf 1 Arızalar Sınıf 2 arıza kapsamında değerlendirilir. Silahın 
+atım yatağı temizlenir, tapanın gevşeyip gevşemediği kontrol edilir, silah kullanıcı 
+seviyesinde sökülerek silahın çalışmasına engel olacak herhangi bir madde 
+olup olmadığı kontrol edilir.
+Not 2: Tekrarlayan Sınıf 2 arızalar Sınıf 3 kapsamında değerlendirilir. Birlik bakım 
+kademesi ve/veya fabrikada sökülerek göz muayenesine tabi tutulur.
+
+78

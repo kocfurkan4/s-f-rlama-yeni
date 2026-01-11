@@ -1,0 +1,4170 @@
+HİZMETE ÖZEL
+
+T.C.
+GENELKURMAY BAŞKANLIĞI
+KARA KUVVETLERİ KOMUTANLIĞI
+A N K A R A
+
+KKT 315-27
+
+HK 33 E
+PİYADE TÜFEĞİ
+
+K.K. Basımevi ve
+Basılı Evrak Depo Müdürlüğü
+2000
+
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+TC
+GENEL KURMAY BAŞKANLIĞI
+KARA KUVVETLERİ KOMUTANLIĞI
+ANKARA
+
+KKT 315-27
+
+HK 33 E
+PİYADE TÜFEĞİ
+
+KK Basımevi ve
+Basılı Evrak Depo Müdürlüğü
+2000
+HİZMETE ÖZEL
+
+BU
+TALİMNAME:
+OPERATOR’S
+MANUAL
+AUTOMATIC RIFLE HK 33 E VE RIFLE HK 33 E,
+SUBMACHINE GUN HK 53, 5,56 MM X 45 NATO
+MAINTENANCE INSTRUCTIONS İSİMLİ ÜRETİCİ FİRMA
+YAYINLARI ESAS ALINARAK YAYINLANMIŞTIR.
+
+KK BASIMEVİ
+YAYIN NU. : 2000/
+
+TC
+GENELKURMAY BAŞKANLIĞI
+KARA KUVVETLERİ KOMUTANLIĞI
+ANKARA
+EDOK : 1708- -00/As.Yyn.Krl.P.Tal.İnc.ve İşl.Ş.( )
+KONU : Talimname Yayımı
+
+MART 2000
+
+BAŞEMİR
+1. KKT 315-27 seri numaralı ve HK 33 E PİYADE TÜFEĞİ isimli
+talimname yayımlanmıştır.
+2. Bu talimname alınmasıyla birlikte uygulanmaya başlanacaktır.
+3. Uygulama ve denemeler sonunda tespit edilecek görüş ve öneriler;
+yayın geliştirme ve öneri çizelgesini doldurulmak suretiyle
+gecikmeksizin Kara Kuvvetleri Eğitim ve Doktrin Komutanlığına
+bildirilecektir.
+4. Talimnamede yapılması gereken değişiklikler ve düzeltmeler, Kara
+Kuvvetleri Komutanlığınca emredilecektir.
+
+Atilla ATEŞ
+Orgeneral
+Kara Kuvvetleri Komutanı
+
+-IHİZMETE ÖZEL
+
+BU SAYFA BOŞ BIRAKILMIŞTIR.
+
+-IIHİZMETE ÖZEL
+
+HİZMETE ÖZEL
+DAĞITIM PLANI
+KARARGAH, BİRLİK VE KURUMLAR:
+GENEL KURMAY BAŞKANLIĞI :
+Gnkur. Hrk. Bşk.lığına
+Gnkur. İsth. Bşk.lığına
+Gnkur. Per. Bşk.lığına
+Gnkur. Gn.P.P. Bşk.lığına
+Harp Akademileri K.lığına
+MGK Gn. Sekreterliğine
+As.Tarih ve Stratejik Etüt Bşk.lığına
+Kıbrıs Türk Barış K. K. lığına ( Kh. için )
+Gnkur. Özel K. K.lığına ( Kh. için )
+Silahlı Kuvvetler Merkez Kütüphanesine
+Özel Elektronik Grup ( GES ) K.lığına
+Silahlı Kuvvetler İsth. Ok. K.lığına
+Gülhane As. Tıp. Akademisi K.lığına
+KKTC Güv. K. K.lığına
+Cumhurbaşkanlığı Muhafız A. K.lığına
+Anıtkabir Komutanlığına
+Gnkur. Mu. Tb. K.lığına
+Amerikan Türk Yrd. Krl. Türk Kh. Brl.ne
+Gnkur. Kh. Ds. Kt. Gr. K.lığına ( Kh. için )
+As.Müze ve Kültür Sitesi K.lığına
+B/H Türk G/K Komutanlığına
+5 nci Kor. Komutanlığına/NAHÇIVAN
+Silahlı Kuvvetler Atşeliğine/BAKÜ
+Psk. Hrk. Grup K.lığına
+Mu. ve Bilgi Sistemler Destek K.lığına
+MİLLİ SAVUNMA BAKANLIĞI :
+-IHİZMETE ÖZEL
+
+MİKTAR
+KARTON
+CİLTLİ
+KAPAKLI
+4 Adet
+3 Adet
+3 Adet
+3 Adet
+190 Adet
+2 Adet
+1 Adet
+10 Adet
+2 Adet
+3 Adet
+8 Adet
+10 Adet
+10 Adet
+120 Adet
+30 Adet
+5 Adet
+10 Adet
+2 Adet
+5 Adet
+
+3 Adet
+
+2 Adet
+50 Adet
+50 Adet
+30 Adet
+20 Adet
+20 Adet
+
+HİZMETE ÖZEL
+DAĞITIM PLANI
+KARARGAH, BİRLİK VE KURUMLAR:
+MSB. lığına ( Kh. için )
+Harita Genel K.lığına
+AR - GE D. Bşk.lığına
+As. D. Bşk.lıklarına
+MSB Kütüphanesine
+KARA KUVVETLERİ KOMUTANLIĞI :
+Ordu Komutanlıklarına (Kh.için)
+KK EDOK Komutanlığına ( Kh. için )
+KK Loj. K.lığına ( Kh.için )
+KK Dent. ve Değ. Bşk.lığına
+KK Hrk. Bşk.lığına
+KK EDOK As. Yyn. Krl. Bşk. lığına
+KK Kütüphanesine
+KK Kh. Ds. Kt. K.lığına ( Kh. için )
+NATO LSE. Türk Kd. Sb.lığına ( Kh. için )
+Kolordu K.lıklarına ( Kh. için )
+Tümen K.lıklarına ( Kh. için )
+Tugay K.lıklarına ( Kh. için )
+Tug. K. Yardımcılıklarına
+Tümen ve Tug. Ds. Kt. K.lıklarına ( Kh. için )
+Ordu Lojistik Destek Komutanlıklarına
+Kolordu Lojistik Destek Komutanlıklarına
+Komuta Kontrol Daire Başkanlığına
+Alay ve Tabur K. lıklarına ( Kh. için )
+Bölük ve Batarya Komutanlıklarına
+Kara Harp Okul K.lığına
+Piyade Okul K.lığına
+-IIHİZMETE ÖZEL
+
+MİKTAR
+KARTON
+CİLTLİ
+KAPAKLI
+2 Adet
+20 Adet
+1 Adet
+İkişer Adet
+3 Adet
+
+Onar Adet
+20 Adet
+20 Adet
+10 Adet
+5 Adet
+3 Adet
+20 Adet
+10 Adet
+Sekizer Adet
+Beşer Adet
+Beşer Adet
+İkişer adet
+Onar Adet
+Üçer Adet
+Üçer Adet
+2 Adet
+İkişer Adet
+Yirmişer Adet
+200 Adet
+2500 Adet
+
+2 Adet
+3 Adet
+
+HİZMETE ÖZEL
+DAĞITIM PLANI
+KARARGAH, BİRLİK VE KURUMLAR:
+Dağ, Komd. Ok. ve Eğt. Mrk. K.lığına
+Zh.Brl. Ok. ve Eğt. Tüm. K.lığına
+İsth. Ok. ve Eğt. Mrk. K. lığına
+Top. ve Füze Okul K.lığına
+İs. Ok. ve Eğt. Mrk. K.lığına
+MEBS Ok. ve Eğt. Mrk. K.lığına
+Ord. Ok. ve Eğt. Mrk. K.lığına
+Ulş.Ok. ve Eğt. Mrk. K.lığına
+Lv./ Mly. Ok. ve Eğt. Mrk. K.lığına
+Kr. Hvcl. Ok. ve Eğt. Mrk. K.lığına
+Per. Ok. ve Eğt. Mrk. K.lığına
+Sh.Shh. Ok. ve Eğt. Mrk. K.lığına
+NBC Ok. ve Eğt. Mrk. K.lığına
+K.K. Lisan Ok. K.lığına
+Fak. ve Yük. Ok. As. Öğrenci K. lıklarına
+As. Lise K.lıklarına
+Tek. Astsb. Haz. Ok. K.lığına
+As. Vet. Ok. ve Eğt. Mrk. K.lığına
+Bursa Garnizon K.lığına
+Elektronik Brl. K.lıklarına
+Havadan Atma, Taşıma, İkmal ve Depo
+K.lığına
+Kadrolu Mrk. K.lıklarına ( Kh. İçin )
+Lv. Depo Fab. Ve Dikimevleri K.lığına
+500 ncü İs. Ana Dp. Ve Fab. K.lığına
+600 ncü Lv. Ana Dp.ve Fab. K.lığına
+700 ncü Mu. Ana Dp.ve Fab. K.lığına
+800 ncü Shh./ Vet. Ana Dp.ve Fab. K.lığına
+-IIIHİZMETE ÖZEL
+
+MİKTAR
+KARTON
+CİLTLİ
+KAPAKLI
+100 Adet
+100 Adet
+50 Adet
+100 Adet
+100 Adet
+100 Adet
+50 Adet
+50 Adet
+50 Adet
+50 Adet
+50 Adet
+50 Adet
+20 Adet
+5 Adet
+Beşer Adet
+Ellişer Adet
+50 Adet
+10 Adet
+10 Adet
+İkişer Adet
+10 Adet
+Beşer Adet
+5 Adet
+5 Adet
+5 Adet
+5 Adet
+5 Adet
+
+HİZMETE ÖZEL
+DAĞITIM PLANI
+
+900 ncü Ord. Ana Dp. K.lığına
+901 nci Uçak Ana Dp.ve Fab. K.lığına
+As. Hst. Baştabipliklerine
+DENİZ KUVVETLERİ KOMUTANLIĞI:
+HAVA KUVVETLERİ KOMUTANLIĞI:
+JANDARMA GENEL KOMUTANLIĞI:
+
+MİKTAR
+KARTON
+CİLTLİ
+KAPAKLI
+5 Adet
+5 Adet
+İkişer Adet
+3 Adet
+300 Adet
+3 Adet
+300 Adet
+3 Adet
+1400 Adet
+
+SAHİL GÜVENLİK KOMUTANLIĞI:
+
+10 Adet
+
+KARARGAH, BİRLİK VE KURUMLAR:
+
+SATIŞ :
+Ordu Komutanlıklarına
+Kolordu Komutanlıklarına ( 4 ncü Kor.
+Hariç )
+KK Basımevi ve Basılı Evrak Depo
+Md.lüğüne
+P. Ok. K.lığına
+STOK :
+900 ncü Ord. Ana Dp. K.lığına
+
+-IVHİZMETE ÖZEL
+
+İkiyüzer Adet
+Yüzellişer
+Adet
+500 Adet
+1000 Adet
+
+500 Adet
+
+3 Adet
+
+HİZMETE ÖZEL
+YAYIN GELİŞTİRME ÖNERİ ÇİZELGESİ
+KİME
+:
+KİMDEN : ( Sb.ve Astb.lar tarafından yapılan önerilerde görev ve görev
+yeri belirtilecektir. )
+TARİH
+:
+BİRİNCİ KISIM YAYININ
+Yapılacak
+Seri
+Adı
+Basım Sayfa Madde Satır
+Nu.
+İşlem
+Nu.
+Fıkra
+Nu.
+Yeri ve
+(İptal, İlave
+ve
+Tarihi
+veya
+Bend
+Değişiklik)
+
+ÖNERİLEN ŞEKİL :
+
+İKİNCİ KISIM
+GEREKÇE
+(Öneri gerekçesi açıkça belirtilir. Bu kısım yetmez ise ilave kağıtlar
+kullanılabilir.)
+
+İMZA : (Sb. ve Astsb. lar tarafından yapılan önerilerde isim, rütbe ve
+sicil numarası yazılıp imza edilecektir.)
+NOT : (Her öneri için ayrı bir form doldurulacaktır.)
+-VHİZMETE ÖZEL
+
+HİZMETE ÖZEL
+
+BU SAYFA BOŞ BIRAKILMIŞTIR.
+
+-VIHİZMETE ÖZEL
+
+HİZMETE ÖZEL
+DEĞİŞİKLİK KAYIT ÇİZELGESİ
+DEĞİŞİKLİK EMRİNİN
+Sıra Nu.
+Tarih
+İşlem
+Sayısı
+Tarihi
+
+KONUSU
+
+-IXHİZMETE ÖZEL
+
+DEĞİŞİKLİĞİ İŞLEYENİN
+Rütbe ve
+Adı ve
+İmzası
+Sicili
+Soyadı
+
+HİZMETE ÖZEL
+DEĞİŞİKLİK KAYIT ÇİZELGESİ
+DEĞİŞİKLİK EMRİNİN
+Sıra Nu.
+Tarih
+İşlem
+Sayısı
+Tarihi
+
+KONUSU
+
+-XHİZMETE ÖZEL
+
+DEĞİŞİKLİĞİ İŞLEYENİN
+Rütbe ve
+Adı ve
+İmzası
+Sicili
+Soyadı
+
+HİZMETE ÖZEL
+İÇİNDEKİLER
+SAYFA
+NU.
+BİRİNCİ BÖLÜM
+GENEL ESASLAR
+1. Amaç
+2. Kapsam
+3. Tanımlar ve Kısaltmalar
+4. Yetki ve Sorumluluklar
+
+1-3
+1-3
+1-3
+1-4
+
+İKİNCİ BÖLÜM
+HK 33 E PİYADE TÜFEĞİNİN ÖZELLİKLERİ
+BİRİNCİ KISIM
+SİLAHIN TANITILMASI
+1. Genel Bilgiler
+2. Mevcut Modeller
+3. Hk 33 E Adedi Bilgileri
+4. HK 33 K E Adedi Bilgileri
+5. Ana Parçalar
+6. Ana Parçaların Tanıtılması
+7. İlave Parçalar
+8. İlave Parçaların Tanıtılması
+
+2-3
+2-3
+2-5
+2-5
+2-6
+2-6
+2-10
+2-10
+
+İKİNCİ KISIM
+ÇALIŞMA ESASLARI
+9. Çalışma Esasları
+10. Mekanizmanın Çalışma Prensipleri
+
+2-13
+2-16
+
+ÜÇÜNCÜ KISIM
+SÖKMEK VE TAKMAK
+11. Temizlemek İçin Tüfeğin Sökülmesi
+-XIHİZMETE ÖZEL
+
+2-18
+
+HİZMETE ÖZEL
+İÇİNDEKİLER
+
+12. Tüfeğin Tekrar Takılması
+13. Tüfeğin Gözü Kapalı Sökülüp Takılması ve Gece
+Kullanılması
+DÖRDÜNCÜ KISIM
+AYARLAR
+14. Döner Gezin Ayarlanması
+15. Askı Kayışının Kullanılması
+16. Mühimmat Çeşitleri
+
+SAYFA
+NU.
+2-22
+2-23
+
+2-23
+2-25
+2-28
+
+ÜÇÜNCÜ BÖLÜM
+BAKIM
+BİRİNCİ KISIM
+GENEL ESASLAR
+1. Genel
+2. Bakım
+3. Gerekli Malzemeler
+4. Genel Temizlik
+5. Günlük Bakım
+6. İşlerlik Testi
+7. Emniyet Kuralları
+8. Arıza Giderme Tablosu
+
+3-3
+3-3
+3-3
+3-3
+3-5
+3-5
+3-6
+3-6
+
+İKİNCİ KISIM
+BAKIM TALİMATLARI
+9. Atış Öncesi Bakım
+10. Feyyür Ayarı
+11. Gövdeyle Birlikte Namlu, Kurma Düzeni ve
+Nişangahlar
+12. Mekanizma
+-XIIHİZMETE ÖZEL
+
+3-7
+3-8
+3-9
+3-13
+
+HİZMETE ÖZEL
+İÇİNDEKİLER
+
+13. Kabza ve Tetik Tertibatı
+14. Komple Dipçik (Sabit Dipçik)
+15. Yerine Getiren Yay (Komple)
+16. Şarjör
+17. El Kundağı
+18. Askı Kayışı
+19. Oynar Dipçik
+20. Avadanlıklar
+21. HK-33 E Piyade Tüfeği Birinci ve İkinci Kademe
+Yetkileri
+
+SAYFA
+NU.
+3-18
+3-19
+3-20
+3-20
+3-20
+3-21
+3-21
+3-24
+3-27
+
+DÖRDÜNCÜ BÖLÜM
+NİŞANCILIK VE ATIŞ ESASLARI
+BİRİNCİ KISIM
+GENEL ESASLAR
+1. Nişancılık Eğitimi
+2. Tüfek Seçimi
+
+4-5
+4-6
+
+İKİNCİ KISIM
+İNSAN VÜCUDU VE ATIŞA ETKİSİ
+3. Adale ve Sinir Sistemi
+4. Vücudun Doğal Dengesi
+5. Tabii Nişan İstikametinin Bulunması
+6. Göz ve Nişan İlişkisi
+
+4-6
+4-7
+4-7
+4-8
+
+ÜÇÜNCÜ KISIM
+TÜFEĞE HAKİMİYET ESASLARI
+7. Sol El – Sol Dirsek
+8. Dipçiğin Omuz Çukuruna Yerleştirilmesi
+9. Kabza Kavramak
+-XIIIHİZMETE ÖZEL
+
+4-10
+4-11
+4-11
+
+HİZMETE ÖZEL
+İÇİNDEKİLER
+
+10. Sağ Kol ve Sağ Dirsek
+11. Kaynak Yapmak
+12. Rahat Bir Duruş
+13. Nefes Kesmek
+14. Tetik Kontrolü ve Tetik Düşürmek
+
+SAYFA
+NU.
+4-11
+4-12
+4-12
+4-12
+4-13
+
+DÖRDÜNCÜ KISIM
+NİŞAN VAZİYETLERİ
+15. Ayakta Desteksiz Nişan Vaziyeti
+16. Ayakta Destekli Nişan Vaziyeti
+17. Çömelerek Desteksiz Nişan Vaziyeti
+18. Çömelerek Destekli Nişan Vaziyeti
+19. Çökerek Desteksiz Nişan Vaziyeti
+20. Çökerek Destekli Nişan Vaziyeti
+21. Oturarak Desteksiz Nişan Vaziyeti
+22. Oturarak Destekli Nişan Vaziyeti
+23. Yatarak Desteksiz Nişan Vaziyeti
+24. Yatarak Destekli Nişan Vaziyeti
+25. Örtü ve Destek Gerisinden Nişan Vaziyeti
+26. Avcı Boy Çukurunda Nişan Vaziyeti
+27. Kalçadan (Hücum) Nişan Vaziyeti
+28. Hava Hedeflerine Nişan Vaziyeti
+
+4-14
+4-15
+4-16
+4-17
+4-18
+4-19
+4-20
+4-20
+4-21
+4-22
+4-22
+4-24
+4-24
+4-25
+
+BEŞİNCİ KISIM
+TÜFEĞE HAKİMİYET ESASLARININ ATIŞA
+ADAPTASYONU
+29. Rahat, Hareketsiz Duruş
+30. Doğru Nişan Resmi
+31. Nefes Kontrolü ve Nefes Kesmek
+32. Tetik Kontrolü ve Tetik Düşürmek
+-XIVHİZMETE ÖZEL
+
+4-28
+4-29
+4-31
+4-31
+
+HİZMETE ÖZEL
+İÇİNDEKİLER
+
+33. Nişana Devam ve Çıkış Noktasını Söylemek
+
+SAYFA
+NU.
+4-32
+
+ALTINCI KISIM
+HAZIRLAYICI NİŞANCILIK EĞİTİMİ
+34. Doğru Nişan Alma-Nişan Resmi
+35. Üç Köşe Teşkili
+36. Kuru Tetik Çalışması
+37. Manevra Mermisi ile Atış
+38. Havalı Tüfek ile Atış
+
+4-33
+4-33
+4-34
+4-35
+4-35
+
+YEDİNCİ KISIM
+25 METRE ÖĞRETİM ATIŞI
+39 Atışlı Üç Köşe Teşkili (Öğretim Atışı)
+40. Nişan Hattı Ayarı (Sıfırlama Atışı)
+41. Küçük Ölçekli Hedeflere Atış-Geri Besleme
+42. Atış Hataları
+
+4-35
+4-37
+4-38
+4-40
+
+SEKİZİNCİ KISIM
+KESKİN NİŞANCI EĞİTİMİ
+43. Genel Esaslar
+44. Keskin Nişancı Silahı
+45. Keskin Nişancı Seçimi
+46. Keskin Nişancı Eğitimi
+47. Nişan Dürbününün Takılması
+48. Nişan Dürbününün Çıkarılması
+49. Nişan Dürbününün Sıfırlanması
+
+4-40
+4-41
+4-41
+4-41
+4-42
+4-43
+4-44
+
+DOKUZUNCU KISIM
+OTOMATİK ATIŞ
+50. Genel Esaslar
+51. Otomatik Atış Yapma Esasları
+
+4-46
+4-46
+
+-XVHİZMETE ÖZEL
+
+HİZMETE ÖZEL
+İÇİNDEKİLER
+SAYFA
+NU.
+ONUNCU KISIM
+TÜFEK BOMBASI İLE KULLANMA
+52. Tüfek Bombası Atma
+
+4-47
+EKLER
+
+REF-1
+ALF-1
+
+İLGİLİ (REFERANS) YAYINLAR
+ALFABETİK FİHRİST
+
+-XVIHİZMETE ÖZEL
+
+HİZMETE ÖZEL
+
+BİRİNCİ BÖLÜM
+GENEL ESASLAR
+1. AMAÇ
+2. KAPSAM
+3. TANIMLAR VE KISALTMALAR
+4. YETKİ VE SORUMLULUKLAR
+
+1-1
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+
+BU SAYFA BOŞ BIRAKILMIŞTIR.
+
+1-2
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+BİRİNCİ BÖLÜM
+GENEL ESASLAR
+1. AMAÇ :
+Bu yayın HK 33 E Piyade Tüfeğinin kullanılmasına, bakımının
+yapılmasına, nişancılık eğitimi ve atışının yapılmasına esas teşkil
+etmek üzere hazırlanmıştır.
+2. KAPSAM :
+Bu talimname HK 33 E Piyade Tüfeğinin özellikleri, çalışma esas-ları,
+kullanımı, bakım esasları, nişancılığı ve atışının yapılması ile ilgili
+bilgileri kapsar.
+3. TANIMLAR VE KISALTMALAR :
+a. Bakım : Ordu malını hizmete elverişli durumda tutmak veya
+hizmete elverişsiz durumda bulunan ordu malını hizmete elverişli
+duruma getirmek için yapılan işlerdir.
+b. Değiştirme : Hizmete elverişli olmayan herhangi bir parça veya
+komple parçayı sökerek yeni veya yenileştirilmiş olanı takmaktır.
+c. HK : Heckler ve Koch (Silahı imal eden firmanın adı).
+ç. Koruyucu Bakım : Ordu malında arıza ve aksaklıklar meydana
+gelmeden ve gelmemesi için yapılan faaliyetlerin tümüdür. Bu
+faaliyetler, muayene, temizleme, sıkıştırma, basit ayarlama basit ve
+mahdut parça değiştirme ve bütünleme işerini kapsar.
+d. Ordu Malı : Silahlı Kuvvetlerin elinde bulunan her çeşit taşınan
+veya taşınmayan devlet malıdır.
+e. Onarım : Arızalanarak veya herhangi bir nedenle hasar görerek
+hizmete elverişsiz duruma gelen ordu malının yeniden hizmete elverişli
+hale getirilmesi için yapılan faaliyetlerin tümüdür.
+f. Periyodik Bakım : Belirli zaman aralıkları ile yapılan koruyucu
+bakımdır.
+g. Yenileştirme : Arızalı malzemeyi, parçalara ayırıp her bir ana
+parçasını muayene etmek, içlerinden hizmete elverişli olanları
+yenileştirilmiş veya yeni parçalarla, tali veya komple parçalarla
+birleştirip yenisi ile mukayese edilebilir bir duruma getirmektir.
+1-3
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+4. YETKİ VE SORUMLULUKLAR :
+a. Bu yayının içerisindeki konuların uygulanmasından kadrosunda HK
+33 Piyade Tüfeği bulunan tüm komutanlıklar sorumludur.
+b. Bu talimname içerisindeki bilgilerin uygulanmasından HK 33
+Piyade Tüfeğini kullanan personel, personelin eğitilmesinden ve eğitilen
+konuların uygulanmasından manga komutanlarından itibaren sıralı
+birlik komutanları sorumludur.
+
+1-4
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+İKİNCİ BÖLÜM
+HK 33 E PİYADE TÜFEĞİNİN ÖZELLİKLERİ
+BİRİNCİ KISIM
+SİLAHIN TANITILMASI
+1. GENEL BİLGİLER
+2. MEVCUT MODELLER
+3. HK 33 E ADEDİ BİLGİLERİ
+4. HK 33 K E ADEDİ BİLGİLERİ
+5. ANA PARÇALAR
+6. ANA PARÇALARIN TANITILMASI
+7. İLAVE PARÇALAR
+8. İLAVE PARÇALARIN TANITILMASI
+İKİNCİ KISIM
+ÇALIŞMA ESASLARI
+9. ÇALIŞMA ESASLARI
+10. MEKANİZMANIN ÇALIŞMA PRENSİPLERİ
+ÜÇÜNCÜ KISIM
+SÖKMEK VE TAKMAK
+11. TEMİZLEMEK İÇİN TÜFEĞİN SÖKÜLMESİ
+12. TÜFEĞİN TEKRAR TAKILMASI
+13. TÜFEĞİN GÖZÜ KAPALI SÖKÜLÜP TAKILMASI VE GECE
+KULLANILMASI
+DÖRDÜNCÜ KISIM
+AYARLAR
+14. DÖNER GEZİN AYARLANMASI
+15. ASKI KAYIŞININ KULLANILMASI
+16. MÜHİMMAT ÇEŞİTLERİ
+2-1
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+
+BU SAYFA BOŞ BIRAKILMIŞTIR.
+
+2-2
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+İKİNCİ BÖLÜM
+HK 33 E PİYADE TÜFEĞİNİN ÖZELLİKLERİ
+BİRİNCİ KISIM
+SİLAHIN TANITILMASI
+1. GENEL BİLGİLER :
+5,56 mm x 45 (NATO) çaplı HK 33 E Piyade Tüfeği; sabit namlulu,
+kilitlemeli mekanizmalı, geri tepme etkisiyle çalışan bir tüfek olup 25/30
+atımlık şarjörden beslenmektedir.
+2. MEVCUT MODELLER:
+a. Sabit dipçikli tüfek (kasatura da eklenebilir) (Şekil 2-1).
+b. Oynar dipçikli tüfek (Şekil 2-2).
+c. Çatal ayaklı tüfek (Şekil 2-3).
+ç. Dürbün takılmış keskin nişancı tüfeği (Şekil 2-4).
+d. HK 33 K E tüfeği (Şekil 2-5).
+
+Şekil 2-1 Sabit Dipçikli Tüfek.
+
+Şekil 2-2 Oynar Dipçikli Tüfek.
+2-3
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+
+Şekil 2-3 Çatal Ayaklı Tüfek.
+
+Şekil 2-4 Dürbün Takılmış Keskin Nişancı Tüfeği.
+
+2-4
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+Şekil 2-5 HK 33 K E Tüfeği.
+3. HK 33 E ADEDİ BİLGİLERİ:
+Çapı
+:5,56 mm x 45 (NATO)
+Sabit dipçikle silahın uzunluğu
+:920 mm
+Oynar dipçikle silahın uzunluğu
+:735 mm
+Gez-arpacık mesafesi
+:480 mm
+Namlu uzunluğu
+:390 mm
+Yivli kısmın uzunluğu
+:178 mm
+Sabit dipçikle şarjör olmadan silahın ağırlığı :3,90 kg
+25 fişeklik boş çelik şarjörün ağırlığı
+:250 g
+30 fişeklik boş çelik şarjörün ağırlığı
+:270 g
+Fişek ağırlığı
+:12 g
+Dakikadaki atım miktarı
+:750 adet
+İlk hızı
+:885 m/sn
+Namlu ağzı enerjisi
+:1.580 J
+Nişangah menzili
+:200, 300, 400 m
+Tesirli menzili
+:400 m
+Azami menzili
+:3.800 m
+Yiv adedi
+:6 adet
+4. HK 33 K E ADEDİ BİLGİLERİ :
+Çapı
+:5,56 mm x 45 (NATO)
+Sabit dipçikle silahın uzunluğu
+:865 mm
+İçe girmiş dipçikle silahın uzunluğu
+:675 mm
+Gez-arpacık mesafesi
+:480 mm
+Namlu uzunluğu
+:322 mm
+Yivli kısmın uzunluğu
+:178 mm
+Sabit dipçikle şarjör olmadan silahın ağırlığı :3,92 kg
+25 fişeklik boş çelik şarjörün ağırlığı
+:250 g
+30 fişeklik boş çelik şarjörün ağırlığı
+:270 g
+Fişek ağırlığı
+:12 g
+Dakikadaki atım miktarı
+:700 adet
+İlk hızı
+:840 m/sn
+Namlu ağzı enerjisi
+:1.410 J
+Nişangah menzili
+:200, 300, 400 m
+Tesirli menzili
+:400 m
+Azami menzili
+:3.800 m
+2-5
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+Yiv adedi
+
+:6 adet
+
+NOT : HK 33 K E silahı ile tüfek bombası atılamaz.
+5. ANA PARÇALAR : (Şekil 2-6)
+a. Namlu ile komple gövde, kurma düzeni ve nişangahlar,
+b. Mekanizma,
+c. Kabza ve tetik düzeni,
+ç. Dipçik,
+d. El kundağı,
+e. Şarjör.
+
+Şekil 2-6 Ana Parçaları.
+6. ANA PARÇALARIN TANITILMASI :
+a. Namlu ile Komple Gövde, Kurma Düzeni ve Nişangahlar:
+Komple gövde namlu, kurma düzeni ve nişangahları birleştirir. Bütün
+ana parçalar bu grubun içindedir veya bağlıdır (Şekil 2-7).
+Namlu, namlu tespit parçasına preslenmiş ve perçinlenmiştir. Nam-lu
+ağzına aynı zamanda bombaatara yataklık yapan bir alev gizleyen
+takılmaktadır. Kurma düzeni namlu üstüne yerleştirilmiştir. Elle çalışma prensibine göre kullanılır ve mekanizmayı arka pozisyonda tutar.
+Nişangah tertibatı arpacık ve döner gezden oluşmaktadır.
+Döner gez 3 delikli konum ve açık “V” nişangahından oluşur.
+Döner gez 200, 300 ve 400 metre menziller için ayarlanabilir.
+Döner gez üzerinde alçalış, yükseliş ve yan ayar için sıfırlama
+yapılabilmektedir.
+2-6
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+
+Şekil 2-7 Namlu ile Komple Gövde,
+Kurma Düzeni ve Nişangahlar.
+b. Mekanizma: Mekanizma şu parçalardan oluşur (Şekil 2-8):
+(1) Yerine getiren yay ve mili yuvası ile mekanizma gövdesi,
+(2) Yerine getiren yay ve mili,
+(3) Mekanizma başlığı ve kilitleme makaraları, tırnak yayı,
+(4) İğne hamili,
+(5) Ateşleme iğnesi yayı,
+(6) Ateşleme iğnesi.
+Mekanizma tertibatı mekanizma gövdesi ile irtibatlandırılmıştır.
+Mekanizma ateşleme sırasında namluyu kapatır, gövde içinde hareket
+eder, fişeği namluya sürer, boş kovanı dışarıya çeker ve horozu kurar.
+c. Kabza ve Tetik Düzeni : Kabza komple tetik düzenine yataklık
+yapar ve kabza bağlama pimi vasıtasıyla gövdeye bağlanır. Emniyet
+mandalı tetik düzenini kabzaya bağlar (Şekil 2-9).
+ç. Dipçik : Sabit dipçik gövdeyi arka taraftan kapatır, komple
+gövdeye dipçik bağlama pimi ile tutturulmuştur (Şekil 2-10).
+Askı kayışı bağlama yeri dipçik üzerine perçinlenmiştir. Aynı
+zamanda tüfeği sökerken dipçik ve el kundağı bağlama pimleri dipçik
+tabanı tespit kovanları içine konur.
+d. El kundağı : Sökülebilir el kundağı namluyu alt taraftan korur.
+Silaha el kundağı bağlama pimi ile bağlanır (Şekil 2-11).
+Askı kayışı el kundağı üzerinde bulunan ayar halkası vasıtasıyla hızlı
+şekilde ayarlanır.
+El kundağı altındaki yassı yay çatal ayağın takılabilmesini sağlar.
+2-7
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+
+Şekil 2-8 Mekanizma.
+
+2-8
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+
+Dipçik
+bağlama pimi
+
+Şekil 2-9 Kabza ve Tetik Düzeni
+Şekil 2-10 Sabit Dipçik.
+
+2-9
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+
+Şekil 2-11 El Kundağı.
+e. Şarjör : Şarjör hafif metalden imal edilmiştir ve 25/30 fişek
+almaktadır (Şekil 2-12). Şarjör şunlardan oluşur;
+(1) Şarjör gövdesi,
+(2) Şarjör kapağı,
+(3) Gerdel yayı ve kilit plakası.
+
+2-10
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+
+Şekil 2-12 Şarjör.
+7. İLAVE PARÇALAR:
+a. Oynar dipçik,
+b. Çatal ayak,
+c. Dürbün,
+ç. Manevra cihazı,
+d. Manevra mermileri özel mekanizması,
+e. Askı kayışıdır.
+8. İLAVE PARÇALARIN TANITILMASI:
+a. Oynar Dipçik: Sabit dipçik yerine oynar dipçik takılabilir. Oluklu
+dipçik kolları tüfek gövdesi üzerindeki kanallarla irtibatlıdır. Oluklu
+dipçik kolları içe girmiş veya dışa çıkık durumdayken kilit mandalı
+tarafından tespit edilmektedir. Dipçik bağlama başlığı üzerine askı
+kayışı bağlama parçası perçinlenmiştir (Şekil 2-13).
+b. Çatal Ayak: Çatal ayak katlanabilir ve sökülebilir şekilde el kundağının üzerine yerleştirilmiştir ve tüfeğin ön desteği olarak kullanılır.
+Tespit yatağı çatal ayağın katlanmasını engeller (Şekil 2-14).
+
+2-11
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+
+Şekil 2-13 Oynar Dipçik.
+
+Şekil 2-14 Çatal Ayak.
+c. Dürbün:Dürbün yatağına iki vida ile sabitlenir.
+Silahın komple gövdesi herhangi bir değiştirme yapılmadan
+doğrudan dürbünün monte edilmesine uygun olarak tasarlanmıştır
+(Şekil 2-15).
+ç. Manevra Mermileri Özel Mekanizması : Manevra mermilerini
+kullanımında manevra cihazı ile birlikte kullanılan özel manevra
+mekanizması standart mekanizmanın yerine takılır. Kromla kaplı
+manevra cihazı alev gizleyenin yerine takılır. Manevra cihazı
+üzerindeki gaz ayar piminin ayarı fişek dip tablası ile yapılmaktadır
+(Şekil 2-16).
+d. Manevra Cihazı : Manevra cihazı ile manevra atışı yapılırken alev
+gizleyen sökülür, manevra cihazı namluya vidalanır. Manevra cihazı
+2-12
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+üzerindeki gaz ayar piminin ayarı fişek dip tablası ile yapılmaktadır
+(Şekil 2-16).
+
+Şekil 2-15 Dürbün.
+
+Şekil 2-16 Manevra Cihazı.
+
+Şekil 2-17 Askı Kayışı.
+2-13
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+e. Askı Kayışı : Askı kayışı tüfeği taşımaya yarar ve el kundağı
+üstündeki ayar halkasına bağlandığı zaman tüfek kolaylıkla bütün
+nişan vaziyetlerinde kullanılabilir (Şekil 2-17).
+İKİNCİ KISIM
+ÇALIŞMA ESASLARI
+9. ÇALIŞMA ESASLARI:
+a. Şarjörü Doldurma : Bir el ile şarjörü tutulur, diğer el ise şarjör
+kenarına fişek yerleştirilir ve kenarın altına doğru baş parmakla en üst
+fişeği bastırılır (Şekil 2-18).
+
+Şekil 2-18 Şarjörü Doldurma.
+b. Şarjörü Boşaltma : Bir elle şarjör tutulur. Fişeğin ucu ön tarafta
+olmalıdır. Bir tahta parçası veya fişek vasıtasıyla üstteki ikinci fişek
+aşağı doğru bastırılır, en üsteki fişek kendiliğinden dışarı çıkar.
+c. Emniyet Mandalı Atış Durumları : Emniyet mandalı kabzanın her
+iki tarafına yerleştirilmiş olup üzerindeki beyaz işaretlerden birine
+getirmek suretiyle silahın atış durumu belirlenir.
+ç. Emniyete Almak: Emniyet mandalı “Emniyet”
+durumuna
+getirilir. Bu durumda silah ateş almaz. “Emniyet” durumunda iken
+kurma kolu çekilerek silah atışa hazır duruma getirilir (Şekil 2-19).
+2-14
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+d. Ateş etmek:
+(1) Tek tek: Emniyet mandalı
+2-20).
+(2) Üçlü darbe: Emniyet mandalı
+getirilmelidir (Şekil 2-21).
+(3) Seri: Emniyet mandalı
+konumuna getirilmelidir (Şekil 2-22).
+
+konumuna getirilmelidir (Şekil
+konumuna
+
+Şekil 2-19 Emniyete Almak.
+
+Şekil 2-20 Tek Tek Ateş Etmek.
+e. Şarjörü Takma ve Çıkarma:
+(1) Silah emniyete alınır.
+(2) Şarjör, şarjör yuvasına çıt sesi duyulana kadar sokulur (Şekil 223).
+(3) Şarjörü çıkarmak için şarjör çıkarma mandalına basılır (Şekil 224).
+
+2-15
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+
+Soldan
+
+Sağdan
+
+Şekil 2-21 Üçlü Darbeler Halinde Ateş Etmek.
+
+Şekil 2-22 Seri Ateş Etmek.
+
+Şekil 2-23 Şarjör Takma.
+f. Tüfeği Doldurma :
+(1) Silah emniyete alınır.
+(2) Kurma kolu sol elle arka muhafazadaki yuvayı tutana kadar
+çekilir. (Şekil 2-25).
+2-16
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+(3) Dolu şarjör yuvasına çıt sesi duyulana kadar sokulur (Şekil 223).
+(4) Kurma kolu düşürüldükten sonra silah dolu ve emniyettedir.
+(Şekil 2-26).
+
+Şekil 2-24 Şarjör Çıkarma.
+
+Şekil 2-25 Kurma Kolunu Çekme.
+10. MEKANİZMANIN ÇALIŞMA PRENSİPLERİ :
+Silah doldurulur, kurulur ve atışa hazır duruma getirilir. Tetik
+çekilince kurulu olan horoz kilitten kurtulur, iğneye çarparak kapsülü
+ateşler. Barut gazı mermiyi namlu içinde ileriye doğru iter. Aynı
+zamanda kovan dip tablasına da etki eder. Kovan dip tablası gaz
+basıncının bir kısmını mekanizma başına intikal ettirir ve bu şekilde
+geriye doğru hareket başlamış olur.
+2-17
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+
+Şekil 2-26 Kurma Kolunu Düşürme.
+Böylece mermi namluyu terk edinceye kadar kilitli kalan makaralar
+mermi namlu ağzını terk ettikten sonra iğne hamiline baskı yaparak
+mekanizma gövdesine hareket verirler. Kilit makaraları namlu tespit
+parçalarındaki yuvadan çıkar ve iğne hamilinin meyilli yüzüne
+bastırırlar. İğne hamili geri kayar ve kilit makaraları mekanizma kilidini
+açabilecek mesafeye erişinceye kadar (mekanizma başı içindeki)
+yuvaya girerler (Şekil 2-27).
+Fişek
+
+Namlu
+
+Mekanizma başı
+
+Namlu tespit parçası
+
+İğne
+
+İğne hamili
+
+Kilitleme makaraları
+
+Mekanizma gövdesi
+
+Şekil 2-27 Mekanizma Kilitli Durumda.
+2-18
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+Kilit parçası çıkıntısıyla mekanizma gövdesine çarpar ve geri
+hareketi hızlandırır. Geriye gidiş sırasında tahdit çenesi mekanizma
+başından kurtulur.
+Mekanizma başı ve gövdesi birbirinden ayrılmakta ve sonra tekrar
+kilitlenmektedirler. Mekanizma başı geri giderken horoz kurulur, yerine
+getiren yay sıkışır, boş kovan tırnak tarafından çekilir, kovan boş kovan
+atacağına çarpar ve dışarı fırlatılır.
+Mekanizma nihayet tampona çarpar ve durur. Silah tekrar atışa hazır
+duruma gelir (Şekil 2-28).
+,
+
+Şekil 2-28 Mekanizma Kilitten Kurtulmuş Durumda.
+ÜÇÜNCÜ KISIM
+SÖKMEK VE TAKMAK
+11. TEMİZLEMEK İÇİN TÜFEĞİN SÖKÜLMESİ :
+a. Silah emniyete alınır,
+b. Şarjör çıkartılır,
+c. Kurma kolu geriye çekilerek namluda sürülü fişek olup olmadığı
+kontrol edilir ve kurma kolu ileri doğru serbest bırakılır,
+ç. Üst gerdaneden askı kayışı çıkartılır, dipçik bağlama pimi çıkartılır
+ve dipçik tabanı tespit kovanı içine sokulur,
+d. Dipçik geri çekilir ve çıkartılır (Şekil 2-29),
+e. Kabza ve tetik düzeni serbest bırakılır,
+f. Kurma kolu yardımı ile mekanizma ve yerine getiren yay geriye
+alınır ve dışarı çıkan parçalar tutulur (Şekil 2-30).
+2-19
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+g. Mekanizmanın Sökülmesi:
+(1) Yerine getiren yay en geride iken yerine getiren yay ve mili
+yuvası bir miktar açı yapacak şekilde çekilmelidir,
+(2) Mekanizma başlığı 900 sağa çevrilerek mekanizma
+tertibatından ayrılır,
+(3) Kilitleme makaraları mekanizma gövdesinden kurtulana kadar
+döndürülür,
+(4) İğne yayı ve iğne hamili sökülür. (Şekil 2-31, 2-32).
+
+Şekil 2-29 Dipçiğin Sökülmesi.
+
+Şekil 2-30 Mekanizmanın Çıkarılması.
+2-20
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+
+Şekil 2-31 Mekanizmanın Sökülmesi.
+
+Şekil 2-32 Kilitleme Makaraları, İğne
+Yayı ile İğne Hamilinin Sökülmesi.
+ğ. Mekanizmanın Takılması :Mekanizmanın takılması sökme sırasının tersi uygulanarak yapılır. Mekanizma başını mekanizma başının
+meyilli yüzeyi tahdit çenesinin altına gelecek şekilde yerleştirilir. Tahdit
+çenesi tarafından kilitlenme sağlanıncaya kadar mekanizma başı itilir,
+bu durumda mekanizma başı 5 mm kadar ileriye çıkartılır. Mekanizma
+başı alt kısımdaki kanallar mekanizma gövdesi kanal-larıyla aynı yöne
+gelecek şekilde döndürülür.
+2-21
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+h. Tetik Tertibatı ile Birlikte Kabzanın Sökülmesi :
+(1) Tetik çekilir,
+(2) Emniyet mandalı dikey duruma getirilir ve çekilerek çıkartılır,
+(3) Tetik düzeni, muhafazasından çıkartılır.
+NOT : Tetik tertibatı muhafazasının ayrıntılı sökülmesi sadece
+teknik (silah teknisyeni) personel tarafından yapılabilir. Eğer tetik
+tertibatı muhafazası ciddi şekilde kirlenmiş ise temiz bir çözücü
+içinde yıkanabilir.
+ı. Kabza ve Tetik Tertibatının Sökülmesi :
+(1) Tetik komuta manivelası aşağı bastırılır ve emniyet mandalını
+dik olarak yukarıyı gösterene kadar döndürülür (Şekil 2-33),
+(2) Sağ emniyet mandalı ayrılır ve emniyet mili sola çekilir,
+(3) Tetik muhafazası sökülür,
+(4) Daha fazla sökme işlemi sadece teknik personel tarafından
+yapılmalıdır,
+(5) Yoğun kirlenme durumlarında tetik muhafazası temiz bir
+çözücü ile temizlenebilir.
+i. Tüfek Kabzasının ve Tetik Tertibatının Takılması:
+(1) Komple tetik tertibatı kabza kasasına sokulur. Eğer gerekirse
+komple tetik tertibatının kabzanın tabanıyla temas halinde olduğundan
+emin olmak için tetik muhafazası kabza kasasının içine vurulur.
+(2) Emniyet mandalı emniyet miliyle birlikte silah kabzasının
+solunda bulunan açıklığın içine takılır ve tetik muhafazasının içindeki
+boşluğa emniyet milinin tırnağı sokulur. Emniyet mandalı bu anda dik
+konumdadır.
+(3) Tetik komuta manivelası tetik komuta manivelası yayı
+baskısının aksine aşağı doğru ittirilir. Çeneli tetik çarkı söküldüğünde
+veya temizlendiğinde yerinden oynayabilir veya tahdit çenesinden
+aşağı doğru kayabilir. Böyle bir durumda emniyet mandalı emniyet
+miliyle birlikte içeri ancak kuvvet kullanarak sokulabilir. Çeneli tetik
+çarkı emniyet mandalını yavaşça arkaya ve öne döndürmek suretiyle
+tekrar emniyetli çalışma pozisyonuna getirilebilir.
+2-22
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+
+Şekil 2-33 Tetik Komuta
+Manivelasını Bastırma.
+(4) Temas etme sesi duyulana kadar emniyet mandalı emniyet mili
+ile birlikte tüfek kabzasının içine ittirilir.
+(5) Tetik komuta manivelası serbest bırakılır.
+(6) Emniyet mandalı sağdan emniyet mili üzerine takılır, mandalı
+tüfek kabzası üstüne beyaz işarete gelene kadar bastırılır ve kolu ok
+yönünde “S (EMNİYET)”e gelene kadar döndürülür.
+12. TÜFEĞİN TEKRAR TAKILMASI :
+a. El kundağı takılır,
+b. Monte edilmiş mekanizma yerine getiren yay ile birlikte komple
+gövdenin içine sokulur,
+c. Kabza ve tetik tertibatını takılır (kabza üstündeki emniyet mandalı
+“S” ye getirilir),
+ç. Sabit veya oynar dipçik sokulur ve dipçik bağlama pimi takılır,
+d. Askı kayışı takılır,
+e. Silahın doğru bir şekilde tekrar takıldığı çeşitli tetik düşürme
+çalışmaları yapılarak kontrol edilir.
+
+2-23
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+13. TÜFEĞİN GÖZÜ KAPALI SÖKÜLÜP TAKILMASI VE GECE
+KULLANILMASI
+a. HK-33 P. Tf.nin geceleyin tam karanlıkta veya gündüz gözler
+bandaj ile kapatılarak sökülüp takılma eğitimi yaptırılmalıdır. Gözü
+kapalı sökme 2 dakikada takma 2 dakikada, tamamlanmalıdır.
+b. Silahın geceleyin etkin olarak kullanılması konusunda ayrıntılı bilgi
+için TEK 23-01 Piyade Tüfeği ile Mekanik, Nişancılık ve Arış Eğitimi
+Kılavuzu Sayfa 3-111 (GECE ATIŞ ESASLARI)’e bakınız.
+DÖRDÜNCÜ KISIM
+AYARLAR
+14. DÖNER GEZİN AYARLANMASI:
+Eğer ateşleme esnasında tüfeğin sıfırlanmasına ihtiyaç duyulursa,
+bu sadece gezin yükseliş ve alçalış ayarı ve yan ayarının yapılmasıyla
+olur.
+a. Yükseliş ve Alçalış Ayarının Yapılması:
+(1) Yükseliş ve alçalış ayarlama aparatı döner gezin içine sokulur.
+Aparatın çıkıntıları tespit cıvatalarının iki girintisine temas etmelidir
+(Şekil 2-34).
+(2) Philips tornavidası ile yükseliş ve alçalış ayarlama aparatının
+içine bastırılır ve orada tutulur.
+(3) Döner gez istenilen yönde elle döndürülür (vuruş noktasını
+alçaltmak için saat yönünde, vuruş noktasını yükseltmek için saatin
+tersi yönde çevrilir). Her ¼ döndürüş, vuruş noktasını 100 m’de 4 cm
+hareket ettirir.
+(4) Ayarlamadan sonra tornavida ile yükseliş ve alçalış ayarlama
+aparatı çıkartılır.
+(5) Tespit cıvataları tekrar anahtar yuvalarına girer.
+(6) Döner gez istenilen menzile getirilerek alçalış ve yükseliş
+ayarı tamamlanır.
+b. Yan Ayarının Yapılması :
+(1) Vuruş Noktası Solda : Nişangah kaidesinin üstündeki tespit
+vidası gevşetilir. İhtiyaca göre yan ayar vidası saat yönünün tersine
+çevrilir. Ayarlamadan sonra tespit vidası sıkıştırılır (Şekil 2-35, 2-36).
+2-24
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+(2) Vuruş noktası sağda : Nişangah kaidesinin üstündeki tespit
+vidası gevşetilir. İhtiyaca göre yan ayar vidası saat yönünde çevrilir.
+Ayarlamadan sonra tespit vidası sıkıştırılmalıdır (Şekil 2-35, 2-36).
+NOT : Yan ayar vidasının her tam dönüşünde vuruş noktası 100
+m’de 15,6 cm kayar.
+
+Şekil 2-34 Yükseliş ve Alçalış Ayarı.
+
+Şekil 2-35 Tespit Vidasının
+Gevşetilmesi.
+
+Şekil 2-36 Yan Ayar
+Vidasının Döndürülmesi.
+
+2-25
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+15. ASKI KAYIŞININ KULLANILMASI :
+a. Askı kayışı her er için askı kayış halkasının ayarlanmasıyla doğru
+uzunluğa getirilir. Taşıma kayışının doğru uzunluğa getirilmesi istenilen
+ateş etme pozisyonunun kontrolünü etkiler (Şekil 2-42).
+b. Silah erin önünde asılı olarak taşınacağı zaman 1 numaralı kayış
+kısmı sırtından dönmeli, aynı anda 2 numaralı kayış kısmı göğsünün
+etrafından dönmelidir (Şekil 2-37).
+
+Şekil 2-37 Askı Kayışının
+Kullanılması.
+c. Askı kayışını sıradan askı kayışı gibi kullanılacağı zaman gerdane
+kancası kayış tokasına tutturulur. Silahın önde, arkada, omuzda asılı
+ve elde taşınması Şekil 2-38, 2-39, 240 ve 2-41’dedir.
+2-26
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+
+Şekil 2-38 Silahın Önde Asılı
+Olarak Taşınması.
+
+Şekil 2-39 Silahın Arkaya
+Asılı Olarak Taşınması.
+2-27
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+
+Şekil 2-40 Silahın
+Omuzda Asılı Taşınması.
+
+Şekil 2-41 Silahın Elde
+Taşınması.
+
+Şekil 2-42 Askı Kayışının Nişan
+Vaziyetlerinde Kullanılması.
+2-28
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+16. MÜHİMMAT ÇEŞİTLERİ (Şekil 2-43):
+a. Normal Fişek : Atış eğitiminde ve muharebede kullanılır.
+Çekirdeği bakır renginde kovanı sarı pirinç rengindedir.
+b. Yüksek Basınç Test Fişeği : Fabrikalarda silahın teknik testlerinde kullanılır.
+c. İzli Fişek : Atışın gözetlenmesi, yangın ve işaret maksadıyla
+kullanılır. Çekirdeğin ucu kırmızıya boyanmıştır.
+ç. Eğitim Fişeği : Eğitim için kullanılır. Çekirdek bakır renkli kovan
+yivlidir.
+d. Manevra Fişeği : Atışları taklit etmek, işaret ve selamlama
+maksadıyla kullanılır. Çekirdeği yoktur. Ağzı büzülü kırmızıya
+boyanmıştır.
+e. Tüfek Bombası Fişeği : Tüfek bombası atmak için kullanılır.
+Çekirdeği yoktur. Ağzı büzülü yeşile boyanmıştır.
+
+NORMAL FİŞEK
+ATIŞ EĞİTİMİNDE VE
+MUHAREBEDE
+
+EĞİTİM
+EĞİTİM İÇİN KULLANILIR
+
+YÜKSEK BASINÇ TEST FİŞEĞİ
+HAFİF ZIRHLI ARAÇALRA,
+BARINAKLARA VE PERSONELE
+
+MANEVRA FİŞEĞİ
+ATIŞLARI TAKLİT ETMEK İÇİN VE
+SELAMLAMA MAKSADIYLA
+KULLANILIR
+
+İZLİ FİŞEK
+ATIŞ GÖZETLENMESİ YANGIN VE
+İŞARET MAKSADIYLA
+
+TÜFEK BOMBASI FİŞEĞİ
+TÜFEK BOMBASI ATMAK İÇİN
+
+Şekil 2-43 Mühimmat Çeşitleri.
+2-29
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+ÜÇÜNCÜ BÖLÜM
+BAKIM
+BİRİNCİ KISIM
+GENEL ESASLARI
+1. GENEL
+2. BAKIM
+3. GEREKLİ MALZEMELER
+4. GENEL TEMİZLİK
+5. GÜNLÜK BAKIM
+6. İŞLERLİK TESTİ
+7. EMNİYET KURALLARI
+8. ARIZA GİDERME TABLOSU
+İKİNCİ KISIM
+BAKIM TALİMATLARI
+9. ATIŞ ÖNCESİ BAKIM
+10. FEYYÜR AYARI
+11. GÖVDEYLE BİRLİKTE NAMLU, KURMA DÜZENİ VE
+NİŞANGAHLAR
+12. MEKANİZMA
+13. KABZA VE TETİK TERTİBATI
+14. KOMPLE DİPÇİK (SABİT DİPÇİK)
+15. YERİNE GETİREN YAY (KOMPLE)
+16. ŞARJÖR
+17. EL KUNDAĞI
+18. ASKI KAYIŞI
+19. OYNAR DİPÇİK
+20. AVADANLIKLAR
+21. HK 33 E PİYADE TÜFEĞİ BİRİNCİ VE İKİNCİ KADEME
+YETKİLERİ
+
+3-1
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+
+BU SAYFA BOŞ BIRAKILMIŞTIR.
+
+3-2
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+ÜÇÜNCÜ BÖLÜM
+BAKIM
+BİRİNCİ KISIM
+GENEL ESASLAR
+1. GENEL :
+a. Bakım ihtiyacı olan silahlar kontrol, muayene ve periyodik bakımlarda ortaya çıkar.
+b. Arızalı silahlar teknik personel tarafından anında tamir
+edilmelidir.
+2. BAKIM:
+a. Tutukluk ve kötü atış halinde silah, arızanın nedenini ortaya
+çıkarmak üzere incelenmelidir.
+b. Bakım Ekibi Silah Hakkında Şu Bilgilere Sahip Olmalıdır:
+(1) Silahın yapısı ve çalışma prensipleri,
+(2) Parçaların teknik özellikleri,
+(3) Kontrol aletlerinin kullanılması,
+(4) Silahın muayenesinin doğru ve muntazam yapılması.
+3. GEREKLİ MALZEMELER:
+a. Silahın temizlenmesi ve korunması için şu malzemeler
+gerekmektedir:
+(1) 5,56 mm çaplı silahlar için temizlik çantası (Şekil 3-1),
+(2) Fişek ve namlu yatağı fırçaları,
+(3) Temiz bez,
+(4) Katlanabilir harbi,
+(5) Çok maksatlı pas giderici yağ.
+b. Silah asla şu malzemeler kullanılarak temizlenmez:
+(1) Metalik maddeler,
+(2) Sentetik malzemeler (naylon, perlon, vb.) (özellikle namlu
+sıcakken),
+(3) Kimyasal çözücüler (petrol eteri, trikloretilen vb.),
+(4) Su.
+4. GENEL TEMİZLİK:
+a. Tüfek sökülür,
+3-3
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+b. Silah kuru bir bez ile silinir,
+c. Temizleme fırçası ile silah üzerindeki kir ve toz temizlenir,
+ç. Namlu ılık iken namlu içi temizleme fırçası yağlanır ve namlu
+içine sokup çıkarılarak namlu içinin yağlanması sağlanır,
+d. Namlu içindeki yağ birkaç saat bırakılır,
+e. Namlu içi temizleme fırçası tekrar namlu içine sokup çıkartılarak
+çözülmüş kirlerin çıkartılması sağlanır,
+f. Namlu içi katlanır harbi kullanılarak temizlenir,
+g. Namlu ve hareket eden parçalar hafifçe yağlanır,
+ğ. Tüfek takılır,
+h. Her atıştan sonra silah temizlenir ve yağlanır,
+
+1. Temizleme çantası
+2. Yağdanlık
+3. Temizleme fırçası
+4. Yağ fırçası
+
+5. Namlu içi temizleme fırçası
+6. Çekme zinciri
+7. Temizleme fitili
+(sarf malzemesi)
+
+Şekil 3-1 Temizlik Çantası Muhteviyatı.
+3-4
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+5. GÜNLÜK BAKIM :
+Günlük bakımda genel temizlikte bahsedilen işlem, namlunun ve
+oynayan parçaların yağlanması hariç aynen yapılır.
+S.Nu.
+1
+
+2
+3
+4
+5
+6
+7
+
+Parça İsmi
+
+Yapılacak İş
+
+Namlu
+
+Temizleme
+ve yağlama
+Yağların
+temizlenmesi
+Temizleme
+ve yağlama
+Sökme,
+temizleme ve
+yağlama
+Temizleme
+ve yağlama
+Temizleme
+Temizleme
+ve yağlama
+
+Komple
+Gövde
+Mekanizma
+
+Yerine
+Getiren
+Dipçik
+Kabza ve
+Tetik
+Tertibatı
+Avadanlıklar Temizleme
+ve yağlama
+
+PERİYOT
+Atış
+Atış
+Günlük
+Haftalık
+Öncesi sonrası
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+X
+
+X
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Çizelge 3-1 Periyodik Bakım.
+6. İŞLERLİK TESTİ:
+a. Dolduruş:
+(1) Tüfek emniyete alınır,
+(2) Kurma kolu geriye çekilir ve kurma kolu yuvasına oturtulur,
+(3) Gözle ve sağ elin işaret parmağı ile kontrol ederek atım
+yatağının boş olduğundan emin olunur,
+(4) Şarjör eğitim mermisi ile doldurularak şarjör yuvasına
+oturtulur,
+(5) Kurma kolu düşürülür,
+(6) Kurma kolu geri çekilir ve tekrar bırakılır (bu esnada ilk fişek
+dışarı atılmalıdır),
+3-5
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+(7) Tüfek boşaltılır.
+b. Tetik Tertibatının Çalışması:
+(1) Kurma kolu geriye çekilir,
+(2) Tetik düşürülür,
+(3) Emniyete alınır.
+7. EMNİYET KURALLARI:
+a. Silah hiçbir zaman canlıya çevrilmez,
+b. Silah her zaman emniyet konumunda taşınır,
+c. Silahla şaka yapılmaz,
+ç. Dolu silahla binaya girilmez,
+d. Bir başkasının silahı kurcalanmaz, başkasının silahı ile nöbete
+gidilmez.
+e. Nöbetlere gidiş ve gelişlerde dolu şarjörler sadece doldur boşalt
+istasyonunda takılır ve çıkartılır.
+f. Hakiki fişekler ile eğitim fişekleri hiçbir zaman bir arada
+bulundurulmamalıdır.
+8. ARIZA GİDERME TABLOSU :
+S.Nu.
+
+ARIZA
+
+NEDENİ
+
+GİDERME ŞEKLİ
+
+1
+
+Mekanizma
+şarjörden mermi
+almadan ileri
+gidiyor.
+
+Şarjör düzgün
+şekilde takılmamış
+Şarjör gevşek
+
+Yerine iyice
+oturtulur.
+Şarjör çıkarma
+mandalı kontrol
+edilir, uygun değil
+ise kademeye
+yollanır.
+Şarjör kademeye
+yollanır.
+Silah kademeye
+yollanır.
+
+2
+
+Şarjör yanakları
+deforme olmuş
+Mekanizma
+Tırnak veya tırnak
+şarjörden mermi yayı kırılmış
+almıyor veya boş Boş kovan atacağı
+kovanı dışarıya
+arızalı
+atmıyor.
+Fişek yatağı kirli
+3-6
+HİZMETE ÖZEL
+
+Temizlenir.
+
+HİZMETE ÖZEL
+3
+
+4
+
+Mermi ateş
+almıyor.
+
+Kapak takımı
+tam olarak
+kapanmıyor.
+
+İğne kırık
+İğne ucu kısa
+
+Silah kademeye
+yollanır
+
+Fişek arızalı
+
+Fişek değiştirilir.
+
+Fişek yatağı kirli
+Namlu tespit
+parçası kirli
+
+Temizlenir.
+
+Fişek arızalı
+
+Fişek değiştirilir.
+
+<
+
+5
+
+Geri tepme çok
+sert.
+
+Yerine getiren yay
+esnekliğini
+kaybetmiştir.
+
+Silah kademeye
+yollanarak yay
+değiştirilir.
+
+Mekanizma başı
+arka plakaya sert
+vuruyor.
+
+Silah kademeye
+yollanarak baskı
+tertibatı yenilenir.
+
+Çizelge 3-2 Arıza Giderme Tablosu.
+İKİNCİ KISIM
+BAKIM TALİMATI
+9. ATIŞ ÖNCESİ BAKIM :
+a. Silahın boş ve emniyette olduğu kontrol edilir,
+b. Silahın genel temizliği kontrol edilir,
+c. Ana parçalarının uygun monte edilip edilmediği kontrol edilir,
+ç. Şarjör, tetik grubu ve emniyet kontrol edilir,
+d. Kurma kolu yuvasına oturacak şekilde kurma kolu geriye çekilir
+(mekanizmanın sürtünmeden geriye hareket etmesi gerekir),
+e. Kurma kolu serbest bırakılarak dolu şarjörden bir eğitim fişeği
+namlu yatağına alınır,
+f. Kurma kolu geri çekilerek eğitim fişeği dışarı atılır,
+g. Emniyet mandalı tek tek, seri ve üçlü atış konumlarına alınarak
+tetik düşürülür (herhangi bir engelleme olmadan tetiğin düşmesi
+gerekir),
+ğ. Emniyet mandalı “EMNİYET” konumuna alınarak tetik düşürülür
+(tetiğin düşmemesi gerekir).
+3-7
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+10. FEYYÜR AYARI :
+a. Tüfek emniyete alınır ve şarjör çıkartılır.
+b. Feyyür ayarı mekanizma ile mekanizma başlığı arasındaki aralık
+ölçülerek kontrol edilir. Bu aralık 0,1-0,5 mm arasında olmalıdır (Şekil
+3-2).
+
+Şekil 3-2 Feyyür Ayarının Kontrolü.
+
+Şekil 3-3 Feyyür Ayarı Mastarı.
+
+3-8
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+c. Eğer ölçüldüğünde feyyür ayar mastarının 0,5 mm ebadındaki
+bölümü mekanizma ile mekanizma başlığı arasına giriyorsa feyyür
+ayarı çok fazladır (Şekil 3-3).
+ç. Feyyür ayar mastarının 0,5 mm ebadındaki bölümü mekanizma
+ile mekanizma başlığı arasına sığmıyorsa feyyür ayarı çok küçüktür.
+Bu durumda mekanizma kilit bilyesi daha büyük bilye ile değiştirilir.
+d. Mekanizma veya mekanizma parçaları yenilendiğinde feyyür
+ayarının tekrar kontrol edilmesi gerekmektedir.
+11. GÖVDEYLE BİRLİKTE NAMLU, KURMA DÜZENİ VE
+NİŞANGAHLAR (Şekil 3-4) :
+a. Alev Gizleyenin Sökülüp Takılması:
+(1) Cıvata anahtarı vasıtasıyla alev gizleyen gevşetilir ve
+çıkartılır.
+
+1. Alev gizleyen
+2. Alev gizleyen tespit yayı
+3. Tüfek bombası taşıma halkası
+4. Tespit vidası
+5. Tespit halkası
+
+6. Tespit rondelası
+7. Kasatura hamili
+8. Arpacık
+9. Arpacık hamili
+
+Şekil 3-4 Gövdeyle Birlikte Namlu, Kurma Düzeni ve Nişangah.
+3-9
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+(2) Namluya yeni bir alev gizleyen vidalanır ve sıkıştırılır.
+(3) Arpacık hamili ile temas edene kadar tüfek bombası taşıma
+halkası kaydırılır (bu işlem sadece HK 33 E modelinde uygulanır).
+(4) Alev gizleyen tespit yayının yuvasına oturup oturmadığı
+kontrol edilir.
+b. Kasatura Hamilinin Sökülüp Takılması:
+(1) Tespit vidası gevşetilir,
+(2) Adaptör arpacık hamili yuvasından çıkartılır,
+(3) Gerekiyorsa kilit pulu çıkartılarak adaptör sökülür.
+c. Komple Namlunun Temizlenmesi:
+(1) Mekanizma ve namlu dikkatlice temizlenir ve yağlanır,
+(2) Namlu temizlenirken alev gizleyen namluya takılı olmalıdır,
+(3) Namlu içini temizlerken temizleme zinciri kırılır ve temizleme
+fitili namlu içine sıkışırsa çıkarmak için metal harbi kullanılmaz,
+bunun yerine şu işlem yapılır:
+(a) Alev gizleyen sökülür,
+(b) Gres pompası ucu ile namlu ağzından gres yağı
+pompalanarak fitilin çıkması sağlanır.
+(4) Ateş ederken alev gizleyen namluya sıkıca vidalanmış
+olmalıdır. Alev gizleyen namluya vidalanırken çok zorlanıyorsa
+M15x1 diş açma mastarıyla diş açılmalıdır.
+ç. Kurma Kolu Yuvası ile Mekanizma Yatağındaki Çentiklerin
+Giderilmesi:
+(1) Kurma kolu yuvası namlu ağzından bir mengene ile sıkıştırılır,
+(2) Kurma kolunun kurma kolu yuvası içinde rahatlıkla kayıp
+kaymadığı kontrol edilir,
+(3) Sıkıştırma manivelası yuvanın içine yerleştirilir ve genişletilerek çentikler giderilir (Şekil 3-5),
+(4) Aynı işlemler mekanizma yatağında uygulanır.
+d. Namlu Aşınmasının Ölçülmesi:
+(1) Namlu içi kontrol aleti ile namlunun içi muayene edilir (alev
+gizleyen söküldükten sonra),
+(2) Çap mastarı namluya sokulur (Şekil 3-6),
+(3) Çap mastarındaki kırmızı işaretli çizgi kayboluyorsa namlu
+ömrü dolmuştur, değiştirilmesi gerekmektedir.
+3-10
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+e. Gez ve Arpacığın Kontrolü, Değiştirilmesi:
+(1) Döner gez yumuşak bir şekilde bulunduğu yerde
+döndürülebilmelidir,
+(2) Döner gez üzerindeki rakamlar net bir şekilde
+okunabilmelidir,
+(3) Gerekirse döner gez ve arpacık yenilenmelidir (Şekil 3-7, 38),
+(4) Gez ve/veya arpacık yenilendikten sonra silahın sıfırlanmasının yeniden yapılması gerekir.
+
+Şekil 3-5 Sıkıştırma Manivelasının Kullanılması.
+
+Şekil 3-6 Namlu Çap Mastarı.
+3-11
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+
+1. Nişangah kaidesi
+2. Sağ-sol ayar vidası
+3. Bilye ve bilye yayı
+4. Nişangah hamili
+5.Tutucu pim ve pim
+yayı
+6. Nişangah
+7. Nişangah rondelası
+8. Yıldız rondelası
+9. Tespit vidası
+
+Şekil 3-7 Döner Gez Tertibatı.
+
+1. Arpacık
+2. Arpacık hamili
+3. Tüfek bombası taşıma halkası
+Şekil 3-8 Arpacık Hamili.
+3-12
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+f. Şarjör Kilidinin Kontrolü, Değiştirilmesi :
+(1) Şarjör rahatça yerine takılıp, çıkartılabilmelidir.
+(2) Gerekirse parçaları değiştirilir (Şekil 3-9).
+
+1. Şarjör kilidi
+2. Şarjör kilidi yayı
+3. Şarjör kilidi baskı parçası
+4. Yarıklı perçin
+
+5. Şarjör kilidi mili başlığı
+6. Şarjör çıkarma mandalı kovanı
+7. Şarjör çıkarma mandalı
+
+Şekil 3-9 Şarjör Kilidi.
+g. Kurma Kolunun Kontrolü, Değiştirilmesi:
+(1) Kurma tertibatı gözle kontrol edilir,
+(2) Kurma kolu çekilip bırakılarak elle kontrol edilir,
+(3) Gerekirse parçaları değiştirilir (Şekil 3-10).
+12. MEKANİZMA :
+a. Mekanizmanın Sökülmesi (Şekil 3-11) :
+(1) Mekanizma, mekanizma yatağından çıkartılır,
+3-13
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+(2) Mekanizma temizlenir,
+(3) Mekanizma gövdesinden tahdit çenesi pimi çıkartılır,
+(4) Tahdit çenesinden, tahdit çenesi yayı çıkartılır,
+(5) Ateşleme iğnesi incelenir gerekli ise değiştirilir,
+(6) Tırnak ve tırnak yayı incelenir,
+(7) Tırnağı çıkarmak için bir tornavida ile tırnak yayına bastırılıp
+çekilir,
+(8) Feyyür ayarı yanlış kilit makaralarının ikisi birden değiştirilir,
+(9) Mekanizma parçalanıp hafifçe yağlanarak monte edilir,
+(10) Mekanizma takıldıktan sonra feyyür ayarı kontrol edilir.
+
+1. Kurma kolu
+2. Kurma kolu çapraz yayı
+3. Kurma kolu taşıyıcısı
+4. Kurma kolu pimi
+Şekil 3-10 Kurma Kolu Tertibatı.
+b. Ateşleme İğnesinin Başı ile İğne Hamili Arasındaki Açıklığın
+Kontrolü :
+(1) Bu işlemin yapılabilmesi için iğne ve iğne hamili mekanizma
+başının içine sokulmalıdır.
+(2) Ateşleme iğnesi ayar mastarı “GO” yazılı yüzü ateşleme
+iğnesi üzerinde yerleştirilir. Bu esnada ayar mastarının ön yüzü
+mekanizma başı yüzeyine tam temas etmelidir (Şekil 3-12).
+3-14
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+(3) Ateşleme iğnesi mekanizma başından 0,76 mm ile 1,10 mm
+arasında çıkıntı yapmalıdır.
+
+1. Yerine getiren yay yuvası
+ile mekanizma gövdesi
+2. Tahdit çenesi yayı
+3. Tahdit çenesi
+4. Tahdit çenesi pimi
+5. İğne
+6. İğne yayı
+
+7. İğne hamili
+8. Mekanizma başı
+9. Kilit makaraları tutucusu
+10. Yarıklı perçin
+11. Kilit makaraları
+12. Tırnak
+13. Tırnak yayı
+
+Şekil 3-11 Mekanizma.
+
+Şekil 3-12 İğne Başı ile
+İğne Hamili Arasındaki
+Açıklığın Kontrolü.
+3-15
+HİZMETE ÖZEL
+
+Şekil 3-13 İğne
+Şeklinin Kontrolü.
+
+HİZMETE ÖZEL
+(4) Ateşleme iğnesinin şekli ise ateşleme iğnesi ucu ayar
+mastarının uzun kenarı arasındaki çıkıntıya sokularak kontrol edilir
+(Şekil 3-13).
+c. Mekanizma Tırnak Ayarının Kontrolü :
+(1) Tırnak ayar müşiri mekanizma başı içine sokulur.
+(2) Mastar tırnak hizası altında döndürülür (Şekil 3-14).
+(3) Müşirin “GO” yazılı ucu tırnak hizası altında rahatça dönüyorsa tırnak ayarı doğrudur.
+(4) Tırnak ile mekanizma başı arasındaki mesafe 1,12 mm ile
+0,24 mm arasında olmalıdır.
+ç. Feyyür Ayarının Düzeltilmesi:
+(1) Mekanizmanın herhangi bir parçasının değiştirilmesinden
+sonra feyyür ayarı kontrol edilmelidir.
+(2) Feyyür ayarı büyük ise kilit makaraları küçük makaralarla
+feyyür ayarı küçük ise kilit makaraları büyük makaralarla değiştirilmelidir.
+(3) Mevcut kilit makaraları şunlardır:
+Çapı
+:
+8 mm
+8,02 mm
+8,04 mm
+
+İşareti :
+İşaret yok
+Q
+Q
+
+Şekil 3-14 Tırnak Ayarının Kontrolü.
+3-16
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+(4) Kilit makaralarını değiştirmek gerekiyorsa makaraların ikisi
+birden değiştirilmelidir (Şekil 3-15).
+
+1. Mekanizma başı
+2.Kilit makaraları
+3. Kilit makaraları tutucusu
+4. Yarıklı perçin
+Şekil 3-15 Mekanizma Başı ve Kilit Makaraları.
+(5) Kilit makaralarının en yakın ölçüdeki diğer ebatla kilit
+makarası ile değiştirmek feyyür ayarını 0,1 mm değiştirir.
+(6) Kilit makaralarının değiştirilmesi ile doğru feyyür ayarına
+ulaşılamıyorsa kilit makaralarının yuvaları üzerindeki çentik,
+yıpranma olup olmadığı mekanizma başı mengesi ile kontrol
+edilmelidir (Şekil 3-16).
+
+Şekil 3-16 Makara Yuvalarının
+Kontrol Edilmesi.
+3-17
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+13. KABZA ve TETİK TERTİBATI :
+Kabza ve tetik tertibatının kontrolü ve sökülmesi şu işlemler takip
+edilerek yapılır (Şekil 3-17).
+
+1. Komple tetik düzeni
+2. Kabza kasası
+
+3. Emniyet mandalı
+4. Kabza bağlama pimi
+
+Şekil 3-17 Kabza ve Tetik Tertibatı.
+a. Dik konuma gelene kadar emniyet mandalı en üste çevrilerek
+çıkartılır,
+b. Komple tetik düzeni kabza kasasından ayrılır ve her iki parça
+temizlenir,
+c. Parçalar kontrol edilerek hasar, çentik ve yıpranma olup
+olmadığına bakılır,
+ç. Gerekiyorsa parçalar değiştirilir,
+d. Parçalar hafifçe yağlanarak birleştirilir.
+3-18
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+14. KOMPLE DİPÇİK (SABİT DİPÇİK):
+Dipçik kontrolü ve sökülmesi şu işlemler takip edilerek yapılır (Şekil
+3-18).
+
+1. Dipçik tabanı
+2. Dipçik
+3. Tampon vidası
+4. Tampon tespit vidası
+5. Yerine getiren yay mili ile
+dipçik bağlama başlığı
+6. Tampon
+7. Tampon yayı hamili
+
+8. Tampon yayı
+9. Tampon yayı tespit vidası
+10. Tampon emniyet plakası
+11. Tampon emniyet vidası
+yayı rondelası
+12. Tampon tespit vidası
+yıldız rondelası
+13. Dipçik bağlama pimi
+
+Şekil 3-18 Komple Dipçik.
+a. Parçalar temizlenir ve kontrol edilir,
+b. Tampon tespit vidalarının sıkıştırılmış olduğu kontrol edilir,
+gevşekse sıkıştırılır,
+c. Dipçik tabanının yerinde sabit olduğu kontrol edilir,
+ç. Çalışan parçalar hafifçe yağlanır.
+3-19
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+15. YERİNE GETİREN YAY (KOMPLE) :
+a. Yerine getiren yay mili üzerindeki tahdit parçalarının pimleri
+sökülür (Şekil 3-19),
+b. Yerine getiren yay ve yerine yay mili birbirinden ayrılır,
+c. Tahdit parçaları çıkartılır,
+ç. Parçaları takarken yerine getiren yayı yerine getiren yay miline
+takılır ve 0,15 torna mesnedi ile tahdit parçalarının pimleri sıkıştırılır.
+
+1. Yerine getiren yay mili
+2. Yerine getiren yay
+3. Plastik rondela
+
+4. Yerine getiren yay tahdit parçası
+5. Yerine getiren yay tahdit parçası
+pimi
+
+Şekil 3-19 Yerine Getiren Yay.
+16. ŞARJÖR (Şekil 3-20) :
+a. Şarjör kuru bez ile temizlenir.
+b. Hasar, çentik, şarjör yayının serbest hareketi, şarjörün şarjör
+yuvasına düzgün yerleşmesi, şarjördeki mermilerin uygun konumda
+olup olmadığı kontrol edilir.
+c. Şarjör sökülür.
+ç. Yayın ve gerdelin serbest hareket edip etmediği kontrol edilir.
+d. Parçalar hafifçe yağlanır.
+17. EL KUNDAĞI (Şekil 3-21):
+a. Kundak temizlenir.
+b. Hasar ve çatlak olup olmadığı kontrol edilir.
+c. El kundağı bağlama kontrol edilir.
+3-20
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+
+1. Şarjör gövdesi
+2. Gerdel
+3. Gerdel yayı
+4. Kilit parçası
+5. Şarjör kapağı
+
+Şekil 3-20 Şarjör.
+18. ASKI KAYIŞI (Şekil 3-22):
+a. Askı kayışı gerdirilir.
+b. Hasar, gevşeklik olup olmadığı kontrol edilir.
+19. OYNAR DİPÇİK (Şekil 3-23):
+a. Sökülmesi :
+(1) Kilit mandalına bastırılarak dipçik çekilir.
+(2) Arka kapak tespit pimi çıkartılarak, arka kapak bağlama
+başlığından ayrılır.
+(3) Kilit mandalı sağa çevrilerek dipçik çekilir ve çıkartılır.
+b. Takılması :
+(1) Arka kapak tespit pimi saat istikametinde döndürülerek arka
+kapağa takılır.
+(2) Kilit mandalı saat istikametinde çevrilerek kilitlenir.
+(3) Dipçik arka kapaktan ittirilir.
+(4) Kilit mandalı bırakılır.
+(5) Arka kapak tespit pimi arka kapak bağlama başlığına takılır.
+(6) Tespit pimi bağlama başlığının mesafesi yaklaşık olarak 5
+mm olmalıdır.
+3-21
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+(7) Dipçik yerine takıldıktan sonra düzgün işleyip işlemediği
+kontrol edilir.
+
+Şekil 3-21 El Kundağı.
+
+Şekil 3-22 Askı Kayışı.
+3-22
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+
+1. Kısa dipçik
+2. Bağlama başlığı
+3. Tampon yayı tespit vidası
+4. Tampon yayı
+5. Tampon yayı tespit hamili
+6. Tespit hamili pimi
+7. Tespit yayı
+8. Tespit rondelası
+9. Tespit halkası
+
+10. Tespit somunu
+11. Arka kapak
+12. Arka kapak tespit pulu
+13. Kilit mandalı
+14. Kilit anahtarı yayı
+15. Kilit anahtarı hamili
+16. Arka kapak tespit pimi
+17. Bağlama pimi
+
+Şekil 3-23 Oynar Dipçik.
+
+3-23
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+
+20. AVADANLIKLAR :
+
+1. Sıkıştırma manivelası (Tip-1)
+2. Sıkıştırma manivelası başı
+aparatı
+3. Sıkıştırma manivelası (Tip-2)
+4. Mekanizma yuvası sıkıştırma
+manivelası
+5. Fişek yatağı temizleme takımı
+6. Fişek yatağı temizleme fırçası
+7. Harbi uzatma çubuğu
+
+8. Harbi
+9. Namlu çap mastarı
+10. Temizleme fitili
+11. Mekanizma başı
+dengesi
+12. Philips tornavida
+13. Feyyür anahtarı
+14. Cıvata anahtarı
+
+Şekil 3-24 Avadanlıklar.
+3-24
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+
+15. Ateşleme iğnesi ayar mastarı
+16. Tırnak ayarı müşiri
+17. Namlu içi kontrol aleti
+18. Özel somun (yağdanlık için)
+19. Yağdanlık
+20. Ateşleme iğnesi (3,5 mm)
+21. Ateşleme iğnesi (4,0 mm)
+22. Ateşleme iğnesi (5,0 mm)
+23/24/25 Muhtelif zımba
+Şekil 3-24 Avadanlıklar (Devamı).
+3-25
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+
+26. Plastik çekiç
+27. Çekiç
+28. Tornavida 3,5 x 90 mm
+29. Tornavida 7 x 140 mm
+30. Tornavida 10 x 180 mm
+31. El mengenesi
+32. Pafta
+33. Zımba 10 mm
+
+34. Kılavuz
+35. Kılavuz
+36. Temizleme fitili
+37. Pafta kolu
+38. Zımba 1,8 mm
+39. Zımba 2,4 mm
+40. Zımba 4,0 mm
+
+Şekil 3-24 Avadanlıklar (Devamı).
+3-26
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+
+41. Fırdöndü kol
+42. Temizleme fırçası
+43. Harbi
+44. Harbi uzatma çubuğu
+45. Yön harbi başı
+Şekil 3-24 Avadanlıklar (Devamı).
+21. HK 33 E PİYADE TÜFEĞİ BİRİNCİ VE İKİNCİ KADEME
+YETKİLERİ:
+a. Birinci Kademeye Tahsis Edilen Parçalar:
+(1) Birinci kademe yetkisi : Tüfeğin devamlı çalışır bulunmasından ve bakımından sorumludur.
+(2) İkinci kademe yetkisi : Silahın 1 nci kademe bakımının
+uygun yapılıp yapılmadığını kontrol etmek varsa arızaları gidermekten sorumludur.
+b. Birinci Kademe Bakımı Yapılacak Parçalar:
+(1) Namlu ile komple gövde, kurma düzeni ve nişangahlar,
+(2) Mekanizma,
+(3) Kabza ve tetik düzeni,
+(4) Dipçik,
+(5) El kundağı,
+(6) Şarjör.
+
+3-27
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+
+BU SAYFA BOŞ BIRAKILMIŞTIR.
+
+3-28
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+DÖRDÜNCÜ BÖLÜM
+NİŞANCILIK VE ATIŞ ESASLARI
+BİRİNCİ KISIM
+GENEL ESASLAR
+1. NİŞANCILIK EĞİTİMİ
+2. TÜFEK SEÇİMİ
+İKİNCİ KISIM
+İNSAN VÜCUDU VE ATIŞA ETKİSİ
+3. ADALE VE SİNİR SİSTEMİ
+4. VÜCUDUN DOĞAL DENGESİ
+5. TABİİ NİŞAN İSTİKAMETİNİN BULUNMASI
+6. GÖZ VE NİŞAN İLİŞKİSİ
+ÜÇÜNCÜ KISIM
+TÜFEĞE HAKİMİYET ESASLARI
+7. SOL EL–SOL DİRSEK
+8. DİPÇİĞİN OMUZ ÇUKURUNA YERLEŞTİRİLMESİ
+9. KABZA KAVRAMAK
+10. SAĞ KOL VE SAĞ DİRSEK
+11. KAYNAK YAPMAK
+12. RAHAT BİR DURUŞ
+13. NEFES KESMEK
+14. TETİK KONTROLÜ VE TETİK DÜŞÜRMEK
+DÖRDÜNCÜ KISIM
+NİŞAN VAZİYETLERİ
+15. AYAKTA DESTEKSİZ NİŞAN VAZİYETİ
+16. AYAKTA DESTEKLİ NİŞAN VAZİYETİ
+17. ÇÖMELEREK DESTEKSİZ NİŞAN VAZİYETİ
+18. ÇÖMELEREK DESTEKLİ NİŞAN VAZİYETİ
+4-1
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+19. ÇÖKEREK DESTEKSİZ NİŞAN VAZİYETİ
+20. ÇÖKEREK DESTEKLİ NİŞAN VAZİYETİ
+21. OTURARAK DESTEKSİZ NİŞAN VAZİYETİ
+22. OTURARAK DESTEKLİ NİŞAN VAZİYETİ
+23. YATARAK DESTEKSİZ NİŞAN VAZİYETİ
+24. YATARAK DESTEKLİ NİŞAN VAZİYETİ
+25. ÖRTÜ VE DESTEK GERİSİNDEN NİŞAN VAZİYETİ
+26. AVCI BOY ÇUKURUNDA NİŞAN VAZİYETİ
+27. KALÇADAN (HÜCUM) NİŞAN VAZİYETİ
+28. HAVA HEDEFLERİNE NİŞAN VAZİYETİ
+BEŞİNCİ KISIM
+TÜFEĞE HAKİMİYET ESASLARININ ATIŞA ADAPTASYONU
+29. RAHAT, HAREKETSİZ DURUŞ
+30. DOĞRU NİŞAN RESMİ
+31. NEFES KONTROLÜ VE NEFES KESMEK
+32. TETİK KONTROLÜ VE TETİK DÜŞÜRMEK
+33. NİŞANA DEVAM VE ÇIKIŞ NOKTASINI SÖYLEMEK
+ALTINCI KISIM
+HAZIRLAYICI NİŞANCILIK EĞİTİMİ
+34. DOĞRU NİŞAN ALMA-NİŞAN RESMİ
+35. ÜÇ KÖŞE TEŞKİLİ
+36. KURU TETİK ÇALIŞMASI
+37. MANEVRA MERMİSİ İLE ATIŞ
+38. HAVALI TÜFEK İLE ATIŞ
+YEDİNCİ KISIM
+25 METRE ÖĞRETİM ATIŞI
+39. ATIŞLI ÜÇ KÖŞE TEŞKİLİ (ÖĞRETİM ATIŞI)
+40. NİŞAN HATTI AYARI (SIFIRLAMA ATIŞI)
+41. KÜÇÜK ÖLÇEKLİ HEDEFLERE ATIŞ-GERİ BESLEME
+42. ATIŞ HATALARI
+4-2
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+SEKİZİNCİ KISIM
+KESKİN NİŞANCI EĞİTİMİ
+43. GENEL ESASLAR
+44. KESKİN NİŞANCI SİLAHI
+45. KESKİN NİŞANCI SEÇİMİ
+46. KESKİN NİŞANCI EĞİTİMİ
+47. NİŞAN DÜRBÜNÜNÜN TAKILMASI
+48. NİŞAN DÜRBÜNÜNÜN ÇIKARILMASI
+49. NİŞAN DÜRBÜNÜNÜN SIFIRLANMASI
+DOKUZUNCU KISIM
+OTOMATİK ATIŞ
+50. GENEL ESASLAR
+51. OTOMATİK ATIŞ YAPMA ESASLARI
+ONUNCU KISIM
+TÜFEK BOMBASI İLE KULLANMA
+52. TÜFEK BOMBASI ATMA
+
+4-3
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+
+BU SAYFA BOŞ BIRAKILMIŞTIR.
+
+4-4
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+DÖRDÜNCÜ BÖLÜM
+NİŞANCILIK VE ATIŞ ESASLARI
+BİRİNCİ KISIM
+GENEL ESASLAR
+1. NİŞANCILIK EĞİTİMİ:
+a. Eğitimde Devamlılık: Sonradan kazanılmış her beceri için
+gerekli olduğu gibi, nişancılıkta eğitim ve çalışma ile öğrenilir. Belli bir
+seviyeye ulaşmış nişancılık becerisinin devam ettirilmesi ise
+askerlerin hizmette bulunduğu süreye eşit olarak dağıtılmış idame
+eğitimi ile mümkün olacaktır. Mevcut talimatlara göre tespit edilmiş
+atış görevlerinin yıl boyunca dağıtılması ve atışa gitmeden önce
+yaptırılacak tazeleme eğitimi en verimli neticelerin alınmasına imkan
+sağlayacaktır.
+b. Test Atışları: Eğitim merkezlerinden birliğine yeni katılan erlere
+mekanik ve nişancılık eğitimine başlamadan evvel mutlaka test
+atışlarının yaptırılması gerekir. Bu atış, 25 m mesafeden, sıfırlama
+hedefine üç mermi attırılmak suretiyle yaptırılır. İstenilen standarda
+ulaşmış olanların tüfekleri, eğer gerekiyorsa, sıfırlanır ve diğer atış
+görevlerine planlandığı şekilde gönderilir.
+c. Eğiticilerin Eğitimi: Nişancılık eğitiminde görevlendirilecek
+öğretmen ve yardımcılarının seçimi ve gerekiyorsa eğitimi, birliğin
+atış başarısına doğrudan etkili olacaktır. Eğiticiler; temel nişancılık
+kurallarını çok iyi bilmelerinin yanı sıra eğitim yardımcı malzemelerini
+de nasıl kullanacaklarını çok iyi bilmek zorundadırlar. Konuya özel ilgi
+duyan yetişmiş personelin eğitimde görevlendirilmesi eğitimin
+verimini artıracaktır.
+ç. Olumlu Yaklaşım Yöntemi: Attığını vuran bir birlik yetiştirmenin
+başlıca kuralı temel nişancılık kurallarını doğru öğretmek ve bu
+kuralları eğitimle doğru alışkanlıklar haline getirmektir. Özellikle
+nişancılık eğitimi süresi içinde, erlerin sadece yanlışlarını değil
+DOĞRU yaptıklarını bulup çıkartmak ve eğitimin devamı boyunca
+doğruların sayısını artırmak başarısının anahtarı olacaktır. Nişan
+vaziyetinden, tetik düşürülüp merminin namluyu terk etmesine kadar
+geçen süre içerisinde atıcının yapması gereken bir seri faaliyetler
+vardır. Atıcı bu faaliyetlerden öncelikle hangilerini doğru yaptığını
+4-5
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+bilirse, otomatikman diğerlerine konsantre olmak suretiyle onları da
+istenilen şekilde yapmaya çalışacaktır. Başarısız bir atış yapan ere
+“NE BİÇİM ATIŞ YAPIYORSUN, DİKKAT ETSENE!” demek yerine,
+“NİŞAN VAZİYETİN İYİ, TETİĞİ UYGUN DÜŞÜRDÜN, İKİNCİ
+MERMİDE ARPACIĞA BAK” demek olumlu yaklaşım yönteminin
+basit bir örneğidir.
+2. TÜFEK SEÇİMİ:
+Genel olarak, birliklere verilen silahlar başlangıçta standart ölçülere
+sahipken, zaman içerisinde hor kullanma, namlu aşınması, metal
+yorgunluğu, hareketli parçalardaki farklı aşınmalar gibi etkenler
+nedeniyle görünüşte nişancı hatası denilebilecek fakat aslında silahın
+kendisinden kaynaklanan mermi gruplarında aşırı dağılmalar ortaya
+çıkabilir. Bu tür bir silahla atış yapan er başarısız olmaya
+mahkumdur. Çok dağıttığı şüphe edilen bu tür silahların sabit bir
+sehpa üzerinden veya yetişmiş personelle destekli atış yapmak
+suretiyle denenmesi ve bu silahların atış yapamaz raporu ile onarıma
+gönderilmesi gerekir. Böylelikle hem zaman hem mermi israfının
+önüne geçilmesi mümkün olur.
+İKİNCİ KISIM
+İNSAN VÜCUDU VE ATIŞA ETKİSİ
+3. ADALE VE SİNİR SİSTEMİ:
+İnsan vücudu, atışla olan ilişkisi bakımından incelendiğinde
+kemikler, adaleler ve sinir sistemi olarak karşımıza çıkar. Vücudu
+taşıyan kemiklerdir. Adaleler, vücudun istenilen şekli almasını ve
+istenilen hareketlerin yapılmasını sinir sisteminden aldığı uyarılara
+göre gerçekleştirir. Her hangi bir nişan vaziyeti alındığında bazı adale
+gruplarına çok bazılarına ise daha az iş düşer. Bazı adalelere ise hiç
+iş düşmeyebilir. Adaleler kendilerinden beklenen işi kasılmak
+suretiyle yaparlar. Adalelerdeki kasılmalar, gerginlikler vücutta kontrol
+edilemeyen titreme ve salınımlara neden olurlar. Adalelerdeki,
+dolayısıyla vücuttaki titreme, salınım veya hareketin azaltılabilmesi
+atış esnasında hedefin vurulabilmesini sağlayacak en önemli
+etkenlerden bir tanesidir.
+4-6
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+Daha az sallanan bir vücut ve tüfek, şu basit işlemler neticesinde
+elde edilebilir:
+a. Tüfeğe kemik desteği sağlanması,
+b. Ellerin tüfeği çok sıkmaması,
+c. Kasıntısız bir nişan vaziyeti alınması,
+ç. Vücudu ve tüfeği taşımayan adalelerin gevşetilmemesi,
+d. Nişanda uzun süre beklenmemesi,
+e. Her atımdan sonra derin nefeslerle vücudun gevşetilmesi,
+f. Nefes kesildiğinde, 15 sn’den fazla beklenmemesi,
+g. Çok sıkı bir kaynak yapılmaması,
+ğ. Tüfek kayışının çok sıkı olmaması.
+4. VÜCUDUN DOĞAL DENGESİ:
+İnsan vücudunun dengede durabilmesi için ağırlık merkezinin
+dayanma yüzeyi içerisinde olması gerekir. Ağırlık merkeziyle,
+dayanma yüzeyi merkezinin üst üste veya birbirine yakın olması
+halinde en sağlam denge kurulmuş olur.
+Herhangi bir nişan vaziyetinde tüfeğin vücut dayanma yüzeyinin
+içinde ve dayanma yüzeyi ortasına yakın tutulması daha dengeli ve
+daha az sallantılı bir nişan vaziyeti ortaya çıkaracaktır. Bu konunun
+üzerinde nişan vaziyetleri bölümünde etraflıca durulacaktır. Bununla
+beraber, çok genel bir kural vermek gerekirse, tüfeğin ağırlık merkezi
+vücuda ne kadar yaklaştırılırsa, daha az sallanan, dengeli bir nişan
+vaziyeti elde edilecektir.
+5. TABİİ NİŞAN İSTİKAMETİNİN BULUNMASI:
+Her insanın vücut ölçüleri, ağırlığı ve adale kuvvetlerinin farklı
+olması, aynı nişan vaziyeti alınmasına rağmen hedefe değişik
+açılarla dönmelerine neden olur. Tabii nişan istikametinin alınmasıyla
+hedefe yanca ve yükseklikçe en az adale gerilimi ile nişan alınmış
+olur. Eğitim ve atışlarda sürekli üzerinde durulmak suretiyle alışkanlık
+kazandırılabilir.
+a. Yatarak Nişan Vaziyetinde: Hedefe nişan alınır, parmak tetikte
+nefes kesilir, gözler kapatılır. 5-10 sn bu durumda kalındıktan sonra
+göz açılır ve arpacığın hedefin neresine kaydığı tespit edilir. Arpacık
+alt kenar noktasına gelecek şekilde tüm vücut kaydırılır (döndürülür).
+4-7
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+Bu işlem arpacık istenilen nişan noktasına yanca gelene kadar tekrar
+edilir. Arpacık nişan noktasının altında ise, dirsekler yerinden
+oynatılmaksızın vücut geriye çekilir. Arpacık yukarıda ise yine
+dirsekler oynatılmadan vücut ileriye sürülür.
+b. Çökerek Nişan Vaziyeti: Bu işlem sol dirsek diz üzerinden
+kaldırılmadan yapılır. Sol ayak dönme mihverinin merkezidir,
+yükseklik ise kundağı tutan sol elin ileri veya geri kaydırılmasıyla
+sabitleştirilir. Atış bitene kadar sol ayak, sol dirsek ve sol el yer
+değiştirmemelidir.
+c. Ayakta Nişan Vaziyetinde: Yanca olan hatalar her iki ayağın
+yer değiştirmesiyle giderilebilir. Vücudun büküklüğü sabit kalmalıdır.
+Yükseklik yine sol kolun konumu ile belirlenir.
+6. GÖZ VE NİŞAN İLİŞKİSİ:
+a. Tek ve Çift Gözle Bakış: Tek gözle sağlanan bakışa tek gözle
+bakış, çift gözle sağlanan bakışa çift gözle bakış denir. İki gözü olan
+bir insanın her zaman çift gözle bir bakış yaptığı söylenemez. Görüş
+kuvveti zayıf olan göz genellikle görme işine karışmaz ve şahıs
+hakikatte bir gözünü kullanır. Görüşte üstünlük sağlayan ve görme
+işini fiilen yapan göze hakim göz denir.
+b. Hakim Gözün Bulunması: Parmaklarınız ve başparmağınızla
+bir daire teşkil ederek kolunuzu uzatınız. Bu daireyi küçük bir hedefi
+ortasına alacak şekilde tutunuz. Elinizi öyle bir vaziyette tutunuz ki
+parmaklarınızın ortasındaki küçük hedef açık olan iki gözünüzle
+birden görülsün. Bundan sonra sıra ile birer gözünüzü kapatıp görüşü
+sadece bir gözünüzle sağladığınız vakit hedefin bir seferinde
+parmaklarınızın teşkil ettiği dairenin dışına çıktığını göreceksiniz.
+Hangi gözünüz hedefi parmaklarınızın ortasında, yani kaymadan
+görüyorsa o gözünüz hakim gözdür.
+c. Göz Yuvarlağının Hareketleri: Gözü bir noktaya çevirip sabit
+tuttuğumuz zaman bu hareketi temin için üç çift göz adalesi
+çalışmaktadır. Bu üç adale, gözü o noktada dengede tutmak için
+devamlı titreşim içindedirler. Nişan aldıktan sonra başı herhangi bir
+istikamete hareket ettirdiğimizde bu adale grubu gözü eski yerinde
+tutmak için derhal harekete geçerler. Bu baş hareketi, alışılanın
+dışında ise göz adaleleri de alışmadıkları bir hareket yapıyorlar
+4-8
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+demektir. Bu davranış göz adalelerinin yorulmasına neden olur. Bu
+sebeple atıcı başını bütün atış müddetince tabii halinde tutmalıdır.
+Böylece kaşlarının altından veya göz ucu ile nişan alma ihtiyacı
+doğmamış olur. Aksi halde teşekkül eden göz yorgunluğu bir müddet
+sonra nişanın doğruluğuna tesir eder.
+ç. Doğru Nişan Almak: Teoride, nişan alırken gez, arpacık ve
+vurulmak istenen noktanın aynı hatta getirilmesi, klasik tanımıyla gez
+deliğinin merkezi ve arpacığın tepesinden geçen hattın nişan
+noktasına getirilmesi ve her atışta bu durumun tesisi veya
+korunmasıdır. Gez deliğinin küçüklüğü (2 mm kadar) bizden sadece
+iki şey istemektedir: Gez deliği içinden görünen arpacığı, hedefin en
+geniş kısmının ortasına getirmek ve arpacığı net olarak görmek
+(arpacığa bakmak).
+Pekiştirilmiş doğru nişan vaziyeti, gözü gezin hemen arkası
+yakınına kendiliğinden getirecektir. Göz, arpacığın tepesine uyum
+sağladığında, gözün doğal yapısı olan cisimleri merkezleme ve
+görünen ışık kaynağının ortasını bulma özelliği (bu da gezin
+merkezidir), arpacık tepesini otomatikman gez merkezine getirecek
+ve istenen gez merkezi – arpacık tepesi hizalanması kendiliğinden
+oluşacaktır. Ve en önemlisi, nişancıdan bu safhada bir tek şey
+istenecektir: Arpacığın tepesine bakması. İkinci istenecek olan,
+arpacığın tepesini hedefin en geniş kısmının ortasına getirmesidir. Bu
+sağlandığında çok basit olarak doğru nişan alınmış olur.
+Akla gelebilecek olan ilk soru “eğer nişancı bu sistemle arpacığı
+deliği içinde ortalayamazsa ne olur?” olacaktır. Gez deliğinin çapı
+yaklaşık 2 mm’dir. Gez–arpacık mesafesi HK 33 P. Tf.nde 48 cm’dir.
+nişancı arpacığın dış kenarını gezin her hangi bir kenarına
+getirdiğinde yapacağı azami hata 1 mm olacaktır. Bu hata 300 m’de
+hedef üzerinde 30.000x0,1/48 = 62,5 cm olacaktır. Normal bir insan
+gözünün yapabileceği bir hata ise ¼ mm den büyük olmayacaktır. Bu
+hata 300 m’de hedef üzerinde en fazla 15 cm’lik bir sapmaya neden
+olacaktır. Erlerin hedefi vuramama nedenleri araştırıldığında
+arpacığın gez içinde ortalanmaması hatası önemsenmeyecek kadar
+küçüktür. Son söz olarak, nişancıya arpacığın tepesini net olarak
+görmesi doğru olarak öğretilebilirse, gez–arpacık hizalama hatası
+kendiliğinden ortadan kalkacaktır.
+4-9
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+ÜÇÜNCÜ KISIM
+TÜFEĞE HAKİMİYET ESASLARI
+Bu kısım nişancının, tüfeğiyle, istediği bir hedefi vurabilmesi için
+yapması gereken temel hareketleri, tüfeğe hakimiyet esaslarını
+kapsamaktadır. Tüfeğe hakimiyet esaslarının öğretilmesinde en
+önemli konu bu esasların birbirleriyle ilişkisinin vurgulanması ve bu
+temel esasların bir bütün olarak algılanması gereğidir. Bu esaslardan
+ilk altı adedinin, nişan vaziyetlerinin öğretilmesi esnasında üzerinde
+durulması ve nişancılık eğitiminin her safhasında titizlikle istenmesi,
+ilerde doğabilecek kötü alışkanlıkların önüne geçilmesi yönünden,
+ayrıca önem kazanmaktadır. Bu konuda yaptırılacak eğitimin hedefi,
+nişan vaziyeti alan nişancının ilk altı tüfeğe hakimiyet faktörünü,
+düşünmeksizin, doğru olarak uygulaması olmalıdır. Diğer iki tüfeğe
+hakimiyet faktörü (nefes kesmek, tetik düşürmek) ise ayrı birer konu
+olarak ele alınmalıdır.
+7. SOL EL – SOL DİRSEK:
+Üç temel nişan vaziyetinde (yatarak, çökerek, ayakta) tüfeğin
+ağırlığı sol kol vasıta ile taşınmalıdır. Bu nişan vaziyetlerinin destekli
+olması halinde bile sol kol, tüfeğe az da olsa destek olmalıdır. Tüfeği,
+nişan vaziyetinde en az titreme ile tutabilmek için yapılacaklar
+aşağıda sıralanmıştır.
+a. Sol dirsek ve kolun ön kısmı mümkün olduğu kadar tüfeğin altına
+girmelidir. Tüfek hizasından 5-6 cm’den daha fazla yana açılmamasına dikkat edilmelidir.
+b. Sol dirseğin açısı, atıcının vücut ölçüleri ve tüfeğin özelliklerine
+göre değişmekle beraber, temel kural tüfeğin en rahat taşınabileceği
+kadar olmalı ve bu tercih atıcıya bırakılmalıdır.
+c. Sol dirseğin omuzdan olan uzaklığı yine her atıcıya göre farklı
+olabilir. Nişancı, bu konuda da zorlanmamalı, göğüs kafesinin
+yüksekliğine bağlı olarak kendisine bir pozisyon bulmalıdır.
+ç. Sol el, bilekten bükülmek suretiyle tüfeğin altına yerleştirilmelidir.
+Tüfek el kundağı, baş ve işaret parmaklarının meydana getirdiği
+çatalın ortasına, baş parmağın etli kısmına yakın olarak
+yerleştirilmelidir.
+4-10
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+d. Tüfeğin avuç içine yerleştirilmesinden sonra, parmaklar tüfeği
+çok sıkmadan hafifçe tutmalıdır.
+e. Koldaki her hareketin tüfeğe intikal edeceği düşünülmeli ve sol
+kol kasılmamalıdır.
+f. Kısa boylu nişancılarda, tüfek şarjörü el kundağından
+tutulmasına engel olabilir. Bu gibi hallerde nişancı şarjörden tutabilir.
+8. DİPÇİĞİN OMUZ ÇUKURUNA YERLEŞTİRİLMESİ:
+Dipçik tabanını omuz çukuruna doğru olarak yerleştirmek, her
+atımdan sonra nişan hattının bozulmamasını sağlar ve tüfeğin geri
+tepmesini azaltır. Dipçik tabanını doğru olarak omuz çukuruna
+yerleştirmek için vücut hafifçe sola yatırılır. Sağ baş parmakla dipçik
+tabanından ileri doğru bastırılırken sağ omuz geriye, sağ dirsek
+yukarıya kaldırılarak omuz çukurlaştırılır ve baş parmak kaydırılarak
+tüfek, sol elin ve tüfek kayışının yardımıyla omuz çukuruna
+bastırılmalıdır. Kayıştan da yararlanılarak, fazla bir kuvvet
+harcamadan, tüfek omuz ile kayış arasına sıkıca oturtulmalıdır.
+9. KABZA KAVRAMAK:
+Kabza kavramanın amacı, tüfekle elin, tetiğin çekilmesi için
+irtibatlandırılmasıdır. Elin sıkılığı işaret parmağının tetiği çekebileceği
+kadar olmalıdır. Tetik ağırlığı kullanılan silaha göre değişmekle
+beraber ortalama olarak 2-4 kg kadardır. Elin kabza üzerindeki yeri,
+işaret parmağının tetik ortası hizasına gelecek şekilde yukarı aşağı
+kaydırılması ile ayarlanır. Burada önemli olan konu işaret parmağının
+sadece tetiğe temas etmesidir. Kabzayı kavrayan parmakların tetik
+çekme anında oynaması nişan noktasının değişmesine neden olur.
+Bu
+nedenle,
+parmak
+uçlarının
+kabzaya
+bastırılmaması
+gerekmektedir. Tüfek, kabzayı kavrayan el ile hafifçe omuz
+boşluğuna doğru çekilebilir. Tetik, işaret parmağının birinci boğumu
+ile çekilmelidir.
+10. SAĞ KOL VE SAĞ DİRSEK:
+Kabza kavrandığında, kabzadaki elin durumu bozulmadan sağ
+dirsek, vücutla birlikte aşağı indirilerek yere dayanır.
+Sağ dirsek vücudun rahatça yere yapışmasını engellemeyecek ve
+omuz kaslarını zorlamayacak şekilde mümkün olduğu kadar açığa ve
+vücudun az ilerisine konulur.
+4-11
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+11. KAYNAK YAPMAK:
+Kaynak yapmanın amacı, göz, gez ve arpacığı aynı hizaya
+getirmektir ve sabit tutmaktır. Bu işlem esnasında dikkat edilmesi
+gereken nokta, başın kaynak yapmak için dipçik üzerinde çok ileriye
+veya geriye koyulmamasıdır. Kaynak esnasında baş yana çok fazla
+yatırılmamalıdır. Tüfek dipçiğinin yanağa doğru yaklaştırılması bu
+sorunu kendiliğinden çözecektir. Yapılan denemeler, gözün gezden
+olan uzaklığının 5 ile 20 cm arasında olması halinde nişan hattında
+önemli bir değişiklik olmadığını göstermiştir. Bununla beraber, erlerin
+aynı nişan vaziyetinde her zaman aynı noktaya kaynak yapmalarını
+sağlamak, başın yanlış konumda kaynak yapmasını engellemek
+bakımından faydalıdır. Kaynak sıkılığının aşırı olmaması ve hep aynı
+sıkılıkta kaynak yapılması da istikrarlı bir atışı sağlayan
+etkenlerdendir. Doğru kaynak yapmayı nişan vaziyeti içinde
+öğretmek ve nişan vaziyetinin bir parçası olarak değerlendirmek
+eğitimde alışkanlığın kazanılması açısından fayda sağlayacaktır.
+12. RAHAT BİR DURUŞ:
+Hangi nişan vaziyetinde atış yapılırsa yapılsın, hedefin vurulmasını
+doğrudan etkileyen faktörlerden biri tüfeğin atış esnasında hareketsiz
+veya en az hareketli durumunda olmasıdır. Muharebede çeşitli nişan
+vaziyetleri er tarafından düşünmeksizin çok çabuk olarak uygulanacaktır. Rahat bir duruş ise ancak öğrenilen nişan vaziyetlerinin doğru
+uygulanmasıyla mümkündür. Bunu temin etmenin tek yolu, erin
+nişancılık eğitimi esnasında, muharebe de kullanabileceği her çeşit
+nişan vaziyetini öğrenmesi ve bu nişan vaziyetlerinde kuru tetik
+çalışması yapmak suretiyle silahın hareketsizliğini nasıl temin
+edeceğini anlaması ve bunu devamlı bir eğitimle pekiştirmesidir.
+13. NEFES KESMEK:
+Nefes alma ve verme hareketinin devamı esnasında tüfek namlusu
+da yukarı ve aşağı doğru hareket eder. Bu esnada yapılan bir atışın
+istenilen noktayı vurması beklenemez. Bu yüzden atış esnasında
+nefesin tutulması gerekir. Nefesin tutulması işlemini yavaş ve çabuk
+atış durumlarında incelemek ve uygulamasını sağlamak daha uygun
+olacaktır.
+4-12
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+a. Yavaş Atışta Nefes Kesmek: Bu usul kuru tetik çalışmasında,
+sıfırlama atışlarında, hedefin görünüp kaybolması yönünden herhangi bir zaman sınırlaması olmayan atışlarda uygulanabilir.
+(1) Nişancı tetik düşürmeden önce birkaç kez derin nefes alır ve
+verir.
+(2) Nefes temposu normale döndürülür ve nefes verme işlemi
+bittiği anda nefes tutulur.
+(3) Tetik istinada getirilir, nişan kontrolü yapılır ve baskı artırılarak tetik düşürülür.
+(4) Nefes kestikten 9-10 saniye sonra tetik düşürülememişse
+aynı işlem yeniden tekrarlanır.
+b. Çabuk Atışta Nefes Kesmek: Bu usul zamanlı atışlarda,
+muharebe atış görevlerinde ve en önemlisi muharebede çok az süre
+görünecek olan hedeflere karşı kullanılır.
+(1) Nişan vaziyetinde, nişan hattının üstünden bakılmak
+suretiyle ateş sahası gözetlenir.
+(2) Hedef görüldüğü veya ateş komutu verildiği zaman o esnada
+nefes alma veya verme işleminin neresinde olursa olsun nefes
+tutulur.
+(3) Tetik istinada getirilir ve 2-3 saniye içinde basınç artırılarak
+tetik düşürülür.
+14. TETİK KONTROLÜ VE TETİK DÜŞÜRME:
+Tetik düşürmek elin işaret parmağının birinci boğumuyla istinada
+getirilen tetiğin yavaş, kesintisiz ve gittikçe artan bir basınçla namlu
+doğrultusunda, nişan hattını etkilemeksizin çekilmesi işlemidir. Bu
+işleme sıkmak, bastırmak, düşürmek gibi isimler verilebilirse de
+önemli olan atıcının tanımdaki kavramları anlayabilmesi ve
+yapabilmesidir.
+Bu konuda nişancılara şu temel fikir verilmelidir; öylesine tetik
+çekilmelidir ki bundan dolayı isabetsiz bir atış veya karavana
+olmasın.
+Nişan emniyeti en istikrarlı nişan vaziyetinde bile, işaret parmağının en ufak yanlışı ile bozulur. Eldeki adale gerilmeleri tüfekte kaçınılmaz sallantılara yol açar, kabzanın fazla sıkılması titremeleri artırır.
+Bir ölçü vermek gerekirse; kabza tetiğin düşmesi için gerekli olan
+4-13
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+kuvvet kadar sıkı tutulmalıdır. Böylece elde de bir dengeleme
+sağlanabilir.
+Tetik çekme esnasında parmak tüfekte herhangi bir yere
+değmemelidir. Parmakla silah arasında bir boşluk olmalıdır.
+Parmağın tetik üzerindeki yeri, tetiği ortalamalıdır. Tetik düşürme
+çalışmalarının başlıca hedefi atıcının merminin ateşleneceği anı
+bilmemesi yani SÜPRİZ ATIM‘ın temin edilebilmesidir. Bunu
+sağlayabilmek için tetik istinada getirildikten sonra tetiğin kesintisiz,
+artan bir basınçla sıkılmaya devam edilmesi gerekir. Bu işlem
+ortalama olarak 4-5 sn içerisinde bitirilmedir. Bu esnada nişancı
+dikkatini tetiğe veya tüfeğin patlamasına değil doğru nişan resmini
+görmeye vermelidir. Bilerek tetik düşürmek, bir başka tanımla, tüfeğin
+patlayacağı anı bilmek, atıcıda istenmeyen bu takım karşıt reflekslere
+neden olabilir. Vücudu kasma, omuz vurma, sakınma ve sol kolun
+silkelenmesi şeklinde ortaya çıkan bu karşıt refleksler atıcının hedefi
+vuramamasının en büyük nedenleridir. Atıcı çoğu zaman, yaptığı bu
+hataları tüfeğin patlaması ve geri tepmesi etkisiyle fark edemez. Bu
+yüzden kuru tetik çalışmaları, hakiki mermi ile karıştırılmış eğitim
+mermisi veya manevra mermisi ile yapılan atışlar, bu konuda erin
+doğru alışkanlıklar kazanmasına yardımcı olacaktır.
+DÖRDÜNCÜ KISIM
+NİŞAN VAZİYETLERİ
+15. AYAKTA DESTEKSİZ NİŞAN VAZİYETİ:
+En az istikrarlı olan nişan vaziyetidir. Nişan alma esnasında bütün
+adaleler kasılma halindedir. Hareketsiz bir nişan sağlamak çok
+zordur. Sol elin şarjör altından tutarak sol dirseğin göğse dayandırıldığı nişan vaziyeti olduğu gibi (Şekil 4-1a), sol elin el kundağından tutarak dirseğin göğüse dayanmadan tüfeğin altında olduğu
+nişan vaziyeti de alınabilir.(Şekil 4-1b). Kayış, önceden ayakta nişan
+vaziyeti için ayarlanarak kullanılabilir. Temel Prensipler;
+a. Vücudun sol tarafı hedef istikametine dönük olmalıdır. (Hedef
+istikametinden yarım sağa dönülür.)
+b. Ayaklar en fazla omuz genişliği kadar açılmalıdır.
+c. Sol el şarjöre yakın veya şarjörün altından tutulmalıdır.
+4-14
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+ç. Sol dirsek yere dik, tüfeğin altında olmalıdır.
+d. Kabza çok sıkılmamalıdır.
+e. Kaynak yapmak için baş çok öne ve yana yatırılmamalı, dipçik
+yanağa
+doğru yükseltilmelidir.
+f. Sağ dirsek yaklaşık 300-450 lik bir açı ile kaldırılmalıdır.
+g. Ağırlık ayaklara eşit dağıtılmalı, dizler kırılmamalıdır.
+ğ. Tüfek dipçiği omuz boşluğuna doğru her iki elin yardımı ile
+çekilmelidir.
+
+Şekil 4-1a Ayakta Desteksiz Nişan Vaziyeti
+(Sol Dirsek Göğüste).
+16. AYAKTA DESTEKLİ NİŞAN VAZİYETİ:
+Ayakta desteksiz nişan vaziyetindeki yapılacak işler aynen
+uygulanır. İlave olarak desteğin vücuttan uzaklığına göre sol kol bilek
+ile dirsek arasından veya şarjörle üst gerdane arasından desteğe
+dayamak suretiyle destekli nişan vaziyeti alınır (Şekil 4-2).
+4-15
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+
+Şekil 4-1b Ayakta Desteksiz Nişan Vaziyeti
+(Sol Dirsek Serbest).
+17. ÇÖMELEREK DESTEKSİZ NİŞAN VAZİYETİ:
+Muharebede arazinin şartlarına bağlı olarak kullanılabilecek bir
+nişan vaziyetidir. Kayışlı veya kayışsız olabilir (Şekil 4-3). Temel
+Prensipler;
+a. Yarım sağa dönülerek, sağ ayak yaklaşık omuz boyu sağa
+açılarak çömelinir.
+b. Ayak tabanlarının yere tamamen teması sağlanmalıdır.
+c. Kollar, dirseklerin üst gerisinden dizlerin iç kısmına dayanır.
+ç. Vücut ağırlığı, gövdenin üst kısmı ile öne verilir.
+d. Sol el, hedef yüksekliğine uygun olarak, el kundağı altından ileri
+veya geriye doğru kaydırılır.
+e. Kaynak yapmak için baş bükülmemeli, dipçik yanağa doğru
+yanaştırılmamalıdır.
+
+4-16
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+
+Şekil 4-2 Ayakta Destekli Nişan Vaziyeti.
+
+Şekil 4-3 Çömelerek Desteksiz
+Nişan Vaziyeti.
+18. ÇÖMELEREK DESTEKLİ NİŞAN VAZİYETİ:
+Çömelerek desteksiz nişan vaziyetindeki yapılacak işler aynen
+uygulanır. İlave olarak sol kol veya sol el mevcut desteğe dayandırılır
+(Şekil 4-4).
+4-17
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+
+Şekil 4-4 Çömelerek Destekli Nişan Vaziyeti.
+19. ÇÖKEREK DESTEKSİZ NİŞAN VAZİYETİ:
+Dayanma yüzeyi, yatarak nişan vaziyetine göre daha az, ağırlık
+merkezi daha yukarıdadır. Vücudun yerle olan teması sol ayak
+tabanı, sağ diz ve sağ ayakla sağlanır. Sağ ayağın üzerine ayak
+kıvrılarak oturulabileceği gibi, ayak burnu yere dayanmak suretiyle
+topuk üzerine de oturulabilir. Çökerek nişan alırken dikkat edilmesi
+gereken husus nişancının vücut ağırlığının üçte ikisini sağ bacağının
+üzerine vermesidir Tüfeği tutan sol el, namlu ucuna doğru fazla
+kaydırıldığı takdirde başın da öne eğilmesi gerekecektir. Bu ise
+istenmeyen titreme ve göz yorulmasına neden olacaktır. Tüfek dipçiği
+omuz adalelerini germeksizin, çok kuvvet harcamadan omuza dayanmalıdır, tüfek kayışı da kullanılabilir (Şekil 4-5). Temel prensipler;
+a. Sol ayağa yük binmemelidir.
+b. Ağırlık sağ ayağa toplanmalıdır.
+c. Sol el normalden fazla ileri uzatılmamalıdır.
+ç. Boyun adaleleri zorlanmamalıdır.
+d. Baş öne eğilmemelidir.
+e. Baş ne çok öne, ne de çok arkaya çekilmelidir.
+f. Sağ dirsek ne çok yukarı ne de çok aşağı olmamalıdır.
+g. Sol dirseğin etli kısmı, sol dizin sağ ön kısmına konmalıdır.
+ğ. Sol el ve sağ el tüfeği sıkmamalıdır.
+h. Dipçik tabanı omuzdan yüksek durmalı, arkadan görülmemelidir.
+4-18
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+
+Şekil 4-5 Çökerek Desteksiz
+Nişan Vaziyeti.
+20. ÇÖKEREK DESTEKLİ NİŞAN VAZİYETİ:
+Çökerek desteksiz nişan vaziyetindeki yapılacak işler aynen
+uygulanır. İlave olarak, desteğin vücuttan uzaklığına göre sol kol
+bilekle dirsek arasından veya şarjörle üst gerdane arasından desteğe
+dayamak suretiyle destekli nişan vaziyeti alınır (Şekil 4-6).
+
+Şekil 4-6 Çökerek Destekli
+Nişan Vaziyeti.
+4-19
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+21. OTURARAK DESTEKSİZ NİŞAN VAZİYETİ:
+Bu nişan vaziyeti alçalan arazide veya yatarak nişan vaziyetinin
+görüş imkanı sağlamadığı hallerde kullanılır Kayışla veya kayışsız
+olabilir (Şekil 4-7).Temel Prensipler;
+a. Yarım sağa dönülerek yere oturulur.
+b. Ayaklar önde çapraz veya açık olabilir.
+c. Vücudun üst kısmı öne verilerek dirseklerin etli kısmı dizlerin iç
+kısmına dayanır.
+ç. Sol el, hedef yüksekliğine bağlı olarak el kundağı altında ileri
+veya geriye kaydırılır.
+d. Tüfek dipçiği başa doğru yanaştırılır, baş bükülmez.
+e. Tüfek her iki elle omuz boşluğuna doğru çekilir.
+
+Şekil 4-7 Oturarak Desteksiz
+Nişan Vaziyeti.
+22. OTURARAK DESTEKLİ NİŞAN VAZİYETİ:
+Oturarak desteksiz nişan vaziyetinde yapılacak işler aynen
+uygulanır, ilave olarak tüfek, sol kol veya sol el mevcut olan bir
+desteğe dayanarak nişan vaziyeti alınır (Şekil 4-8).
+
+4-20
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+
+Şekil 4-8 Oturarak Destekli Nişan Vaziyeti.
+23. YATARAK DESTEKSİZ NİŞAN VAZİYETİ:
+En istikrarlı atış vaziyetidir. En çok dayanma yüzeyi sağlar, ağırlık
+merkezi yerden çok az yukarıdadır (Şekil 4-9). Temel prensipler;
+a. Vücut hedef istikameti ile 25-30 derecelik bir açı teşkil etmelidir.
+b. Vücut ağılığı sol kola ve vücudun sol yanına verilmelidir.
+c. Nefes almayı kolaylaştırmak için sağ diz hafifçe karına çekilebilir.
+ç. Her iki bacak adaleleri gevşetilmelidir.
+d. Sol el ile şarjörün önünden veya el kundağından çok sıkmadan
+tutulmalıdır.
+e. Sol dirsek olabildiğince tüfeğin altına girmelidir.
+f. Sol kol ve el ağırlığı kaldırılmamalı sadece taşımalıdır.
+g. Sağ dirsek üzerine fazla yük binmeyecek şekilde açılmalıdır.
+ğ. Sağ kol tüfeğin ağırlığını taşımamalıdır.
+h. Sağ el kabzayı tetiği düşürecek kadar sıkı kavramalıdır.
+ı. Kaynak yeri özel olarak aranmamalı yanağın dipçiğe temas ettiği
+noktaya konulmalıdır.
+i. Baş tüfeğe bastırılmamalıdır.
+j. Boyun adaleleri kasılmamalıdır.
+k. Nişan vaziyetinden atıcı rahatsızsa sırayla yeniden kontrol
+edilmelidir.
+l. Baştan tırnağa vücudun gevşetilmesine çalışılmalıdır.
+4-21
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+
+Şekil 4-9 Yatarak Desteksiz Nişan Vaziyeti.
+24. YATARAK DESTEKLİ NİŞAN VAZİYETİ:
+Yatarak nişan vaziyetinde destek kullanıldığında pozisyon daha da
+istikrarlı bir hale girer. Tüfek desteğe doğrudan dayanmamalıdır. Sol
+el destekle el kundağı arasında olmalı ve tüfeği hafifçe tutarak omuza
+doğru çekmelidir. Değişik hedeflere atış yapmak için dirsekler
+kımıldatılmadan omuzlardan veya vücut hafifçe döndürülerek
+istikamet değiştirilebilir (Şekil 4-10).
+
+Şekil 4-10 Yatarak Destekli Nişan Vaziyeti.
+25. ÖRTÜ VE DESTEK GERİSİNDEN NİŞAN VAZİYETİ:
+a. Örtü ve destek gerisinden nişan alıp ateş ederken, mümkün
+olduğu kadar;
+(1) Ateş edilecek mevziin düşman tarafından önceden
+bilinmemesine.
+4-22
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+(2) Ateş edilecek noktanın düşman tarafından önceden
+bilinmemesine.
+(3) Düşmana küçük hedef göstermeye.
+(4) Destekli ateş imkanlarından faydalanmaya.
+(5) Çok kısa sürede ateş etmeye çalışılır.
+b. Tümsek, taş, kaya, duvar, ağaç, ağaç kökü ve moloz gibi örtülerin normal olarak sağ tarafından nişan alınır. Bu suretle vücudun
+büyük bir kısmı örtü gerisinde kalacağından düşmana küçük hedef
+gösterilmiş olur. Solak avcılar ise, örtünün sol tarafından nişan
+almalıdır.
+c. Gizleme sağlayan çalıların ortasından değil yan tarafından nişan
+alınır.
+ç. Her hangi bir sütre gerisinde hareket etme imkanı varsa,
+ateşimize karşı ateş açıldığında; sütre gerisine çekilip, (nişan alıp
+beklemede olan düşmanın bizi görüp nişan almasını geciktirmek için)
+değişik bir noktadan ateş edilmelidir.
+d. Düşmanı gafil avlamak ve karşı ateş için zaman bırakmamak
+maksadıyla ateş öncesi bütün hazırlıklar sütre gerisinde tamamlanmalı, tüfek süratle hedefe doğrultularak hedef görüldüğünde tetik
+düşürülmelidir.
+e. Sütre gerisinde nişan alırken sol kol ve sol elin altını desteğe
+dayamak imkanı yoksa sol kolun yan tarafı dayanarak destek
+sağlanabilir (Şekil 4-11).
+
+Şekil 4-11 Örtü ve Destek Gerisinden
+Nişan Vaziyeti.
+4-23
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+26. AVCI BOY ÇUKURUNDA NİŞAN VAZİYETİ:
+Avcı boy çukurunda ayakta destekli nişan vaziyeti kullanılır.
+Çukurun geniş cephesi veya köşeleri kullanılmak suretiyle nişan
+vaziyeti alınır. Dirsekler, mevzii kenarındaki dirsek kademesine
+dayanır. Tüfek şarjörden veya el kundağından tutularak kum torbası
+veya mevziin etrafındaki baş siperine dayanır. Kayış kullanılabilir
+(Şekil 4-12).
+
+Şekil 4-12 Avcı Boy Çukurunda Nişan Vaziyeti.
+27. KALÇADAN (HÜCUM) NİŞAN VAZİYETİ:
+Bu nişan vaziyeti hedef hücum noktasında veya muharebenin her
+hangi bir safhasında kullanılabilir. Bilinen veya şüphe edilen düşman
+mevzilerini, tek adım veya darbe atışı ile etkisiz hale getirme
+amacı ile yapılır (Şekil 4-13). Temel prensipler;
+a. Tüfek dipçiği, sağ ön kol ile hemen hemen paralel olacak kadar
+kol altına doğru çekilir.
+b. Dipçik, dirsek vasıtası ile aşırı olmamak kaydı ile kalça üstünde
+tespit edilir.
+c. Sol el, ön el kundağından, baş parmak üstte olacak şekilde
+kavramalıdır.
+ç. Sol kol kasılmadan düz olarak uzatılmalıdır.
+d. Namlu istikameti hedefin altını göstermelidir.
+4-24
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+e. Gözler hedef istikametine bakmalı, merminin vurduğu yer tespit
+edilip gerekiyorsa nişan istikameti ve yüksekliği değiştirilmelidir.
+
+Şekil 4-13 Kalçadan (Hücum) Nişan Vaziyeti.
+28. HAVA HEDEFLERİNE NİŞAN VAZİYETİ :
+a. Hava hedeflerine atış için çökerek, sırtüstü yatarak veya
+mevziden ayakta nişan vaziyeti alınır. Alınacak nişan vaziyeti araziye
+ve içinde bulunulan taktik duruma göre seçilir (Şekil 4-14,4-15,4-16)
+b. Hava hedeflerine ayakta nişan vaziyeti, kara hedeflerine ayakta
+nişan vaziyetinin benzeri şeklindedir. Hedef takibi vücudun üst
+kısmının bir bütün olarak döndürülmesi suretiyle yapılır.
+c. Hava hedeflerine çökerek nişan vaziyetinin normal çökerek nişan
+vaziyetinden farkı; sağ ayağın üzerine oturulmaması, sağ ayak
+burnunun yere dik olarak konulması ve gerektiğinde sağ diz üzerinde
+vücudun döndürülerek hedef takibi yapılmasıdır (Şekil 4-14).
+ç. Hava hedeflerine ateş teknikleri, KKT 7-8 Piyade Manga ve
+Takım Talimnamesi 2 nci bölüm 15 nci Madde esaslarına göre
+uygulanır.
+4-25
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+d. Uçaklara Önleme Vermek: Ortalama 300 m mesafede sağdan
+sola veya soldan sağa saate 1.000 km (ses hızının biraz altında)
+hızla uçan bir jet uçağına verilmesi gereken önleme miktarı yaklaşık
+iki futbol sahası uzunluğudur.
+Dikey olarak yaklaşan bir jet uçağının burun kısmına, uzaklaşan bir
+jet uçağının ise burnunun alt kısmına nişan alınır.
+Yaklaşık 300 m mesafede, yan olarak saatte 200 km hızla uçan bir
+helikopterin yarısı kadar önüne nişan alınır. Dikey olarak yaklaşan
+veya uzaklaşan bu helikopterin ise burnuna nişan alınarak ateş edilir.
+e. Hava Hedefleri İçin Şarjör Üzerine Çizilen Önleme Çizgileri
+(Şekil 4-17) :
+(1) Çizgi: (3,7 cm) : Pervaneli uçaklar ve helikopterlere ateş
+için.
+(2) Çizgi: (7,5 cm) : Taarruz etmeden düz uçan muharebe
+uçaklarına ateş etmek için.
+(3) Çizgi: (15 cm) : Muharebe uçaklarına baraj tekniği için ateş.
+
+Şekil 4-14 Çökerek Hava Hedeflerine
+Nişan Vaziyeti.
+4-26
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+
+Şekil 4-15 Sırtüstü Yatarak Hava Hedeflerine
+Nişan Vaziyeti.
+
+Şekil 4-16 Mevziden Ayakta Hava Hedeflerine
+Nişan Vaziyeti.
+
+4-27
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+
+Şekil 4-17 Şarjör Üzerine
+Çizilen Önleme Çizgileri.
+BEŞİNCİ KISIM
+TÜFEĞE HAKİMİYET ESASLARININ
+ATIŞA ADAPTASYONU
+Nişancılar, tüfeğe hakimiyet esaslarını doğru olarak öğrendikleri
+halde, başlangıçta, eğer bunları nasıl koordine edeceklerini
+kavrayamamışlarsa daha sonraki atışlarda başarısız olmaktadırlar.
+Bu durumun ortadan kaldırılması için tüfeğe hakimiyet esaslarının
+nişancıya bir bütün içinde öğretilmesi ve erin bu şekilde eğitilmesi en
+uygun çözümdür.
+29. RAHAT, HAREKETSİZ DURUŞ:
+Bu aşamada nişancılara nişan vaziyetleri hem destekli hem de
+desteksiz olarak öğretilmelidir. Nişancılar en rahat duruşun nişan
+vaziyetini doğru olarak uyguladıklarında meydana geleceğini
+anlamalıdırlar. Nişancılara ateş sahaları vermek suretiyle, o nişan
+4-28
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+vaziyetinde, vücut hareketiyle nasıl nişan alıp tetik düşüreceği çok iyi
+öğretilmelidir.
+Yine bu aşamada nişancılar; sol elin ve sol kolun durumunu,
+dipçiğin omuz çukuruna her nişan vaziyeti için nasıl yerleştirileceğini,
+nasıl kaynak yapması gerektiğini ve sağ kol ve dirseğin o nişan
+vaziyetindeki durumunu tekrar tekrar yapmak suretiyle öğrenmeli ve
+alışkanlık haline getirmelidirler.
+30. DOĞRU NİŞAN RESMİ :
+İyi bir nişan vaziyeti, gözün gezin arkasında en uygun şekilde
+yerleşmesine büyük ölçüde yeterlidir. Hedefine ateş etmek isteyen
+nişancı, refleks bir davranışla önce hedefine bakar ve silahın
+arpacığını hedefin üzerine (çoğu zaman vurmak istediği yere) getirir.
+Bu esnada arpacık gezin içinde ve gezin merkezinde ortalanmış
+durumdadır. Nişancının doğru nişan resmi gerçekleştirmesi için
+yapacağı tek şey, göz uyumunu arpacığın tepesine getirmek, yani
+arpacığın tepesine bakmaktır
+Doğru nişan resmi oluşturulduğunda hedef ve gez yuvarlığı
+bulanık, arpacık ise net ve belirgin olarak görülür. Arpacığa bakılarak
+ateş edilmesinin başlıca iki nedeni vardır. Birincisi, arpacığa bakmakla nişan hataları son derece azaltılır; ikincisi ise, dikkatin başka
+yönlere kaymamasına ve sürpriz atımın yapılmasına yardımcı olur.
+Hazırlayıcı nişancılık ve atış öncesi yapılacak kuru tetik çalışmalarında, nişancılardan arpacık tepesini gez deliği içinde ortalaması ve
+arkasından arpacık tepesinin nişan noktasına tatbiki, bundan sonra
+da arpacık tepesine bakarak doğru nişan resmi oluşturması ve bu
+şekilde tetik düşürmesi istenebilir. Muharebe ortamında ise hedefin
+çok kısa bir an ortaya çıkacağı, nişan alma ve ateş etme süresinin
+çok az olacağı açıktır. Bu durumda, gözün yuvarlak cisimleri ortalama ve almış olduğu nişancılık eğitimine güvenerek yukarda açıklandığı şekilde doğrudan arpacığa bakarak onu hedefin ortasına tatbik
+etmesi ve göz uyumu arpacığın tepesinde iken tetik düşürmesi
+arpacığın gez içinde merkezlenmiş olarak, doğru nişan resmini tesis
+edilmiş vaziyette ateş edilmesini kendiliğinden temin edecektir.
+Bütün silahlarda, arpacık fabrikasyon olarak karartılmıştır. Zamanla
+orijinal siyahlığı azalmış olan arpacıklar özellikle güneşli havalarda
+4-29
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+parlayabilir. Parlama yapan bir arpacığa göz uyumu yapmak ise
+adeta imkansız olur. Bu durumda olan arpacığın atış öncesi is ile
+karartılması vuruş ihtimalini artıracaktır (Şekil 4-18).
+
+Şekil 4-18 Hk 33 E Piyade Tüfeğinin Nişan Resimleri.
+4-30
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+31. NEFES KONTROLÜ VE NEFES KESMEK :
+Tüfeğe hakimiyet esasları bölümünde nefes kesme işleminin nasıl
+yapılacağı izah edilmiştir. Bu işlemin alışkanlık haline getirilmesi ve
+tetik düşürme işlemiyle koordineli bir şekilde uyum içerisinde
+yapılması ancak kuru tetik çalışmalarıyla gerçekleştirilebilir.
+Nişancılara aşama aşama nefes kesme işlemi şu sıra ile
+öğretilmelidir.
+a. Nefes kesme işleminin, nefes alma ve nefes verme süresi
+içersinde ne zaman yapılacağı,
+b. Nefesin ne kadar süre ile tutulacağı,
+c. Nefes tutma işlemi ile beraber neler yapacağı:
+(1) Doğru nişan resmi,
+(2) Tetiğin istinada getirilmesi,
+(3) Tetik düşürmek,
+(4) Nişana devam ve çıkış noktasını söylemek.
+Görüldüğü gibi nişancı sadece nefes kesmekle kalmayıp bu
+esnada atışa doğrudan etkisi olan diğer faaliyetleri de yapmaktadır.
+Bu yüzden kuru tetik çalışması esnasında nefes kesme ve yukarda
+sıralanan diğer faaliyetlerin bir biri içinde öğretilmesi ve alışkanlık
+haline getirilmesi nişancının gerek poligon gerekse muharebe ortamı
+içerisinde hedefini vurmasına yardımcı olacaktır.
+32. TETİK KONTROLÜ VE TETİK DÜŞÜRMEK :
+Tetik düşürmede yapılan hatalar, bütün diğer nişancılık hatalarından daha fazla hedefin vurulamamasına neden olur. Başlıca tetik
+düşürme hataları şunlardır :
+a. Tetik düşürme esnasında parmağın veya elin hareketinden
+dolayı nişanın bozulması,
+b. İstinada getirmeden tetik çekmek,
+c. İşaret parmağının hatalı kullanılması,
+ç. Bilerek tetik çekmek:
+Yukarıda dört madde ile özetlenen tetik düşürme hatalarının ilk üçü
+kısa bir çalışma ile ortadan kaldırılabilir. Bilerek tetik çekmek, bir
+başka ifade ile sürpriz atım yapmamak ortadan kaldırılması en güç
+olan hatadır.
+Bu hatanın oluşmaması için yapılması gereken çalışma, hazırlayıcı
+nişancılık eğitiminin en önemli konusunu teşkil eder.
+4-31
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+Atıcıyı bilerek tetik çekmeye ve bunun neticesinde tüfeğin patlama
+ve geri tepmesinden kaynaklanan irkilmeye ve gizli nişancılık
+hatalarına sevk eden neden, nişan hattının en hareketsiz anından
+istifade ile hedefi vurma isteğinden kaynaklanmaktadır. Atıcının
+anlaması gereken nokta ise şu olmalıdır. Uygun nişan resmi tesis
+edildiğinde, arpacığın, hedeften çıkmayacak kadar küçük olan
+oynamalarını dikkate almaksızın tetiğin üzerindeki baskı artırılır ve bu
+şekilde tetik düşürürse, hedef vurulabilir.
+Nişan vaziyetlerinin mükemmelleştirilmesi ve bu nişan vaziyetlerinde yapılan kuru tetik çalışmaları tüfeğin salınımlarını gitgide
+azaltacaktır. Bu ise atıcıya güvenli bir şekilde tetik basıncını artırma
+zamanı verecektir. Başlangıçta tetiğin istinada getirilmesinden,
+düşürülmesine kadar geçecek süre 5-7 sn kadar olabilir. Çalışmalara
+devam etmek suretiyle bu süre 1-2 sn’ye kadar indirilebilir. Bütün bu
+çalışmalar esnasında hatırlanacak en önemli nokta atıcının tüfeğin
+ateşleneceği anı bilmemesi gerektiği olmalıdır.
+33. NİŞANA DEVAM VE ÇIKIŞ NOKTASINI SÖYLEMEK :
+Nişan devam ve çıkış noktasının söylenmesi birbiriyle bağlantılı iki
+husustur. Tüfeğin patlayıp geri tepmesinin hissedildiği anda tüfeğin
+arpacığının hedef üzerinde bulunduğu nokta, çıkış noktasıdır. Rahat
+ve doğru bir nişan vaziyeti alan, arpacığın tepesini vurulması istenen
+noktaya getiren, doğru olarak nefes kesen ve hatasız olarak tetik
+düşürebilen bir atıcının söyleyeceği çıkış noktasıyla, nişan noktası
+arasındaki fark çok az olacak ve ortaya çıkabilecek bu fark nişan
+vaziyetinin özelliğine göre oluşan doğal titreme ve salınımlardan
+kaynaklanacaktır.
+Tüfeğin patlaması esnasında arpacığın tepesine bakmaya devam
+edebilen bir atıcının çıkış noktasını nişan noktasından oldukça farklı
+olarak söylemesi veya hiç söyleyememesi bu atıcının tetik düşürme
+işlemi esnasında bazı hatalar yaptığının göstergesidir. Bu hatalar
+nişan vaziyetinden, nefes kesmekten ve çoğunlukla da bilerek tetik
+düşürmekten kaynaklanır. Burada eğiticiye düşen hatanın nereden
+geldiğini tespit etmek ve gidermeye çalışmak olacaktır. Çıkış
+noktasının görülebilmesi ve vuruş noktasıyla mukayesesi,
+sıfırlamanın daha kolay ve doğru olarak yapılmasına da yardımcı
+olur. Bilinen mesafeli atışlarda veya muharebe atışlarında, rüzgarın
+4-32
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+mermi yoluna etkisinin olup olmadığı çıkış noktasının vuruş noktası
+ile karşılaştırılması suretiyle anlaşılabilir ve gerekli nişan noktası
+düzeltmesi ile hedefin vurulması sağlanır.
+Nişancılık eğitiminin başlangıcından itibaren nişana devam ve
+çıkış noktasının söylenmesi konusunun eğiticiler tarafından ısrarla
+istenmesi ve uygulattırılması gerekir. Çıkış noktasını görebilen bir er,
+silahın sıfırlanması doğru ise, attığı merminin nereye gittiğini büyük
+bir doğrulukla bilebilir. Bu ise, atıcıya kendi hatalarını tespit etme ve
+kendi kendine geri besleme yapmasına imkan verecek en büyük
+faktördür.
+ALTINCI KISIM
+HAZIRLAYICI NİŞANCILIK EĞİTİMİ
+Hazırlayıcı nişancılık eğitimi, tüfeğe hakimiyet esaslarının öğretilmesinden sonra başlar ve hedefi; atıcının öğrenmiş olduğu tüfeğe
+hakimiyet esaslarını pekiştirmesini sağlamaktır.
+34. DOĞRU NİŞAN ALMA – NİŞAN RESMİ :
+Hazırlayıcı nişancılık eğitiminin her safhasında yardımcı nişan
+aletlerinden, eğitim yardımcı levha ve malzemelerinden istifade
+etmek suretiyle bu konunun sürekli gündemde tutulması, erin doğru
+nişan ve doğru nişan resminin ne olduğunu anlamasına ve dolayısı
+ile atışlara geçtiğinde düşünmeksizin yapmasına yeterli olacaktır.
+35. ÜÇ KÖŞE TEŞKİLİ:
+a. Genel Bilgiler : Üç köşe teşkilinin amacı atıcıya her zaman aynı
+doğrulukta nişan alma alışkanlığını kazandırmaktır. Bir sehpa
+üzerinde sabitleştirilmiş bir tüfekle, sabitleştirilmiş bir beyaz kağıda,
+yardımcı bir personel vasıtasıyla hareket ettirilen ortası delik bir
+hedef kepçesi bu çalışma için yeterlidir. Hedef kepçesinin üzerindeki
+hedef, bir siluet hedefi olmalı ve ortasında bir kurşun kalem ucunun
+girebileceği büyüklükte bir delik olmalıdır. Tüfek ve hedef sehpası 25
+m mesafede karşı karşıya yerleştirilir. Tüfekle nişan alındığında
+beyaz kağıdın her hangi bir yerini göstermesi yeterlidir. Tüfeğin, tüfek
+sehpasının üzerinde oynamayacak şekilde tespit edilmesi gerekir.
+Nişan noktası değiştirmesi gerektiğinde tüfek veya hedef sehpası
+4-33
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+oynatılır. Kepçe üzerindeki hedefin ölçüleri, normal bir diz hedefinin
+25 m’ye göre uyarlanmış ölçüleri olmalıdır. Teşkil edilecek üçgen 1
+cm’lik bir dairenin içine sığmalıdır.
+b. Üç Köşenin Teşkil Edilmesi :
+(1) Yardımcı personel nişan kepçesini kağıdın her hangi bir
+yerine yerleştirilir.
+(2) Nişancı sağ eliyle sağ sola veya yukarı aşağı işaret vermek
+suretiyle (baş parmak hareket istikametini gösterir) hedefi nişan
+hattına getirtir ve “NOKTALA!” diye bağırır. Yardımcı personel
+kurşun kalemle işaretler ve kepçeyi başka bir yere koyar.
+(3) İşlem aynı şekilde 3 nokta tamamlanıncaya kadar devam
+ettirilir.
+(4) Üç nokta birleştirilerek bir üçgen yapılır ve altına kaçıncı üç
+köşe grubu olduğu yazılır.
+c. Değerlendirme : Tüfek ve beyaz kağıt sabit olduğundan teşkil
+edilen üçgenlerin büyüklüğündeki veya şeklindeki olumsuzluklar
+tamamen erin nişan hatalarını yansıtır. Uygun büyüklükteki eşkenar
+üçgenler atıcının hep aynı şekilde doğru nişan aldığını belirler. Bu
+çalışmanın amacı doğru nişan alışkanlığının kazanılması olduğu için
+üç köşe işleminde zaman standardı aranmaması daha uygundur.
+36. KURU TETİK ÇALIŞMASI :
+Nişancılık eğitiminin en ucuz ve kolay, buna karşılık en etkili
+yöntemlerinden birisi de kuru tetik çalışmasıdır. Nişan vaziyetleri ve
+tüfeğe hakimiyet esaslarının öğretilmesinden itibaren eğitimin her
+safhasında ve nişancılık niteliklerinin kazanılmasından sonra da
+idame ve geri besleme eğitimi olarak yaptırılır.
+Kuru tetik çalışmasının eşli yapılması ve eşlerin birbirlerine nezaretçilik yapması eğitimin verimliliğini artırır. Çalışmanın süresi her
+seferinde 20 dakikayı geçmemeli ve her çalışmanın hedefi, bu
+çalışmadan neler beklendiği atıcı ve nezaretçi tarafından çok iyi
+anlaşılmalıdır.
+Kuru tetik çalışmasında kullanılan hedefler mesafeye göre küçültülmüş siluet hedefler olmalıdır. Çalışmanın amacına bağlı olarak
+beyaz hedef kağıdına nişan alarak kuru tetik çalışması, namlu
+4-34
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+üzerine para koyma, değişik nişan vaziyetlerinde tetik düşürme,
+hareketli hedeflere çalışmalar yapılabilir.
+37. MANEVRA MERMİSİ İLE ATIŞ :
+Bu çalışmanın maksadı başlangıçta erin, tüfeğin patlama sesine ve
+az da olsa geri tepmesine alışmasını sağlamaktır. Atışlarda manevra
+cihazının kullanılması verimliliği artırır. Tüfekteki şahlanma fazla
+olmayacağı için gizli nişancılık hatalarının nezaretçi ve bizzat atıcı
+tarafından fark edilmesi daha kolay olur. Manevra mermilerinin
+arasına karıştırılan 1-2 eğitim mermisi, patlama bekleyen erin
+yapabileceği hataların anında nezaretçi ve atıcı tarafından
+görülmesini sağlar. Hedef kullanılması halinde, siluet hedefleri
+mesafeye uygun olarak küçültülmelidir.
+38. HAVALI TÜFEK İLE ATIŞ :
+Havalı tüfek ile yapılan atışlar, tüfeğe hakimiyet esaslarının ve
+nişan vaziyetlerinin öğretilmesi ve kazanılan alışkanlıkların idamesinde büyük kolaylıklar sağlar. Sportif amaçla imal edilen havalı
+tüfekler, tetik ağırlığı, dizayn, nişan tertibatları ve atış sıhhatleri
+bakımından, bir çok farklılıklar arz ederler. Bu bakımdan eğitim de
+kullanılacak havalı tüfeğin seçimi önemlidir. Havalı tüfeklerle yapılan
+atışlar atıcılar arasında genellikle bir yarışma havası doğurur. Eğitici
+bu duyguyu beslemeli ve atıcıları teşvik ederek eğitime olan ilgiyi
+artırmalıdır. Havalı tüfeklerle yapılan atışlarda küçültülmüş siluet
+hedefleri kullanılmalı ve emniyet tedbirleri de ihmal edilmemelidir.
+YEDİNCİ KISIM
+25 METRE ÖĞRETİM ATIŞI
+39. ATIŞLI ÜÇ KÖŞE TEŞKİLİ (ÖĞRETİM ATIŞI) :
+a. Genel Esaslar : Hazırlayıcı nişancılık eğitiminin son aşaması 25
+m mesafeden yapılan öğretim atışıdır. Bu atışın amacı, atıcının o
+zamana kadar elde ettiği nişancılık seviyesini hakiki mermiyle atış
+yapmak suretiyle sergilemesi; atış öncesi, atış anı ve atış sonrasında
+eğitimin sürdürülmesidir. Bu atışın, sıfırlama atışı olarak değerlendirilmemesi lazımdır. Mermilerin hedefin neresine vuracağı da önemli
+değildir. Bu atış, atıcının hakiki mermi ile yapacağı ilk atış olup,
+4-35
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+eğitim aşaması olarak kuru tetik çalışması ile sıfırlama atışı arasında
+yer almalıdır.
+b. Atışın Yapılışı : Bu atış için standart sıfırlama hedefi kullanılır.
+Hedefe tek tek üç atış yapılır,vuruşlar işaretlenir ve üç atış daha
+yapılır. Her grup bir başka renkli kalemle üçgen haline getirilir ve
+üçgenlerin orta vuruşları işaretlenir. Her üçgenin uygun bir köşesine
+yazılacak numarada, atış sırasını belirtir.
+(1) Atışa, yatarak destekli veya desteksiz nişan vaziyeti ile
+başlanır. Atıcı, her atımda ve her atım grubu için aynı nişan
+noktasına atış yapacağını mutlaka bilmelidir.
+(2) Her üç atım yapıldığında atış kestirilir, nezaretçi hedefe gider
+ve vuruşları işaretler.
+(3) Atış esnasında atıcıya nezaretçi tarafından doğru nişan
+resmi, nefes kesme, sürpriz atım, nişana devam ve çıkış noktasını
+söyleme konuları sürekli olarak hatırlatılmalıdır.
+(4) Bir hedefe iki grup atım yapıldığında vuruşlar ve atım
+grupları analiz edilir. Atıcının atış esnasında yaptığı hatalar ve analiz
+neticesi, kendisine izah edilerek diğer atışlar için dikkat etmesi
+gereken konular üzerinde durulur. Her yeni yapılan atış bir önceki
+atışın geri beslemesi şeklinde olmalıdır.
+(5) Her hedef kağıdı değiştiğinde hedef kağıtları numaralanır ve
+böylece atıcının müteakip atışlar da gelişme yapıp yapmadığı yanılgıya düşmeden kontrol edilir.
+(6) Destekli olarak yapılan atış neticesi incelendiğinde, atıcıda
+bir gelişme görülmemişse, atıcı desteksiz atışlara başlatılmaz ve
+tespit edilen hatalarını gidermek maksadıyla ilgili istasyona gönderilerek atışsız geri besleme eğitimine alınır.
+(7) Destekli atış neticesinde başarılı olduğu kabul edilen atıcı
+desteksiz atışa başlatılır ve çalışmaya yukarda açıklandığı şekilde
+devam ettirilir.
+c. Sıfırlama Atışına Geçiş : 25 m öğretim atışı neticesinde atışları
+destekli 3 cm ve daha küçük, desteksizde 5 cm ve daha küçük daire
+içinde toplanan ve aynı zamanda atış grupları üst üste veya birbirine
+çok yakın olan atıcılar aynı nişan noktasına, istikrarlı atış yapabiliyor
+demektir. Bu atıcılar sıfırlama atışı yapmak için ayrılır ve atış
+defterine yazılarak bir başka gün sıfırlama atışına alınır.
+4-36
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+40. NİŞAN HATTI AYARI (SIFIRLAMA ATIŞI) :
+a. Genel Esaslar : Sıfırlamanın amacı, erin muharebede de ateş
+ettiği hedefi vurma ihtimalini en yüksek seviyeye çıkarmaktır. Doğru
+nişan almanın yalnızca bir tek şekli olmasına ve bütün erler aynı
+eğitimden geçmelerine rağmen aynı tüfekle atış yapan değişik
+kişilerin, atış gruplarını hedefin değişik yerlerinde topladıkları
+görülmüştür. Bu olay hedefin küçülmesi veya mesafenin artmasıyla
+orantılı olarak hedefin vurulma ihtimalini de azaltmaktadır. Bununda
+başlıca sebebi, erlerin değişik fiziksel özelliklere, değişik adale
+kuvvetlerine ve değişik görme özelliklerine sahip olmalarıdır. Bir
+örnek vermek gerekirse, kaynak noktasına uygulanan basıncın
+değişik olması veya aynı mesafede nişan noktasını seçen farklı iki
+kişinin görme yeteneklerinin farklılığı vuruş noktalarının da değişik
+olmasına neden olacaktır. Bu yüzden, hazırlayıcı nişancılık eğitimi
+sonunda başarılı olan erlere sıfırlama atışı yaptırılır ve sıfırlaması
+yapılan bu tüfek de erin askerlik süresi sonuna kadar kullanacağı
+silah olur.
+b. Muharebe Nişangahı Sıfırlaması: HK 33 P. Tf. muharebe
+nişangahı sıfırlaması 25 m mesafeden, 200 m nişangahı ile standart
+sıfırlama hedefine üç mermi atmak suretiyle yapılır.
+Yatarak destekli nişan vaziyetinde 3 cm, yatarak desteksiz nişan
+vaziyetinde 5 cm çapında bir daire içine üç merminin toplanması
+halinde, yan vidası ve yükseliş tamburası kullanılmak suretiyle sıfırlama hedef kağıdı üzerindeki değerler dikkate alınarak tüfeğin gezi 2
+nci bölüm 4 ncü kısım 14 ncü maddede belirtildiği gibi ayarlanır.
+ATILAN ÜÇ MERMİNİN ORTA VURUŞ NOKTASI HEDEF
+DİKDÖRTGENİN ALT KENAR ORTASINA GELECEK ŞEKİLDE
+AYAR YAPILIR (Şekil 4-15).
+Bu şekilde yapılan bir sıfırlamada, mermi cinsine göre
+değişmekle beraber, vuruş noktası 100 m mesafede nişan noktasının
+6-8 cm üstüne, 200 m’de 13-16 cm üstüne; 300 m de ise nişan
+noktasına gelir.
+c. Muharebe Nişangahının Kullanılması: Muharebe ortamında
+ani çıkan hedeflere 200 m nişangahı (muharebe nişangahı) kullanılmak suretiyle atış yapılması gerektiğinde,
+4-37
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+
+* 0-200 m mesafedeki hedeflerin görünen kısmının alt kenar
+ortasına,
+* 200-400 m mesafedeki hedeflerin görünen en geniş kısmının
+ortasına,
+* 400 m’den daha uzaktaki hedeflerin tepe noktasına nişan
+alınarak ateş edilir.
+Nişangah tanzimi için zaman varsa gez döndürülerek istenilen
+mesafeye ayarlanır. Bu durum da nişan noktası baş hedefi gibi küçük
+hedefler için hedefin alt kenar ortası; diz ve boy hedefi gibi büyük
+hedefler için görünen en geniş kısmının ortası olmalıdır.
+(1) Atış yapacak atıcıya hedefin neresine nişan alacağı açıklanır. Atıcı atış esnasında hep aynı nişan noktasına ateş etmelidir.
+(2) Sıfırlama atışına gelen atıcılar hazırlayıcı nişancılık
+eğitiminde başarılı olan erler olacağı için üçerli iki grup atış yani 6
+mermi sıfırlama için yeterli olacaktır.
+(3) Mermi delikleri kalemle birbirlerine birleştirilerek bir üçgen
+tesis edilir. Bu üçgenin açı ortayları çizilmek suretiyle ORTA VURUŞ
+NOKTASI işaretlenir (Şekil 4-15’deki gibi).
+ç. Yeniden Sıfırlama Yapılması : Sıfırlama, usulüne uygun olarak
+yapıldıktan sonra da şu hallerde yeniden yapılması gerekir.
+(1) Tüfeğin gez veya arpacığı tadilat görmüş veya
+değiştirilmişse,
+(2) Tüfeğin namlusunun değiştirilmesi halinde,
+(3) Tüfeğin nişangah ayarı ile oynandığı şüphesi varsa,
+(4) Tüfeğin başka bir atıcıya sürekli kullanım maksadıyla
+verilmesi halinde.
+41. KÜÇÜK ÖLÇEKLİ HEDEFLERE ATIŞ-GERİ BESLEME :
+Küçük ölçekli hedefler; normal siluet hedeflerinin, 100-150-200250-300 m mesafelerdeki görüntülerini elde etmek maksadıyla atış
+yapılabilecek, şekilde küçültülmesiyle elde edilir. Örneğin normal bir
+baş hedefinin boyutlarını 4 defa küçültmekle 100 m’deki görüntüsü, 8
+defa küçültmek de 200 m’deki görüntüsü 25 m mesafeye göre
+küçültülmüş olur. Böylece, ¼ ölçekli hedef 25 m mesafede olmasına
+4-38
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+rağmen 100 m’deki hedefin görüntüsüyle, 1/8 ölçekli ise 200 m’deki
+görüntüsüyle algılanmış olur.
+Gerek bilinen mesafeli poligon atışları gerekse toplu görev atışları
+(muharebe görevleri) siluet hedeflerine yapılmakta ve değerlendirme
+hedefte vuruş veya hedefte isabet yok şeklinde olmaktadır. Boşa
+giden mermilerin hedefi neresinden geçtiği tespit edilmediği için
+hatalar belirlenmemekte ve dolayısıyla atıcının hatalarını ortadan
+kaldıracak geri besleme yapılamamaktadır. 25 m mesafeden, küçük
+ölçekli hedeflere yapılacak atışlar bu konudaki eksikliği ortadan
+kaldıracak en kolay ve en ucuz yaklaşımdır.
+Küçük ölçekli hedeflere yapılacak atışlar, hazırlayıcı nişancılık eğitimi süreci içerisinde sıfırlama atışlarından sonraya alınmalıdır.
+Böylece atıcılar, hakiki mesafelerde hedefi nereden vuracaklarını
+veya boşa giden mermilerin nereden boşa gittiğini, değişik mesafelerdeki hedefler için doğru nişan noktasını seçmesini, rüzgar etkisine
+göre hedefin neresine nişan aldığında vuracağını öğrenebileceklerdir.
+Küçük ölçekli hedeflere yapılan atışlar, eğiticilere eğittikleri atıcılar
+hakkında son derece doğru bilgiler verecektir. Eğer bir atıcı, 25 m
+mesafede, bu hedefi kendi hatalarından dolayı vuramıyorsa, o
+atıcının gerçek mesafeli atışlarda hedefini vurmasını beklemek için
+hiç bir sebep yoktur. Eğitici hedef kağıdı üzerindeki boşa giden
+vuruşları analiz etmek suretiyle atıcının hatalarını tespit edebilecek
+ve bu hataları giderici geri besleme faaliyetini başlatacaktır.
+25 m mesafe atışları zamansız atışlarla başlayıp, atıcıya nispeten
+muharebe ortamını yaşatacak ve birden fazla hedefle muharebe
+etmesini sağlayacak olan zamanlı atışlarla devam ettirilebilir.
+Üzerinde 3-5 adet değişik mesafe hedefi bulunan bir hedef kağıdı bu
+maksat için yeterlidir. Hedef sayısı x 5 saniyelik bir süre içersinde;
+destekli veya desteksiz yatarak nişan vaziyetinde; her hedefe birer
+mermi atılmak suretiyle yapılacak bir çalışma, atıcının muharebede
+karşılaşacağı ortama hazırlamış olur. Bu çalışma aynı zamanda toplu
+görev atışlarına da hazırlık mahiyetinde olup, atıcının attığı ilk mermi
+ile hedefini vurmasını sağlayacak seviyeye gelebilmesi için en iyi
+eğitimi verecek bir çalışma yöntemidir.
+
+4-39
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+42. ATIŞ HATALARI :
+Çok genel bir değerlendirme ile ifade etmek gerektiğinde, tüfeğe
+hakimiyet esaslarının yanlış veya eksik uygulanması halinde hedefin
+vurulması ihtimali zayıflar denilebilir. Ancak, yapılan incelemeler;
+rahat ve istikrarlı bir nişan vaziyeti, doğru nişan resmi, nefes kontrolü
+ve tetik düşürme konularında yapılan hataların hedefin vurulma
+ihtimaline doğrudan etki yaptığını ortaya çıkarmıştır. Bu dört temel
+konu kendi arasında öncelikli olarak sıralandığında yapılan hataların
+%75 tetik düşürme ve buna bağlı olarak yapılan gizli nişancılık
+hataları, %15 nişan alma hataları ve %5-10’da nefes kesme ve nişan
+vazifesi hataları olduğu görülecektir.
+Atış hatalarını tespit etmek maksadıyla üç mermiden oluşan bir atış
+grubunun analizinde yukarda vurgulanan hata önceliklerinin göz
+önün-de bulundurulması ve hatayı ortadan kaldıracak çalışmanın
+aynı ağırlıkta yapılması eğiticiye büyük kolaylıklar sağlayacaktır. Atış
+gruplarının incelenmeleri konusunda ayrıntılı bilgi için TEK 23-01
+P.Tf. ile Mekanik, Nişancılık ve Ateş Eğitimi Kılavuzu 3-93 ve 3-94
+ncü Sayfalarına bakınız.
+25 m mesafe atışlarında, 3’lü atış grubunun büyüklüğü, yatarak
+destekli atışlarda 3 cm, desteksiz atışlarda 5 cm çapındaki dairenin
+dışına çıktığında yaptırılacak olan kuru tetik, hakiki ve eğitim mermisi
+ile karışık atış çalışması problemi çözebilecek en uygun çalışma
+olacaktır. Bilinen mesafeli atış poligonunda atış gruplarının
+incelenmesinde, rüzgar ve mesafe faktörünün de daima hesaba
+katılması gerekmektedir.
+SEKİZİNCİ KISIM
+KESKİN NİŞANCI EĞİTİMİ
+43. GENEL ESASLAR:
+Keskin nişancının görevi; mesafe, hedefin küçüklüğü, yer ve görüş
+şartları gibi nedenlerden dolayı piyade manga personeli tarafından
+etkisiz hale getirilemeyen düşman hedeflerini, bu maksatla
+geliştirilmiş özel tüfeği ile ortadan kaldırmaktır. Keskin nişancılık, bir
+piyade erinin ulaşması gereken askeri yetenek ve standartların, uzak
+mesafe atıcılığı ile birleştirilerek mükemmelliğe eriştirilinceye kadar
+4-40
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+eğitimini kapsar. Eğitim ile elde edilen her beceri gibi, keskin nişancı
+seviyesine ulaşan personelin bu becerisini devam ettirmek ancak
+idame eğitimi ile mümkün olur. Keskin nişancılar hedeflerini vazife,
+arazi ve hava şartlarına bağlı olarak, 100-800 m mesafeden, gündüz
+veya gece bulmak ve ortadan kaldırmak zorundadırlar. Onlardan
+beklenen başarı, çoğu zaman, "bir mermi bir düşman” şeklindedir.
+44. KESKİN NİŞANCI SİLAHI:
+Keskin nişancı silah sistemi, bu maksatla geliştirilmiş bir tüfek,
+mermi ve her türlü hava şartlarında nişan alma imkanını veren bir
+nişan dürbününden oluşur. Silah sisteminden beklenen performans,
+sabit bir sehpa üzerinden atış yapıldığında, 800 m mesafeden 30x30
+cm’lik bir hedefin vurulmasıdır. Mesafe ölçmek için lazer telemetre,
+silahın bakımı ve taşıma malzemesi, kamuflaj malzemesi, telsiz ve
+görevin özelliğine göre verilecek diğer özel malzeme keskin
+nişancının klasik teçhizatını oluşturur.
+45. KESKİN NİŞANCI SEÇİMİ:
+a. Keskin nişancı Seçiminde Dikkat Edilecek Hususlar :
+(1) Tüm atış görevlerini yapmış olması,ve keskin nişancı
+puanlarına ulaşması,
+(2) Anlama kabiliyetinin iyi olması,
+(3) Fiziki yapısı her türlü hava şartlarında görev yapmaya
+elverişli olması,
+(4) Müstakil görev yapma kabiliyetinin olması,
+(5) Sigara içmemesi veya bıraktırılması,
+(6) Sabırlı, soğukkanlı, iradesi kuvvetli olması.
+46. KESKİN NİŞANCININ EĞİTİMİ:
+Keskin nişancı eğitimi atışlı ve atışsız olarak iki bölümde ele
+alınmalıdır.
+a. Atışlı Eğitim : Sabit olmayan mesafelerden (125-160-240-275325-380 gibi) değişik kamuflajlı siluet hedeflerine muhtelif nişan vaziyetlerinde yaptırılır, eğitimin hedefi atışsız eğitimde kazandırılan
+melekelerin pekiştirilmesidir. Eğitimin standardı 1 nci mermide hedefin vurulması olmalıdır.
+4-41
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+Değişik nişan vaziyetlerinde yaptırılır. Nişan noktası seçme ve
+rüzgar düzeltmesi atıcının inisiyatifine bırakılmalıdır. Atışlar sabit
+mevziden değişik mesafedeki hedeflere yapılabileceği gibi, sabit
+hedeflere mevzi değiştirmek suretiyle de yapılabilir. Muharebe atış
+alanları ve elektronik hedef sistemi keskin nişancının yetiştirilmesi
+için en uygun alanlardır. Hedeflerin önem derecesinin nişancı tarafından seçilebilmesi için hedef sistemleri muhtemel düşman Sb. Astsb.
+kıyafetleri şeklinde boyanabilir iki üç hedef sistemi, silah (Mtf.-GTT)
+mangalar şeklinde tertiplenip sahte silah mevzileri teşkil edilebilir.
+b. Atışsız Eğitim: Bu eğitimin hedefi nişancıya şu alışkanlıkların
+kazandırılmasıdır;
+(1) Mesafe tahmini,
+(2) Uygun hedefin seçimi,
+(3) Rüzgar düzeltmesi,
+(4) Değişen mesafeye göre dürbün ayarı,
+(5) Sabit yükselişle nişan noktasının mesafeye göre seçimi,
+(6) Dürbün iç taksimatının öğrenilmesi,
+(7) Dürbünün iç taksimatıyla mesafenin belirlenmesi,
+(8) Dürbün iç taksimatıyla önleme verilmesi,
+(9) Mesafe kartı hazırlanması,
+(10) Pusula kullanılması,
+(11) El dürbünü kullanılması,
+(12) Kamuflaj,
+(13) Örtü ve gizlemeden istifade,
+(14) Telsizle konuşma kurallarıdır.
+47. NİŞAN DÜRBÜNÜN TAKILMASI:
+a. Dürbün, dürbün hamilinin altındaki atış yönü oku namlu istikametine gelecek şekilde tutulur.
+b. Dürbünün sol tarafındaki, dürbün hamili kilit manivelası aşağıbastırılır.
+c. Sağ baş parmakla dürbünün sağındaki, hamil kurtarma koluna
+aşağıya doğru bastırılırken, sol elle kilit manivelası yukarı doğru
+kaldırılıp hamile dayanır ve parmaklar maniveladan çekilir. Bu suretle
+hamilin sol ayağındaki çeneler aşağıya doğru indirilmiş ve dürbün
+tüfeğe takılmaya hazır hale gelmiştir.
+4-42
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+ç. Dürbün üst tarafından tutularak, sağa doğru kaydırılıp, sağ
+taraftaki çeneler, tüfeğin sağındaki iki çentiğe geçirilir.
+d. Dürbün sola aşağı doğru bastırılarak tüfeğe oturtulur.
+e. Sağ baş parmakla, sol taraftaki kilit manivelası “çıt” sesi
+duyuluncaya kadar aşağı bastırılır.
+f. “Çıt” sesi duyulunca aynı manivela yukarı kaldırılarak hamile
+dayanır. Dürbünün tüfeğe takılması tamamlanmıştır (Şekil 4-19).
+
+Şekil 4-19 Nişan Dürbününün Takılması.
+48. NİŞAN DÜRBÜNÜNÜN ÇIKARILMASI:
+a. Sol taraftaki kilit manivelası aşağı doğru bastırılır.
+b. Sağ taraftaki hamil kurtarma koluna bastırılır, aynı anda sol
+taraftaki mandal tekrar yukarı kaldırılır.
+c. Dürbün sağa doğru eğilerek tüfekten çıkarılır ve taşıma çantasına yerleştirilir (Şekil 4-20).
+
+4-43
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+
+Şekil 4-20 Nişan Dürbününün Çıkarılması.
+49. NİŞAN DÜRBÜNÜNÜN SIFIRLANMASI:
+a. Keskin nişancı dürbünü takılacak tüfekler önce dürbünsüz
+sıfırlanır, sonra dürbün tüfeğe göre sıfırlanır.
+Dürbünsüz olarak sıfırlanmış ve gezi 200 m’ye ayarlanmış olan
+tüfeğe nişan dürbünü takıldıktan ve yükseliş ayar tamburası 200 m’ye
+bağlandıktan sonra dürbünün sıfırlanması şu şekilde yapılır.
+(1) Tüfek sabit bir yere bağlanır.
+(2) Tüfeğin gez ve arpacığından bakılarak 200 m’deki bir noktaya nişan alınır.
+(3) Tüfeğin durumu hiç bozulmadan (dürbün içindeki dikey kıl
+arpacık olarak kullanılarak) dürbünden bakılır.
+(4) Dürbünlü ve dürbünsüz olarak nişan hattı aynı noktayı gösteriyorsa sıfırlamanın atışlı olarak kontrolüne geçilir. Aynı noktayı
+göstermiyorsa şu işlemler yapılır;
+(a) Yükseliş tamburası üzerindeki iki vida gevşetilir. Dıştaki
+halka sabit kalmak üzere içteki tambura, dikey nişan kıl noktasına
+gelinceye kadar döndürülür.
+(b) Dürbün nişan hattında yanca bir kayma varsa aynı işlemler yan tamburasında uygulanır.
+(c) Sıfırlamanın atış ile kontrolü için dürbün 300 m’ye ayarlanarak 300 m mesafedeki sıfırlama hedefine (Şekil 4-21) beş atım
+4-44
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+yapılır. Bu atımlardan en az üç dört tanesi 15 cm çapındaki dairenin,
+1-2 tanesi de 25 cm çapındaki dairenin içine isabet etmiş ise sıfırlama tamamdır. Değilse bu sonuçlanıncaya kadar yan ve yükseliş
+ayarlanmasına devam edilir.
+b. Dürbünle Nişan Alma ve Ateş Etme:
+(1) Dürbünle 600 m’ye kadar olan hedeflere ateş edilebilir.
+Hedeflerin mesafesi yükseliş tamburasından ayarlanır.
+(2) Dürbün kullanıldığında tüfeğe hakimiyet faktörleri aynen
+uygulanır. Nişancı gözü dürbün merceklerinin merkezinden geçen
+hatta gelecek şekilde, çenesi ile kaynak yapar. İsabetli atımlar için
+dürbüne her zaman aynı mesafe istikametten bakılmalı, kaynak şekli
+ve mesafesi değiştirilmemelidir.
+11 cm
+
+HK
+33
+E
+NİŞANCI
+DÜRBÜNÜNÜN AYARI İÇİN
+
+3,5 cm
+
+53 cm
+
+7,5 cm
+
+12,5 cm
+
+30 cm
+
+23 cm
+
+300 m
+
+6,5 cm
+
+6,5 cm
+
+35 cm
+
+43 cm
+
+Şekil 4-21 Sıfırlama Hedefi.
+4-45
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+DOKUZUNCU KISIM
+OTOMATİK ATIŞ
+50. GENEL ESASLAR:
+Piyade tüfeği taşıyan er, muharebe ortamı içersinde hayatını
+tehlikeye düşüren ve silahını kullanmasını gerektiren çeşitli
+durumlarla karşılaşır. Bu durumlara reaksiyon
+göstermek ve
+öncelikle hayatını korumak zorunda olan er tüfeğini kullanarak
+hedefine ateş açacaktır. Bunu da tüfeğini tek atım yarım otomatik
+(üçlü darbe) veya tam otomatik (sürekli) şekline ayarlamak suretiyle
+yapacaktır. Bu gerçekten yola çıkıldığında, erin öğrenmesi gereken
+iki konu vardır. Birincisi üçlü darbe ve sürekli atışın ne zaman
+yapılacağı, ikincisi ise bu atışların nasıl yapılacağıdır. Otomatik atış
+bazı hallerde erin görevini başarması için en uygun ve tek çare
+olabileceği gibi bazı hallerde de görevin başarılmasını tehlikeye
+düşürebilecektir. Böylesine önemli bir konunun çözümlenebilmesinin
+tek yolu otomatik atış eğitiminin yaptırılmasıdır.
+51. OTOMATİK ATIŞ YAPMA ESASLARI :
+a. Genel Bilgiler :
+(1) Otomatik atış, tüfeğin üçlü darbe veya sürekliye ayarlanarak,
+atışın üç veya daha fazla atımlık darbeler halinde yapılması demektir.
+(2) Otomatik atışta mermi dağılması, geri tepme ve şahlanma
+etkisiyle fazla olur.
+(3) Otomatik atış esnasında, bir darbede atılan mermilerden
+hangisinin hedefi vurduğunu veya hedefte birden fazla mermi olması
+halinde bu mermilerin kaçıncı mermi olduğunu tespit etmek ve bu
+yolla geri besleme yapmak adeta imkansızdır.
+(4) Sürekli atışta darbenin uzunluğu veya bir başka deyişle, bu
+darbe de atılacak mermi miktarı, erin o anda içinde bulunacağı
+ortalama bağlı olacağı için bu konuda standartlar konulması
+zorlaşmaktadır.
+(5) Muharebede er, çoğunlukla kendi kendine otomatik atış
+yapıp yapmama kararı verme durumundadır. Eğitimde gerçekçilik
+olması prensibine dayanarak otomatik atış eğitiminde de bu konu göz
+önünde bulundurulmalıdır.
+4-46
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+b. Otomatik Atış Kullanma Yerleri : Otomatik atışın kesin olarak
+hangi durumlarda kullanılıp, hangi durumlarda kullanılmayacağının
+sınırlarını belirtmek zor olmakla beraber, aşağıdaki durumlarda
+kullanılması tercih edilebilir.
+(1) Üçlü Darbe Atışı:
+(a) Yakın ve orta mesafelerde (50-200 m) her türlü nişan
+vaziyetinde silah mevzilerine ve toplu hedeflere,
+(b) Hücum mevziinden hedefe ilerleme esnasında kalçadan
+veya
+omuzdan,
+(c) Meskun mahallerde ani çıkan hedeflere kalçadan,
+(ç) Hava hedeflerine, uygun nişan vaziyetlerinde bir veya
+birden fazla darbeler halinde yapılır.
+(2) Sürekli Atış:
+(a) Genişliği veya derinliği fazla olan hedeflere,
+(b) Meskun mahallerde bir oda veya binanın içindeki
+hedeflere,
+(c) Yakın mesafede baskı gereken hedeflere, bir veya daha
+fazla darbeler halinde 3-6 atış şeklinde yapılır.
+ONUNCU KISIM
+TÜFEK BOMBASI İLE KULLANMA
+52. TÜFEK BOMBASI ATMA:
+a. Silah emniyete alınır,
+b. Şarjör çıkartılır,
+c. Kurma kolu geriye çekilir ve yuvasına konulur,
+ç. Sevk fişeği elle fişek yatağına sürülür (Şekil 4-22, 4-23),
+d. Kurma kolu düşürülür,
+e. Kendisinden nişangahlı tüfek bombasını, namlu ağzı üzerinden
+arpacık hamiline temas edene kadar geçirilir (Şekil 4-24).
+f. Tüfek bombaları ile nişan vaziyeti şekil 4-25’dedir.
+
+4-47
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+
+Şekil 4-22 Sevk Fişeği.
+
+Şekil 4-23 Sevk Fişeğinin
+Yerleştirilmesi.
+
+Şekil 4-24 Tüfek Bombası Takılı Durumda.
+4-48
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+
+Şekil 4-25 Tüfek Bombası İle Nişan Vaziyeti.
+
+4-49
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+
+BU SAYFA BOŞ BIRAKILMIŞTIR.
+
+4-50
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+
+İLGİLİ (REFERANS) YAYINLAR
+1. ANA REFERANSLAR :
+a. OPERATOR’S MANUAL Automatıc Rifle HK 33 E
+b. Rıfle HK 33 E Submachıne Gun HK 33 5,56 mm x 45 NATO
+Maintanance Instructions
+2. YASAL DÜZENLEMELER :
+Yoktur.
+3. RESMİ ASKERİ YAYINLAR :
+a. TEK 23-01 P.Tf. ile Mekanik Nişancılık ve Atış Eğitimi Kılavuzu,
+1995
+b. KKT 7-8 Piyade Manga ve Takımı,1998
+4. EMİRLER :
+KKK’lığının 09 NİSAN 1993 gün ve LOJ.: 6074-864-93/Ord. D. Bşk.
+İşl. Ş. 1971 sayılı emri.
+5. SİVİL YAYINLAR :
+Yoktur.
+
+REF-1
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+
+BU SAYFA BOŞ BIRAKILMIŞTIR.
+
+REF-2
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+ALFABETİK FİHRİST
+ALFABETİK SIRA
+
+BÖLÜM MADDE
+SAYFA FIKRA
+
+-AAdale ve Sinir Sistemi
+Amaç
+Ana Parçalar
+Ana Parçaların Tanıtılması
+Arıza Giderme Tablosu
+Askı Kayışı
+Askı Kayışının Kullanılması
+Atış Hataları
+Atış Öncesi Bakım
+Atışlı Üç Köşe Teşkili (Öğretim Atışı)
+Avadanlıklar
+Avcı Boy Çukurunda Nişan Vaziyeti
+Ayakta Destekli Nişan Vaziyeti
+Ayakta Desteksiz Nişan Vaziyeti
+
+3
+1
+5
+6
+8
+18
+15
+42
+9
+39
+20
+26
+16
+15
+
+4-6
+1-3
+2-6
+2-6
+3-6
+3-21
+2-25
+4-40
+3-7
+4-35
+3-24
+4-24
+4-15
+4-14
+
+2
+
+3-3
+
+9
+20
+19
+18
+17
+
+2-13
+4-19
+4-18
+4-17
+4-16
+
+-BBakım
+-ÇÇalışma Esasları
+Çökerek Destekli Nişan Vaziyeti
+Çökerek Desteksiz Nişan Vaziyeti
+Çömelerek Destekli Nişan Vaziyeti
+Çömelerek Desteksiz Nişan Vaziyeti
+
+ALF-1
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+ALFABETİK FİHRİST
+ALFABETİK SIRA
+
+BÖLÜM MADDE
+SAYFA FIKRA
+
+-DDipçiğin Omuz Çukuruna Yerleştirilmesi
+Doğru Nişan Alma-Nişan Resmi
+Doğru Nişan Resmi
+Döner Gezin Ayarlanması
+
+8
+35
+30
+11
+
+4-11
+4-33
+4-29
+2-23
+
+17
+7
+
+3-20
+3-6
+
+10
+
+3-8
+
+1
+1
+43
+50
+4
+3
+11
+
+3-3
+2-3
+4-40
+4-46
+3-3
+3-3
+3-9
+
+6
+5
+
+4-8
+3-5
+
+28
+
+4-25
+
+-EEl Kundağı
+Emniyet Kuralları
+-FFeyyür Ayarı
+-GGenel
+Genel Bilgiler
+Genel Esaslar
+Genel Esaslar
+Genel Temizlik
+Gerekli Malzemeler
+Gövdeyle Birlikte Namlu, Kurma Düzeni ve
+Nişangahlar
+Göz ve Nişan İlişkisi
+Günlük Bakım
+-HHava Hedeflerine Nişan Vaziyeti
+ALF-2
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+ALFABETİK FİHRİST
+BÖLÜM MADDE
+SAYFA FIKRA
+Havalı Tüfek ile Atış
+38
+4-35
+HK33 E Adedi Bilgileri
+3
+2-5
+HK33 E Tüfeğinin Nişan Resimleri
+31
+2-29
+HK33K E Adedi Bilgileri
+4
+2-5
+21
+3-27
+HK 33 E Piyade Tüfeği Birinci ve İkinci Kademe
+Yetkileri
+ALFABETİK SIRA
+
+-İİlave Parçalar
+İlave Parçaların Tanıtılması
+İşlerlik Testi
+
+7
+8
+6
+
+2-10
+2-10
+3-5
+
+9
+13
+27
+2
+11
+46
+45
+44
+14
+36
+41
+
+4-11
+3-18
+4-24
+1-3
+4-12
+4-41
+4-41
+4-41
+3-19
+4-34
+4-38
+
+37
+12
+10
+2
+16
+
+4-35
+3-13
+2-16
+2-3
+2-28
+
+-KKabza Kavramak
+Kabza ve Tetik Tertibatı
+Kalçadan (Hücum) Nişan Vaziyeti
+Kapsam
+Kaynak Yapmak
+Keskin Nişancının Eğitimi
+Keskin Nişancı Seçimi
+Keskin Nişancı Silahı
+Komple Dipçik (Sabit Dipçik)
+Kuru Tetik Çalışması
+Küçük Ölçekli Hedeflere Atış-Geri Besleme
+-MManevra Mermisi ile Atış
+Mekanizma
+Mekanizmanın Çalışma Prensipleri
+Mevcut Modeller
+Mühimmat Çeşitleri
+ALF-3
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+ALFABETİK FİHRİST
+ALFABETİK SIRA
+
+BÖLÜM MADDE
+SAYFA FIKRA
+
+-NNefes Kesmek
+Nefes Kontrolü ve Nefes Kesmek
+Nişan Hattı Ayarı (Sıfırlama Atışı)
+Nişana Devam ve Çıkış Noktasını Söylemek
+Nişancılık Eğitimi
+Nişan Dürbünün Takılması
+Nişan Dürbünün Çıkarılması
+Nişan Dürbünün Sıfırlanması
+
+13
+31
+40
+33
+1
+47
+48
+49
+
+4-12
+4-31
+4-37
+4-32
+4-5
+4-42
+4-43
+4-44
+
+51
+22
+21
+19
+
+4-46
+4-20
+4-20
+3-21
+
+25
+
+4-22
+
+12
+29
+
+4-12
+4-28
+
+10
+7
+16
+
+4-11
+4-10
+3-20
+
+-OOtomatik Atış Yapma Esasları
+Oturarak Destekli Nişan Vaziyeti
+Oturarak Desteksiz Nişan Vaziyeti
+Oynar Dipçik
+-ÖÖrtü ve Destek Gerisinden Nişan Vaziyeti
+-RRahat Bir Duruş
+Rahat, Hareketsiz Duruş
+-SSağ Kol ve Sağ Dirsek
+Sol El – Sol Dirsek
+Şarjör
+
+ALF-4
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+ALFABETİK FİHRİST
+ALFABETİK SIRA
+
+BÖLÜM MADDE
+SAYFA FIKRA
+
+-TTabii Nişan İstikametinin Bulunması
+Tanımlar ve Kısaltmalar
+Temizlemek İçin Tüfeğin Sökülmesi
+Tetik Kontrolü ve Tetik Düşürme
+Tetik Kontrolü ve Tetik Düşürmek
+Tüfeğin Tekrar Takılması
+Tüfek Bombası Atma.
+Tüfek Seçimi
+Tüfeğin Gözü Kapalı Sökülüp Takılması ve gece
+Kullanılması
+
+5
+3
+11
+14
+32
+12
+52
+2
+13
+
+4-7
+1-3
+2-18
+4-13
+4-31
+2-22
+4-47
+4-6
+2-23
+
+35
+
+4-33
+
+4
+
+4-7
+
+24
+23
+15
+4
+
+4-22
+4-21
+3-20
+1-4
+
+-ÜÜç Köşe Teşkili
+-VVücudun Doğal Dengesi
+-YYatarak Destekli Nişan Vaziyeti
+Yatarak Desteksiz Nişan Vaziyeti
+Yerine Getiren Yay (Komple)
+Yetki ve Sorumluluklar
+
+ALF-5
+HİZMETE ÖZEL
+
+HİZMETE ÖZEL
+
+BU SAYFA BOŞ BIRAKILMIŞTIR.
+
+ALF-6
+HİZMETE ÖZEL
+
+
