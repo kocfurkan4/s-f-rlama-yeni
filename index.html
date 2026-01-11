@@ -679,18 +679,53 @@
             border-color: var(--accent);
         }
 
-        /* History Section */
+        /* History Section - Side Panel */
         .history-section {
-            background: rgba(45, 74, 45, 0.4);
+            position: fixed;
+            top: 0;
+            right: -100%;
+            width: 90%;
+            max-width: 500px;
+            height: 100vh;
+            background: linear-gradient(135deg, var(--dark) 0%, var(--primary) 100%);
             backdrop-filter: blur(10px);
-            border: 2px solid var(--accent);
-            border-radius: 4px;
-            padding: 30px;
-            margin-top: 30px;
+            border-left: 3px solid var(--accent);
+            padding: 20px;
+            z-index: 3000;
+            overflow-y: auto;
+            transition: right 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: -5px 0 30px rgba(0, 0, 0, 0.7);
         }
 
-        .history-section.hidden {
-            display: none;
+        .history-section.show {
+            right: 0;
+        }
+
+        .history-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.8);
+            z-index: 2999;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.4s ease;
+        }
+
+        .history-overlay.show {
+            opacity: 1;
+            pointer-events: all;
+        }
+
+        .history-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid var(--accent);
         }
 
         .history-section h2 {
@@ -700,16 +735,67 @@
             color: var(--accent-bright);
             text-transform: uppercase;
             letter-spacing: 2px;
-            margin-bottom: 20px;
-            text-align: center;
+            margin: 0;
+        }
+
+        .close-history {
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid var(--border);
+            color: var(--text);
+            width: 40px;
+            height: 40px;
+            border-radius: 4px;
+            font-size: 1.5rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .close-history:hover {
+            background: rgba(255, 0, 0, 0.2);
+            border-color: #ff6b6b;
+            color: #ff6b6b;
         }
 
         .history-item {
             background: rgba(10, 20, 9, 0.6);
             border-left: 4px solid var(--accent);
-            padding: 15px 20px;
-            margin-bottom: 15px;
+            padding: 15px;
+            margin-bottom: 20px;
             border-radius: 4px;
+            position: relative;
+        }
+
+        .history-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 4px;
+            margin-bottom: 12px;
+            border: 1px solid var(--border);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .history-image:hover {
+            transform: scale(1.02);
+            border-color: var(--accent);
+        }
+
+        .no-image {
+            width: 100%;
+            height: 150px;
+            background: rgba(45, 74, 45, 0.3);
+            border: 2px dashed var(--border);
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-dim);
+            font-size: 0.9rem;
+            margin-bottom: 12px;
         }
 
         .history-date {
@@ -899,8 +985,12 @@
         </div>
 
         <!-- History Section -->
-        <div class="history-section hidden" id="historySection">
-            <h2>📋 ATIŞ GEÇMİŞİ</h2>
+        <div class="history-overlay" id="historyOverlay"></div>
+        <div class="history-section" id="historySection">
+            <div class="history-header">
+                <h2>📋 ATIŞ GEÇMİŞİ</h2>
+                <button class="close-history" id="closeHistory">×</button>
+            </div>
             <div id="historyContent">
                 <div class="no-history">Henüz kayıtlı atış bulunmuyor</div>
             </div>
@@ -971,7 +1061,14 @@
                 localStorage.removeItem('currentUser');
                 document.getElementById('userBar').style.display = 'none';
                 this.showAuthModal();
-                document.getElementById('historySection').classList.add('hidden');
+                // Close history panel if open
+                const historySection = document.getElementById('historySection');
+                const historyOverlay = document.getElementById('historyOverlay');
+                if (historySection && historyOverlay) {
+                    historySection.classList.remove('show');
+                    historyOverlay.classList.remove('show');
+                    document.body.style.overflow = '';
+                }
             }
 
             getUsers() {
@@ -990,7 +1087,7 @@
                 this.userManager = userManager;
             }
 
-            addRecord(weaponType, distance, verticalImpact, horizontalImpact, adjustments) {
+            addRecord(weaponType, distance, verticalImpact, horizontalImpact, adjustments, imageData) {
                 const user = this.userManager.getCurrentUser();
                 if (!user) return;
 
@@ -1002,7 +1099,8 @@
                     distance,
                     verticalImpact,
                     horizontalImpact,
-                    adjustments
+                    adjustments,
+                    image: imageData || null
                 };
 
                 if (!history[user.username]) {
@@ -1061,6 +1159,9 @@
                 historyContent.innerHTML = userHistory.map(record => `
                     <div class="history-item">
                         <button class="btn-delete" onclick="deleteHistoryRecord(${record.id})">Sil</button>
+                        ${record.image ?
+                            `<img src="${record.image}" alt="Hedef Fotoğrafı" class="history-image" onclick="window.open('${record.image}', '_blank')">` :
+                            '<div class="no-image">📷 Fotoğraf Yok</div>'}
                         <div class="history-date">${record.date}</div>
                         <div class="history-details">
                             <div class="history-detail"><strong>Silah:</strong> ${weaponNames[record.weaponType] || record.weaponType}</div>
@@ -1269,16 +1370,26 @@
         });
 
         // History button
-        document.getElementById('historyBtn').addEventListener('click', () => {
-            const historySection = document.getElementById('historySection');
-            if (historySection.classList.contains('hidden')) {
-                historyManager.displayHistory();
-                historySection.classList.remove('hidden');
-                historySection.scrollIntoView({ behavior: 'smooth', block: 'start' });
-            } else {
-                historySection.classList.add('hidden');
-            }
-        });
+        const historySection = document.getElementById('historySection');
+        const historyOverlay = document.getElementById('historyOverlay');
+        const closeHistoryBtn = document.getElementById('closeHistory');
+
+        function openHistory() {
+            historyManager.displayHistory();
+            historySection.classList.add('show');
+            historyOverlay.classList.add('show');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeHistory() {
+            historySection.classList.remove('show');
+            historyOverlay.classList.remove('show');
+            document.body.style.overflow = '';
+        }
+
+        document.getElementById('historyBtn').addEventListener('click', openHistory);
+        closeHistoryBtn.addEventListener('click', closeHistory);
+        historyOverlay.addEventListener('click', closeHistory);
 
         // Delete history record (global function)
         function deleteHistoryRecord(recordId) {
@@ -1308,13 +1419,14 @@
 
             let instructions = generateZeroingInstructions(weaponTypeValue, distanceValue, impacts);
 
-            // Save to history
+            // Save to history with image
             historyManager.addRecord(
                 weaponTypeValue,
                 distanceValue,
                 impacts.vertical,
                 impacts.horizontal,
-                { vertical: '', horizontal: '' }
+                { vertical: '', horizontal: '' },
+                selectedImage
             );
 
             resultsContent.innerHTML = instructions;
