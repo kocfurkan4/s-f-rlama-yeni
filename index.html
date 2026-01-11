@@ -1,0 +1,1493 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Sıfırlama">
+    <meta name="theme-color" content="#1a2f1a">
+    <meta name="description" content="MPT-76 ve diğer piyade tüfekleri için profesyonel nişangâh sıfırlama asistanı">
+    
+    <!-- iOS Icons -->
+    <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' fill='%231a2f1a'/><text x='256' y='340' font-size='280' text-anchor='middle' fill='%237cb342' font-family='Arial'>⚙</text></svg>">
+    
+    <!-- Android Icons -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' fill='%231a2f1a'/><text x='256' y='340' font-size='280' text-anchor='middle' fill='%237cb342' font-family='Arial'>⚙</text></svg>">
+    
+    <!-- Manifest -->
+    <link rel="manifest" href="manifest.json">
+    
+    <title>Sıfırlama Asistanı</title>
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #1a2f1a;
+            --secondary: #2d4a2d;
+            --accent: #7cb342;
+            --accent-bright: #9ccc65;
+            --dark: #0a1409;
+            --light: #e8f5e9;
+            --warning: #ff6f00;
+            --text: #e0e0e0;
+            --text-dim: #9e9e9e;
+            --border: #3d5a3d;
+        }
+
+        body {
+            font-family: 'IBM Plex Mono', monospace;
+            background: linear-gradient(135deg, var(--dark) 0%, var(--primary) 100%);
+            color: var(--text);
+            min-height: 100vh;
+            min-height: -webkit-fill-available;
+            padding: 0;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            -webkit-tap-highlight-color: transparent;
+            touch-action: manipulation;
+            /* iOS safe area support */
+            padding-top: env(safe-area-inset-top);
+            padding-bottom: env(safe-area-inset-bottom);
+        }
+
+        /* Animated background pattern */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                repeating-linear-gradient(
+                    0deg,
+                    transparent,
+                    transparent 2px,
+                    rgba(124, 179, 66, 0.03) 2px,
+                    rgba(124, 179, 66, 0.03) 4px
+                );
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .container {
+            max-width: 500px;
+            margin: 0 auto;
+            padding: 20px;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Header */
+        .header {
+            text-align: center;
+            padding: 30px 20px;
+            margin-bottom: 30px;
+            background: rgba(26, 47, 26, 0.6);
+            backdrop-filter: blur(10px);
+            border: 2px solid var(--border);
+            border-radius: 4px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, var(--accent), transparent);
+            animation: scan 3s infinite;
+        }
+
+        @keyframes scan {
+            to { left: 100%; }
+        }
+
+        .header h1 {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: var(--accent-bright);
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 5px;
+            text-shadow: 0 0 20px rgba(124, 179, 66, 0.5);
+        }
+
+        .header .subtitle {
+            font-size: 0.75rem;
+            color: var(--text-dim);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* Steps */
+        .step {
+            background: rgba(45, 74, 45, 0.4);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--border);
+            border-radius: 4px;
+            padding: 25px;
+            margin-bottom: 20px;
+            transition: all 0.3s ease;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: slideUp 0.5s forwards;
+        }
+
+        .step:nth-child(1) { animation-delay: 0.1s; }
+        .step:nth-child(2) { animation-delay: 0.2s; }
+        .step:nth-child(3) { animation-delay: 0.3s; }
+
+        @keyframes slideUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .step.active {
+            border-color: var(--accent);
+            box-shadow: 0 0 20px rgba(124, 179, 66, 0.3);
+        }
+
+        .step-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            gap: 15px;
+        }
+
+        .step-number {
+            width: 40px;
+            height: 40px;
+            background: var(--accent);
+            color: var(--dark);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Rajdhani', sans-serif;
+            font-weight: 700;
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+
+        .step-title {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 1.3rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        label {
+            display: block;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--accent-bright);
+            margin-bottom: 10px;
+        }
+
+        select, input[type="number"] {
+            width: 100%;
+            padding: 12px 15px;
+            background: rgba(10, 20, 9, 0.8);
+            border: 1px solid var(--border);
+            border-radius: 4px;
+            color: var(--text);
+            font-family: 'IBM Plex Mono', monospace;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            -webkit-appearance: none;
+            -moz-appearance: none;
+            appearance: none;
+        }
+
+        select:focus, input[type="number"]:focus {
+            outline: none;
+            border-color: var(--accent);
+            box-shadow: 0 0 10px rgba(124, 179, 66, 0.3);
+        }
+
+        select option {
+            background: var(--primary);
+            color: var(--text);
+        }
+
+        /* Image Upload */
+        .upload-area {
+            border: 2px dashed var(--border);
+            border-radius: 4px;
+            padding: 30px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            background: rgba(10, 20, 9, 0.5);
+        }
+
+        .upload-area:hover {
+            border-color: var(--accent);
+            background: rgba(124, 179, 66, 0.1);
+        }
+
+        .upload-area.has-image {
+            border-style: solid;
+            border-color: var(--accent);
+            padding: 15px;
+        }
+
+        .upload-icon {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            color: var(--accent);
+        }
+
+        .upload-text {
+            font-size: 0.9rem;
+            color: var(--text-dim);
+        }
+
+        #preview {
+            max-width: 100%;
+            height: auto;
+            border-radius: 4px;
+            display: none;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+        }
+
+        #preview.show {
+            display: block;
+        }
+
+        /* Button */
+        .analyze-btn {
+            width: 100%;
+            padding: 15px;
+            background: linear-gradient(135deg, var(--accent) 0%, var(--accent-bright) 100%);
+            border: none;
+            border-radius: 4px;
+            color: var(--dark);
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 1.2rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(124, 179, 66, 0.3);
+            -webkit-tap-highlight-color: transparent;
+            touch-action: manipulation;
+            user-select: none;
+        }
+
+        .analyze-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 25px rgba(124, 179, 66, 0.5);
+        }
+
+        .analyze-btn:active {
+            transform: translateY(0);
+            background: linear-gradient(135deg, var(--accent-bright) 0%, var(--accent) 100%);
+        }
+
+        .analyze-btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        /* Results */
+        .results {
+            background: rgba(45, 74, 45, 0.4);
+            backdrop-filter: blur(10px);
+            border: 2px solid var(--accent);
+            border-radius: 4px;
+            padding: 30px;
+            margin-top: 30px;
+            display: none;
+            animation: slideUp 0.5s forwards;
+            box-shadow: 0 0 30px rgba(124, 179, 66, 0.3);
+        }
+
+        .results.show {
+            display: block;
+        }
+
+        .results h2 {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--accent-bright);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .result-item {
+            background: rgba(10, 20, 9, 0.6);
+            border-left: 4px solid var(--accent);
+            padding: 15px 20px;
+            margin-bottom: 15px;
+            border-radius: 4px;
+        }
+
+        .result-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--text-dim);
+            margin-bottom: 5px;
+        }
+
+        .result-value {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: var(--accent-bright);
+        }
+
+        .warning-box {
+            background: rgba(255, 111, 0, 0.1);
+            border: 1px solid var(--warning);
+            border-radius: 4px;
+            padding: 15px;
+            margin-top: 20px;
+            font-size: 0.85rem;
+            line-height: 1.6;
+        }
+
+        .warning-box strong {
+            color: var(--warning);
+            display: block;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Loading */
+        .loading {
+            display: none;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .loading.show {
+            display: block;
+        }
+
+        .spinner {
+            width: 50px;
+            height: 50px;
+            border: 4px solid var(--border);
+            border-top: 4px solid var(--accent);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 15px;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        input[type="file"] {
+            display: none;
+        }
+
+        /* Install Prompt Styles */
+        .install-prompt {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(135deg, var(--secondary) 0%, var(--primary) 100%);
+            border-top: 3px solid var(--accent);
+            padding: 20px;
+            box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.5);
+            z-index: 1000;
+            transform: translateY(100%);
+            transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            backdrop-filter: blur(10px);
+        }
+
+        .install-prompt.show {
+            transform: translateY(0);
+        }
+
+        .install-prompt.hidden {
+            display: none;
+        }
+
+        .install-content {
+            max-width: 500px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .install-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .install-icon {
+            font-size: 2.5rem;
+            flex-shrink: 0;
+        }
+
+        .install-text h3 {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--accent-bright);
+            margin-bottom: 5px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .install-text p {
+            font-size: 0.9rem;
+            color: var(--text-dim);
+            line-height: 1.4;
+        }
+
+        .install-buttons {
+            display: flex;
+            gap: 10px;
+        }
+
+        .btn-install, .btn-dismiss {
+            flex: 1;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 4px;
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 1rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            -webkit-tap-highlight-color: transparent;
+            touch-action: manipulation;
+        }
+
+        .btn-install {
+            background: linear-gradient(135deg, var(--accent) 0%, var(--accent-bright) 100%);
+            color: var(--dark);
+            box-shadow: 0 2px 10px rgba(124, 179, 66, 0.3);
+        }
+
+        .btn-install:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(124, 179, 66, 0.5);
+        }
+
+        .btn-install:active {
+            transform: translateY(0);
+        }
+
+        .btn-dismiss {
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--text);
+            border: 1px solid var(--border);
+        }
+
+        .btn-dismiss:hover {
+            background: rgba(255, 255, 255, 0.15);
+            border-color: var(--accent);
+        }
+
+        /* Login/Register Modal */
+        .modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.9);
+            backdrop-filter: blur(10px);
+            z-index: 2000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .modal.hidden {
+            display: none;
+        }
+
+        .modal-content {
+            background: linear-gradient(135deg, var(--secondary) 0%, var(--primary) 100%);
+            border: 2px solid var(--accent);
+            border-radius: 4px;
+            padding: 30px;
+            max-width: 400px;
+            width: 100%;
+            box-shadow: 0 10px 50px rgba(0, 0, 0, 0.7);
+        }
+
+        .modal-content h2 {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--accent-bright);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--accent-bright);
+            margin-bottom: 8px;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 12px 15px;
+            background: rgba(10, 20, 9, 0.8);
+            border: 1px solid var(--border);
+            border-radius: 4px;
+            color: var(--text);
+            font-family: 'IBM Plex Mono', monospace;
+            font-size: 1rem;
+        }
+
+        .form-group input:focus {
+            outline: none;
+            border-color: var(--accent);
+            box-shadow: 0 0 10px rgba(124, 179, 66, 0.3);
+        }
+
+        .btn-primary {
+            width: 100%;
+            padding: 15px;
+            background: linear-gradient(135deg, var(--accent) 0%, var(--accent-bright) 100%);
+            border: none;
+            border-radius: 4px;
+            color: var(--dark);
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 1.2rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-bottom: 10px;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 25px rgba(124, 179, 66, 0.5);
+        }
+
+        .btn-secondary {
+            width: 100%;
+            padding: 12px;
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid var(--border);
+            border-radius: 4px;
+            color: var(--text);
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 1rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.15);
+            border-color: var(--accent);
+        }
+
+        /* User Info Bar */
+        .user-bar {
+            background: rgba(45, 74, 45, 0.4);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--border);
+            border-radius: 4px;
+            padding: 15px 20px;
+            margin-bottom: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .user-info {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .user-icon {
+            font-size: 1.5rem;
+        }
+
+        .user-name {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--accent-bright);
+        }
+
+        .user-actions {
+            display: flex;
+            gap: 10px;
+        }
+
+        .btn-small {
+            padding: 8px 15px;
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid var(--border);
+            border-radius: 4px;
+            color: var(--text);
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 0.9rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .btn-small:hover {
+            background: rgba(255, 255, 255, 0.15);
+            border-color: var(--accent);
+        }
+
+        /* History Section */
+        .history-section {
+            background: rgba(45, 74, 45, 0.4);
+            backdrop-filter: blur(10px);
+            border: 2px solid var(--accent);
+            border-radius: 4px;
+            padding: 30px;
+            margin-top: 30px;
+        }
+
+        .history-section.hidden {
+            display: none;
+        }
+
+        .history-section h2 {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--accent-bright);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .history-item {
+            background: rgba(10, 20, 9, 0.6);
+            border-left: 4px solid var(--accent);
+            padding: 15px 20px;
+            margin-bottom: 15px;
+            border-radius: 4px;
+        }
+
+        .history-date {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--text-dim);
+            margin-bottom: 8px;
+        }
+
+        .history-details {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 10px;
+            font-size: 0.9rem;
+        }
+
+        .history-detail {
+            color: var(--text);
+        }
+
+        .history-detail strong {
+            color: var(--accent-bright);
+        }
+
+        .no-history {
+            text-align: center;
+            color: var(--text-dim);
+            padding: 40px 20px;
+            font-style: italic;
+        }
+
+        .btn-delete {
+            padding: 5px 10px;
+            background: rgba(255, 0, 0, 0.2);
+            border: 1px solid rgba(255, 0, 0, 0.5);
+            border-radius: 4px;
+            color: #ff6b6b;
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 0.8rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            float: right;
+        }
+
+        .btn-delete:hover {
+            background: rgba(255, 0, 0, 0.3);
+            border-color: #ff6b6b;
+        }
+
+        /* iOS specific fixes */
+        @supports (-webkit-touch-callout: none) {
+            body {
+                min-height: -webkit-fill-available;
+            }
+
+            .install-prompt {
+                padding-bottom: calc(20px + env(safe-area-inset-bottom));
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            .container {
+                padding: 15px;
+            }
+            
+            .header h1 {
+                font-size: 1.8rem;
+            }
+            
+            .step {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Ana Ekrana Ekle Bildirimi -->
+    <div id="installPrompt" class="install-prompt hidden">
+        <div class="install-content">
+            <div class="install-header">
+                <div class="install-icon">📱</div>
+                <div class="install-text">
+                    <h3>Ana Ekrana Ekle</h3>
+                    <p>Bu uygulamayı ana ekranınıza ekleyerek daha hızlı erişim sağlayın</p>
+                </div>
+            </div>
+            <div class="install-buttons">
+                <button id="installButton" class="btn-install">Ekle</button>
+                <button id="dismissButton" class="btn-dismiss">Kapat</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Login/Register Modal -->
+    <div id="authModal" class="modal">
+        <div class="modal-content">
+            <h2 id="authTitle">Giriş Yap</h2>
+            <form id="authForm">
+                <div class="form-group">
+                    <label for="username">Kullanıcı Adı</label>
+                    <input type="text" id="username" required autocomplete="username">
+                </div>
+                <div class="form-group" id="rankGroup" style="display: none;">
+                    <label for="rank">Rütbe (İsteğe Bağlı)</label>
+                    <input type="text" id="rank" placeholder="Örn: Er, Onbaşı, vb." autocomplete="organization-title">
+                </div>
+                <button type="submit" class="btn-primary" id="authSubmit">Giriş Yap</button>
+                <button type="button" class="btn-secondary" id="toggleAuth">Hesap Oluştur</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="container">
+        <!-- User Bar -->
+        <div id="userBar" class="user-bar" style="display: none;">
+            <div class="user-info">
+                <div class="user-icon">👤</div>
+                <div>
+                    <div class="user-name" id="displayName"></div>
+                </div>
+            </div>
+            <div class="user-actions">
+                <button class="btn-small" id="historyBtn">Geçmiş</button>
+                <button class="btn-small" id="logoutBtn">Çıkış</button>
+            </div>
+        </div>
+
+        <div class="header">
+            <h1>⚙ SIFIRLAMA</h1>
+            <div class="subtitle">Nişangah Ayar Asistanı</div>
+        </div>
+
+        <div class="step active">
+            <div class="step-header">
+                <div class="step-number">1</div>
+                <div class="step-title">Silah Tipi</div>
+            </div>
+            <label for="weaponType">Silah Modelini Seçin</label>
+            <select id="weaponType">
+                <option value="">-- Silah Seçin --</option>
+                <option value="mpt76">MPT-76 Millî Piyade Tüfeği</option>
+                <option value="type1">Kalaşnikof / Dragunov / PKM (Arpacık Ayarlı)</option>
+                <option value="type2">G3 Piyade Tüfeği (Gez Ayarlı)</option>
+                <option value="type3">M-16 Piyade Tüfeği (Karma Ayar)</option>
+                <option value="type4">MG-3 Makinalı Tüfek (Karma Ayar)</option>
+            </select>
+        </div>
+
+        <div class="step">
+            <div class="step-header">
+                <div class="step-number">2</div>
+                <div class="step-title">Atış Mesafesi</div>
+            </div>
+            <label for="distance">Atış Mesafesi (metre)</label>
+            <input type="number" id="distance" placeholder="Örn: 100" min="25" max="1000" step="25">
+        </div>
+
+        <div class="step">
+            <div class="step-header">
+                <div class="step-number">3</div>
+                <div class="step-title">Hedef Fotoğrafı</div>
+            </div>
+            <label>Hedef Fotoğrafını Yükleyin</label>
+            <input type="file" id="imageInput" accept="image/*" capture="environment">
+            <div class="upload-area" id="uploadArea">
+                <div class="upload-icon">📸</div>
+                <div class="upload-text">Hedef fotoğrafını yüklemek için tıklayın</div>
+            </div>
+            <img id="preview" alt="Hedef Önizleme">
+        </div>
+
+        <button class="analyze-btn" id="analyzeBtn" disabled>
+            ANALİZ ET & SIFIRLAMA HESAPLA
+        </button>
+
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+            <div>Hedef analiz ediliyor...</div>
+        </div>
+
+        <div class="results" id="results">
+            <h2>🎯 SIFIRLAMA TALİMATI</h2>
+            <div id="resultsContent"></div>
+        </div>
+
+        <!-- History Section -->
+        <div class="history-section hidden" id="historySection">
+            <h2>📋 ATIŞ GEÇMİŞİ</h2>
+            <div id="historyContent">
+                <div class="no-history">Henüz kayıtlı atış bulunmuyor</div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // User Management System
+        class UserManager {
+            constructor() {
+                this.currentUser = null;
+                this.init();
+            }
+
+            init() {
+                const savedUser = localStorage.getItem('currentUser');
+                if (savedUser) {
+                    this.currentUser = JSON.parse(savedUser);
+                    this.showUserInterface();
+                } else {
+                    this.showAuthModal();
+                }
+            }
+
+            showAuthModal() {
+                document.getElementById('authModal').classList.remove('hidden');
+            }
+
+            hideAuthModal() {
+                document.getElementById('authModal').classList.add('hidden');
+            }
+
+            showUserInterface() {
+                const displayName = this.currentUser.rank
+                    ? `${this.currentUser.rank} ${this.currentUser.username}`
+                    : this.currentUser.username;
+                document.getElementById('displayName').textContent = displayName;
+                document.getElementById('userBar').style.display = 'flex';
+                this.hideAuthModal();
+            }
+
+            register(username, rank) {
+                const users = this.getUsers();
+                if (users[username]) {
+                    alert('Bu kullanıcı adı zaten mevcut!');
+                    return false;
+                }
+                users[username] = { username, rank, createdAt: Date.now() };
+                localStorage.setItem('users', JSON.stringify(users));
+                this.login(username);
+                return true;
+            }
+
+            login(username) {
+                const users = this.getUsers();
+                if (!users[username]) {
+                    alert('Kullanıcı bulunamadı!');
+                    return false;
+                }
+                this.currentUser = users[username];
+                localStorage.setItem('currentUser', JSON.stringify(this.currentUser));
+                this.showUserInterface();
+                return true;
+            }
+
+            logout() {
+                this.currentUser = null;
+                localStorage.removeItem('currentUser');
+                document.getElementById('userBar').style.display = 'none';
+                this.showAuthModal();
+                document.getElementById('historySection').classList.add('hidden');
+            }
+
+            getUsers() {
+                const users = localStorage.getItem('users');
+                return users ? JSON.parse(users) : {};
+            }
+
+            getCurrentUser() {
+                return this.currentUser;
+            }
+        }
+
+        // Shooting History Manager
+        class HistoryManager {
+            constructor(userManager) {
+                this.userManager = userManager;
+            }
+
+            addRecord(weaponType, distance, verticalImpact, horizontalImpact, adjustments) {
+                const user = this.userManager.getCurrentUser();
+                if (!user) return;
+
+                const history = this.getHistory();
+                const record = {
+                    id: Date.now(),
+                    date: new Date().toLocaleString('tr-TR'),
+                    weaponType,
+                    distance,
+                    verticalImpact,
+                    horizontalImpact,
+                    adjustments
+                };
+
+                if (!history[user.username]) {
+                    history[user.username] = [];
+                }
+                history[user.username].unshift(record);
+
+                // Keep only last 50 records per user
+                if (history[user.username].length > 50) {
+                    history[user.username] = history[user.username].slice(0, 50);
+                }
+
+                localStorage.setItem('shootingHistory', JSON.stringify(history));
+            }
+
+            getHistory() {
+                const history = localStorage.getItem('shootingHistory');
+                return history ? JSON.parse(history) : {};
+            }
+
+            getUserHistory() {
+                const user = this.userManager.getCurrentUser();
+                if (!user) return [];
+                const history = this.getHistory();
+                return history[user.username] || [];
+            }
+
+            deleteRecord(recordId) {
+                const user = this.userManager.getCurrentUser();
+                if (!user) return;
+
+                const history = this.getHistory();
+                if (history[user.username]) {
+                    history[user.username] = history[user.username].filter(r => r.id !== recordId);
+                    localStorage.setItem('shootingHistory', JSON.stringify(history));
+                }
+            }
+
+            displayHistory() {
+                const userHistory = this.getUserHistory();
+                const historyContent = document.getElementById('historyContent');
+
+                if (userHistory.length === 0) {
+                    historyContent.innerHTML = '<div class="no-history">Henüz kayıtlı atış bulunmuyor</div>';
+                    return;
+                }
+
+                const weaponNames = {
+                    'mpt76': 'MPT-76',
+                    'type1': 'Kalaşnikof/Dragunov/PKM',
+                    'type2': 'G3',
+                    'type3': 'M-16',
+                    'type4': 'MG-3'
+                };
+
+                historyContent.innerHTML = userHistory.map(record => `
+                    <div class="history-item">
+                        <button class="btn-delete" onclick="deleteHistoryRecord(${record.id})">Sil</button>
+                        <div class="history-date">${record.date}</div>
+                        <div class="history-details">
+                            <div class="history-detail"><strong>Silah:</strong> ${weaponNames[record.weaponType] || record.weaponType}</div>
+                            <div class="history-detail"><strong>Mesafe:</strong> ${record.distance}m</div>
+                            <div class="history-detail"><strong>Dikey Sapma:</strong> ${record.verticalImpact > 0 ? '+' : ''}${record.verticalImpact} cm</div>
+                            <div class="history-detail"><strong>Yatay Sapma:</strong> ${record.horizontalImpact > 0 ? '+' : ''}${record.horizontalImpact} cm</div>
+                        </div>
+                    </div>
+                `).join('');
+            }
+        }
+
+        // Initialize managers
+        const userManager = new UserManager();
+        const historyManager = new HistoryManager(userManager);
+
+        // PWA Service Worker Registration
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('sw.js')
+                    .then(reg => console.log('Service Worker registered'))
+                    .catch(err => console.log('Service Worker registration failed'));
+            });
+        }
+
+        // Install Prompt Handler
+        let deferredPrompt;
+        const installPrompt = document.getElementById('installPrompt');
+        const installButton = document.getElementById('installButton');
+        const dismissButton = document.getElementById('dismissButton');
+
+        // Show install prompt on page load
+        window.addEventListener('load', () => {
+            // Check if user has previously dismissed the prompt
+            const dismissed = localStorage.getItem('installPromptDismissed');
+            const dismissedTime = localStorage.getItem('installPromptDismissedTime');
+
+            // Show prompt if never dismissed or if 7 days have passed
+            if (!dismissed || (dismissedTime && Date.now() - parseInt(dismissedTime) > 7 * 24 * 60 * 60 * 1000)) {
+                // Show the install prompt after a short delay
+                setTimeout(() => {
+                    installPrompt.classList.remove('hidden');
+                    setTimeout(() => {
+                        installPrompt.classList.add('show');
+                    }, 100);
+                }, 2000); // 2 seconds delay
+            }
+        });
+
+        // Catch the beforeinstallprompt event
+        window.addEventListener('beforeinstallprompt', (e) => {
+            // Prevent the mini-infobar from appearing on mobile
+            e.preventDefault();
+            // Save the event so it can be triggered later
+            deferredPrompt = e;
+        });
+
+        // Install button click handler
+        installButton.addEventListener('click', async () => {
+            if (!deferredPrompt) {
+                return;
+            }
+
+            // Show the install prompt
+            deferredPrompt.prompt();
+
+            // Wait for the user to respond to the prompt
+            const { outcome } = await deferredPrompt.userChoice;
+
+            console.log(`User response to the install prompt: ${outcome}`);
+
+            // Clear the deferredPrompt
+            deferredPrompt = null;
+
+            // Hide the install prompt
+            hideInstallPrompt();
+        });
+
+        // Dismiss button click handler
+        dismissButton.addEventListener('click', () => {
+            localStorage.setItem('installPromptDismissed', 'true');
+            localStorage.setItem('installPromptDismissedTime', Date.now().toString());
+            hideInstallPrompt();
+        });
+
+        // Function to hide install prompt
+        function hideInstallPrompt() {
+            installPrompt.classList.remove('show');
+            setTimeout(() => {
+                installPrompt.classList.add('hidden');
+            }, 400);
+        }
+
+        // Track when app is installed
+        window.addEventListener('appinstalled', () => {
+            console.log('PWA was installed');
+            hideInstallPrompt();
+            localStorage.setItem('installPromptDismissed', 'true');
+        });
+
+        // iOS viewport height fix
+        function setViewportHeight() {
+            let vh = window.innerHeight * 0.01;
+            document.documentElement.style.setProperty('--vh', `${vh}px`);
+        }
+        
+        setViewportHeight();
+        window.addEventListener('resize', setViewportHeight);
+        window.addEventListener('orientationchange', setViewportHeight);
+
+        const weaponType = document.getElementById('weaponType');
+        const distance = document.getElementById('distance');
+        const imageInput = document.getElementById('imageInput');
+        const uploadArea = document.getElementById('uploadArea');
+        const preview = document.getElementById('preview');
+        const analyzeBtn = document.getElementById('analyzeBtn');
+        const loading = document.getElementById('loading');
+        const results = document.getElementById('results');
+        const resultsContent = document.getElementById('resultsContent');
+
+        let selectedImage = null;
+
+        // Upload area click
+        uploadArea.addEventListener('click', () => imageInput.click());
+
+        // Image preview
+        imageInput.addEventListener('change', (e) => {
+            const file = e.target.files[0];
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = (e) => {
+                    preview.src = e.target.result;
+                    preview.classList.add('show');
+                    uploadArea.classList.add('has-image');
+                    uploadArea.querySelector('.upload-icon').textContent = '✓';
+                    uploadArea.querySelector('.upload-text').textContent = 'Hedef yüklendi - Değiştirmek için tıklayın';
+                    selectedImage = e.target.result;
+                    checkFormComplete();
+                };
+                reader.readAsDataURL(file);
+            }
+        });
+
+        // Check if form is complete
+        function checkFormComplete() {
+            if (weaponType.value && distance.value && selectedImage) {
+                analyzeBtn.disabled = false;
+            } else {
+                analyzeBtn.disabled = true;
+            }
+        }
+
+        weaponType.addEventListener('change', checkFormComplete);
+        distance.addEventListener('input', checkFormComplete);
+
+        // Auth Modal Controls
+        let isRegisterMode = false;
+        const authForm = document.getElementById('authForm');
+        const authTitle = document.getElementById('authTitle');
+        const authSubmit = document.getElementById('authSubmit');
+        const toggleAuth = document.getElementById('toggleAuth');
+        const rankGroup = document.getElementById('rankGroup');
+        const usernameInput = document.getElementById('username');
+        const rankInput = document.getElementById('rank');
+
+        toggleAuth.addEventListener('click', () => {
+            isRegisterMode = !isRegisterMode;
+            if (isRegisterMode) {
+                authTitle.textContent = 'Hesap Oluştur';
+                authSubmit.textContent = 'Kayıt Ol';
+                toggleAuth.textContent = 'Giriş Yap';
+                rankGroup.style.display = 'block';
+            } else {
+                authTitle.textContent = 'Giriş Yap';
+                authSubmit.textContent = 'Giriş Yap';
+                toggleAuth.textContent = 'Hesap Oluştur';
+                rankGroup.style.display = 'none';
+            }
+        });
+
+        authForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const username = usernameInput.value.trim();
+            const rank = rankInput.value.trim();
+
+            if (!username) {
+                alert('Lütfen kullanıcı adı girin!');
+                return;
+            }
+
+            if (isRegisterMode) {
+                userManager.register(username, rank);
+            } else {
+                userManager.login(username);
+            }
+
+            usernameInput.value = '';
+            rankInput.value = '';
+        });
+
+        // Logout button
+        document.getElementById('logoutBtn').addEventListener('click', () => {
+            if (confirm('Çıkış yapmak istediğinizden emin misiniz?')) {
+                userManager.logout();
+            }
+        });
+
+        // History button
+        document.getElementById('historyBtn').addEventListener('click', () => {
+            const historySection = document.getElementById('historySection');
+            if (historySection.classList.contains('hidden')) {
+                historyManager.displayHistory();
+                historySection.classList.remove('hidden');
+                historySection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            } else {
+                historySection.classList.add('hidden');
+            }
+        });
+
+        // Delete history record (global function)
+        function deleteHistoryRecord(recordId) {
+            if (confirm('Bu kaydı silmek istediğinizden emin misiniz?')) {
+                historyManager.deleteRecord(recordId);
+                historyManager.displayHistory();
+            }
+        }
+
+        // Make it globally accessible
+        window.deleteHistoryRecord = deleteHistoryRecord;
+
+        // Analyze button
+        analyzeBtn.addEventListener('click', async () => {
+            results.classList.remove('show');
+            loading.classList.add('show');
+
+            // Simulate analysis delay
+            await new Promise(resolve => setTimeout(resolve, 2000));
+
+            // Generate results based on weapon type
+            const weaponTypeValue = weaponType.value;
+            const distanceValue = distance.value;
+
+            // Simulate impact detection
+            const impacts = simulateImpactDetection();
+
+            let instructions = generateZeroingInstructions(weaponTypeValue, distanceValue, impacts);
+
+            // Save to history
+            historyManager.addRecord(
+                weaponTypeValue,
+                distanceValue,
+                impacts.vertical,
+                impacts.horizontal,
+                { vertical: '', horizontal: '' }
+            );
+
+            resultsContent.innerHTML = instructions;
+            loading.classList.remove('show');
+            results.classList.add('show');
+            results.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        });
+
+        function generateZeroingInstructions(type, dist, impacts) {
+            
+            let weaponName = '';
+            let verticalAdjustment = '';
+            let horizontalAdjustment = '';
+            
+            switch(type) {
+                case 'mpt76':
+                    weaponName = 'MPT-76 Millî Piyade Tüfeği';
+                    verticalAdjustment = getAdjustmentMPT76(impacts.vertical);
+                    horizontalAdjustment = getAdjustmentMPT76Horizontal(impacts.horizontal);
+                    break;
+                case 'type1':
+                    weaponName = 'Kalaşnikof / Dragunov / PKM';
+                    verticalAdjustment = getAdjustmentType1(impacts.vertical, 'dikey');
+                    horizontalAdjustment = getAdjustmentType1(impacts.horizontal, 'yatay');
+                    break;
+                case 'type2':
+                    weaponName = 'G3 Piyade Tüfeği';
+                    verticalAdjustment = getAdjustmentType2(impacts.vertical, 'dikey');
+                    horizontalAdjustment = getAdjustmentType2(impacts.horizontal, 'yatay');
+                    break;
+                case 'type3':
+                    weaponName = 'M-16 Piyade Tüfeği';
+                    verticalAdjustment = getAdjustmentType3(impacts.vertical);
+                    horizontalAdjustment = getAdjustmentType3Horizontal(impacts.horizontal);
+                    break;
+                case 'type4':
+                    weaponName = 'MG-3 Makinalı Tüfek';
+                    verticalAdjustment = getAdjustmentType4(impacts.vertical);
+                    horizontalAdjustment = getAdjustmentType4Horizontal(impacts.horizontal);
+                    break;
+            }
+            
+            let extraInfo = '';
+            if (type === 'mpt76') {
+                const clickValue = dist === '25' ? '1 cm' : dist === '100' ? '1 cm' : 
+                                   dist === '200' ? '2 cm' : dist === '300' ? '3 cm' :
+                                   dist === '400' ? '4 cm' : dist === '500' ? '5 cm' : '6 cm';
+                extraInfo = `
+                <div class="result-item">
+                    <div class="result-label">📊 ÇIT DEĞER BİLGİSİ</div>
+                    <div class="result-value">
+                        ${dist} metre mesafede: 1 çıt = ${clickValue}<br>
+                        <small style="color: var(--text-dim);">
+                        • Yükseliş ayarı: Arpacıktan yapılır<br>
+                        • Rüzgar düzeltmesi: Gez tamburundan yapılır<br>
+                        • Muharebe nişangâhı: 300 metre (Gez mesafe ayarı "3")
+                        </small>
+                    </div>
+                </div>
+                `;
+            }
+            
+            return `
+                <div class="result-item">
+                    <div class="result-label">Silah Tipi</div>
+                    <div class="result-value">${weaponName}</div>
+                </div>
+                <div class="result-item">
+                    <div class="result-label">Atış Mesafesi</div>
+                    <div class="result-value">${dist} metre</div>
+                </div>
+                <div class="result-item">
+                    <div class="result-label">Tespit Edilen Sapma</div>
+                    <div class="result-value">
+                        Dikey: ${impacts.vertical > 0 ? 'Yukarıda' : 'Aşağıda'} (${Math.abs(impacts.vertical)} cm)<br>
+                        Yatay: ${impacts.horizontal > 0 ? 'Sağda' : 'Solda'} (${Math.abs(impacts.horizontal)} cm)
+                    </div>
+                </div>
+                <div class="result-item">
+                    <div class="result-label">🔧 Dikey Ayar (Yükseliş)</div>
+                    <div class="result-value">${verticalAdjustment}</div>
+                </div>
+                <div class="result-item">
+                    <div class="result-label">🔧 Yatay Ayar (Yan)</div>
+                    <div class="result-value">${horizontalAdjustment}</div>
+                </div>
+                ${extraInfo}
+                <div class="warning-box">
+                    <strong>⚠ UYARI</strong>
+                    ${type === 'mpt76' ? 
+                        'MPT-76 sıfırlama öncesi gez mesafe ayarını "3" (muharebe nişangâhı - 300m) konumuna getirin. Sıfırlama sonrası konumlama yüksüğünü ayarlayın ve çıt vidalarını sabitleyin. ' : ''}
+                    Sıfırlama işlemi sonrası mutlaka test atışı yaparak kontrol ediniz. 
+                    Ayarları kademeli olarak yapınız ve her ayar sonrası 3-5 atış ile kontrol ediniz.
+                </div>
+            `;
+        }
+
+        function simulateImpactDetection() {
+            // Simulated random impact for demo
+            return {
+                vertical: Math.floor(Math.random() * 20) - 10, // -10 to +10 cm
+                horizontal: Math.floor(Math.random() * 20) - 10 // -10 to +10 cm
+            };
+        }
+
+        // MPT-76: Vertical on front sight (arpacık), horizontal on rear sight (gez tamburu)
+        function getAdjustmentMPT76(value) {
+            if (value === 0) return 'Ayar gerekmiyor';
+            const clicks = Math.abs(value);
+            if (value > 0) {
+                // Vuruşlar yukarıda - arpacığı aşağı indirmek için SAAT YÖNÜNDE çevir
+                return `Arpacık ayarlama aparatı ile arpacığı SAAT YÖNÜNDE ${clicks} çıt çevirin (Arpacık AŞAĞI indirilecek)`;
+            } else {
+                // Vuruşlar aşağıda - arpacığı yukarı kaldırmak için SAAT YÖNÜNün TERSİNE çevir
+                return `Arpacık ayarlama aparatı ile arpacığı SAAT YÖNÜNün TERSİNE ${clicks} çıt çevirin (Arpacık YUKARI kaldırılacak)`;
+            }
+        }
+
+        function getAdjustmentMPT76Horizontal(value) {
+            if (value === 0) return 'Ayar gerekmiyor';
+            const clicks = Math.abs(value);
+            if (value > 0) {
+                // Vuruşlar sağda - gezi SOLA kaydırmak için SAAT YÖNÜNün TERSİNE çevir
+                return `Gez tamburunu SOL OK yönünde (SAAT YÖNÜNün TERSİNE) ${clicks} çıt çevirin`;
+            } else {
+                // Vuruşlar solda - gezi SAĞA kaydırmak için SAAT YÖNÜNDE çevir
+                return `Gez tamburunu SAĞ OK yönünde (SAAT YÖNÜNDE) ${clicks} çıt çevirin`;
+            }
+        }
+
+        // Type 1: Both adjustments on front sight (arpacık)
+        function getAdjustmentType1(value, direction) {
+            if (value === 0) return 'Ayar gerekmiyor';
+            const dir = direction === 'dikey' 
+                ? (value > 0 ? 'YUKARI' : 'AŞAĞI')
+                : (value > 0 ? 'SAĞA' : 'SOLA');
+            return `Arpacığı ${dir} doğru hareket ettirin (${Math.abs(value)} kademe)`;
+        }
+
+        // Type 2: Both adjustments on rear sight (gez)
+        function getAdjustmentType2(value, direction) {
+            if (value === 0) return 'Ayar gerekmiyor';
+            const dir = direction === 'dikey' 
+                ? (value > 0 ? 'AŞAĞI' : 'YUKARI')
+                : (value > 0 ? 'SOLA' : 'SAĞA');
+            return `Gezi ${dir} doğru hareket ettirin (${Math.abs(value)} kademe)`;
+        }
+
+        // Type 3: Vertical on front sight, horizontal on rear sight
+        function getAdjustmentType3(value) {
+            if (value === 0) return 'Ayar gerekmiyor';
+            const dir = value > 0 ? 'YUKARI' : 'AŞAĞI';
+            return `Arpacığı ${dir} doğru hareket ettirin (${Math.abs(value)} kademe)`;
+        }
+
+        function getAdjustmentType3Horizontal(value) {
+            if (value === 0) return 'Ayar gerekmiyor';
+            const dir = value > 0 ? 'SOLA' : 'SAĞA';
+            return `Gezi ${dir} doğru hareket ettirin (${Math.abs(value)} kademe)`;
+        }
+
+        // Type 4: Vertical on rear sight, horizontal on front sight
+        function getAdjustmentType4(value) {
+            if (value === 0) return 'Ayar gerekmiyor';
+            const dir = value > 0 ? 'AŞAĞI' : 'YUKARI';
+            return `Gezi ${dir} doğru hareket ettirin (${Math.abs(value)} kademe)`;
+        }
+
+        function getAdjustmentType4Horizontal(value) {
+            if (value === 0) return 'Ayar gerekmiyor';
+            const dir = value > 0 ? 'SAĞA' : 'SOLA';
+            return `Arpacığı ${dir} doğru hareket ettirin (${Math.abs(value)} kademe)`;
+        }
+    </script>
+</body>
+</html>
