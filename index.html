@@ -847,6 +847,96 @@
             border-color: #ff6b6b;
         }
 
+        .history-owner {
+            background: linear-gradient(135deg, rgba(124, 179, 66, 0.3), rgba(124, 179, 66, 0.1));
+            padding: 8px 12px;
+            border-radius: 4px;
+            margin-bottom: 12px;
+            font-weight: 600;
+            color: var(--accent-bright);
+            border-left: 3px solid var(--accent);
+            font-size: 0.9rem;
+        }
+
+        /* Admin Panel Styles */
+        .user-card {
+            background: rgba(10, 20, 9, 0.6);
+            border-left: 4px solid var(--accent);
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 4px;
+        }
+
+        .user-card.admin-user {
+            border-left-color: #ffd700;
+        }
+
+        .user-card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        .user-title {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: var(--accent-bright);
+        }
+
+        .admin-badge {
+            background: #ffd700;
+            color: var(--dark);
+            padding: 3px 8px;
+            border-radius: 3px;
+            font-size: 0.7rem;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .user-info-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 8px;
+            margin-bottom: 10px;
+            font-size: 0.85rem;
+        }
+
+        .user-info-item {
+            color: var(--text-dim);
+        }
+
+        .user-info-item strong {
+            color: var(--text);
+        }
+
+        .user-stats {
+            background: rgba(45, 74, 45, 0.3);
+            padding: 10px;
+            border-radius: 4px;
+            margin-top: 10px;
+        }
+
+        .user-stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            text-align: center;
+        }
+
+        .stat-item {
+            font-size: 0.75rem;
+            color: var(--text-dim);
+        }
+
+        .stat-value {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--accent-bright);
+            display: block;
+        }
+
         /* iOS specific fixes */
         @supports (-webkit-touch-callout: none) {
             body {
@@ -901,6 +991,10 @@
                     <label for="username">Kullanıcı Adı</label>
                     <input type="text" id="username" required autocomplete="username">
                 </div>
+                <div class="form-group">
+                    <label for="password">Şifre</label>
+                    <input type="password" id="password" required autocomplete="current-password">
+                </div>
                 <div class="form-group" id="rankGroup" style="display: none;">
                     <label for="rank">Rütbe (İsteğe Bağlı)</label>
                     <input type="text" id="rank" placeholder="Örn: Er, Onbaşı, vb." autocomplete="organization-title">
@@ -922,6 +1016,7 @@
             </div>
             <div class="user-actions">
                 <button class="btn-small" id="historyBtn">Geçmiş</button>
+                <button class="btn-small" id="adminBtn" style="display: none;">Admin</button>
                 <button class="btn-small" id="logoutBtn">Çıkış</button>
             </div>
         </div>
@@ -995,6 +1090,18 @@
                 <div class="no-history">Henüz kayıtlı atış bulunmuyor</div>
             </div>
         </div>
+
+        <!-- Admin Panel -->
+        <div class="history-overlay" id="adminOverlay"></div>
+        <div class="history-section" id="adminPanel">
+            <div class="history-header">
+                <h2>👑 ADMİN PANELİ</h2>
+                <button class="close-history" id="closeAdmin">×</button>
+            </div>
+            <div id="adminContent">
+                <div class="no-history">Yükleniyor...</div>
+            </div>
+        </div>
     </div>
 
     <script>
@@ -1006,12 +1113,29 @@
             }
 
             init() {
+                // Create default admin user if not exists
+                this.createDefaultAdmin();
+
                 const savedUser = localStorage.getItem('currentUser');
                 if (savedUser) {
                     this.currentUser = JSON.parse(savedUser);
                     this.showUserInterface();
                 } else {
                     this.showAuthModal();
+                }
+            }
+
+            createDefaultAdmin() {
+                const users = this.getUsers();
+                if (!users['admin']) {
+                    users['admin'] = {
+                        username: 'admin',
+                        password: 'admin123',
+                        rank: 'Yönetici',
+                        isAdmin: true,
+                        createdAt: Date.now()
+                    };
+                    localStorage.setItem('users', JSON.stringify(users));
                 }
             }
 
@@ -1032,22 +1156,32 @@
                 this.hideAuthModal();
             }
 
-            register(username, rank) {
+            register(username, rank, password) {
                 const users = this.getUsers();
                 if (users[username]) {
                     alert('Bu kullanıcı adı zaten mevcut!');
                     return false;
                 }
-                users[username] = { username, rank, createdAt: Date.now() };
+                users[username] = {
+                    username,
+                    rank,
+                    password,
+                    isAdmin: false,
+                    createdAt: Date.now()
+                };
                 localStorage.setItem('users', JSON.stringify(users));
-                this.login(username);
+                this.login(username, password);
                 return true;
             }
 
-            login(username) {
+            login(username, password) {
                 const users = this.getUsers();
                 if (!users[username]) {
                     alert('Kullanıcı bulunamadı!');
+                    return false;
+                }
+                if (users[username].password !== password) {
+                    alert('Şifre yanlış!');
                     return false;
                 }
                 this.currentUser = users[username];
@@ -1140,37 +1274,91 @@
             }
 
             displayHistory() {
-                const userHistory = this.getUserHistory();
+                const user = this.userManager.getCurrentUser();
                 const historyContent = document.getElementById('historyContent');
+                const historyTitle = document.querySelector('.history-header h2');
 
-                if (userHistory.length === 0) {
-                    historyContent.innerHTML = '<div class="no-history">Henüz kayıtlı atış bulunmuyor</div>';
-                    return;
-                }
+                // Admin tüm kullanıcıların geçmişini görür
+                if (user && user.isAdmin) {
+                    historyTitle.textContent = '👑 TÜM ATIŞLAR (Admin)';
+                    const allHistory = this.getHistory();
+                    let allRecords = [];
 
-                const weaponNames = {
-                    'mpt76': 'MPT-76',
-                    'type1': 'Kalaşnikof/Dragunov/PKM',
-                    'type2': 'G3',
-                    'type3': 'M-16',
-                    'type4': 'MG-3'
-                };
+                    // Tüm kullanıcıların kayıtlarını topla
+                    Object.keys(allHistory).forEach(username => {
+                        allHistory[username].forEach(record => {
+                            allRecords.push({
+                                ...record,
+                                owner: username
+                            });
+                        });
+                    });
 
-                historyContent.innerHTML = userHistory.map(record => `
-                    <div class="history-item">
-                        <button class="btn-delete" onclick="deleteHistoryRecord(${record.id})">Sil</button>
-                        ${record.image ?
-                            `<img src="${record.image}" alt="Hedef Fotoğrafı" class="history-image" onclick="window.open('${record.image}', '_blank')">` :
-                            '<div class="no-image">📷 Fotoğraf Yok</div>'}
-                        <div class="history-date">${record.date}</div>
-                        <div class="history-details">
-                            <div class="history-detail"><strong>Silah:</strong> ${weaponNames[record.weaponType] || record.weaponType}</div>
-                            <div class="history-detail"><strong>Mesafe:</strong> ${record.distance}m</div>
-                            <div class="history-detail"><strong>Dikey Sapma:</strong> ${record.verticalImpact > 0 ? '+' : ''}${record.verticalImpact} cm</div>
-                            <div class="history-detail"><strong>Yatay Sapma:</strong> ${record.horizontalImpact > 0 ? '+' : ''}${record.horizontalImpact} cm</div>
+                    // Tarihe göre sırala (en yeni önce)
+                    allRecords.sort((a, b) => b.id - a.id);
+
+                    if (allRecords.length === 0) {
+                        historyContent.innerHTML = '<div class="no-history">Henüz kayıtlı atış bulunmuyor</div>';
+                        return;
+                    }
+
+                    const weaponNames = {
+                        'mpt76': 'MPT-76',
+                        'type1': 'Kalaşnikof/Dragunov/PKM',
+                        'type2': 'G3',
+                        'type3': 'M-16',
+                        'type4': 'MG-3'
+                    };
+
+                    historyContent.innerHTML = allRecords.map(record => `
+                        <div class="history-item">
+                            <div class="history-owner">👤 ${record.owner}</div>
+                            ${record.image ?
+                                `<img src="${record.image}" alt="Hedef Fotoğrafı" class="history-image" onclick="window.open('${record.image}', '_blank')">` :
+                                '<div class="no-image">📷 Fotoğraf Yok</div>'}
+                            <div class="history-date">${record.date}</div>
+                            <div class="history-details">
+                                <div class="history-detail"><strong>Silah:</strong> ${weaponNames[record.weaponType] || record.weaponType}</div>
+                                <div class="history-detail"><strong>Mesafe:</strong> ${record.distance}m</div>
+                                <div class="history-detail"><strong>Dikey Sapma:</strong> ${record.verticalImpact > 0 ? '+' : ''}${record.verticalImpact} cm</div>
+                                <div class="history-detail"><strong>Yatay Sapma:</strong> ${record.horizontalImpact > 0 ? '+' : ''}${record.horizontalImpact} cm</div>
+                            </div>
                         </div>
-                    </div>
-                `).join('');
+                    `).join('');
+                } else {
+                    // Normal kullanıcılar sadece kendi geçmişini görür
+                    historyTitle.textContent = '📊 ATIŞ GEÇMİŞİ';
+                    const userHistory = this.getUserHistory();
+
+                    if (userHistory.length === 0) {
+                        historyContent.innerHTML = '<div class="no-history">Henüz kayıtlı atış bulunmuyor</div>';
+                        return;
+                    }
+
+                    const weaponNames = {
+                        'mpt76': 'MPT-76',
+                        'type1': 'Kalaşnikof/Dragunov/PKM',
+                        'type2': 'G3',
+                        'type3': 'M-16',
+                        'type4': 'MG-3'
+                    };
+
+                    historyContent.innerHTML = userHistory.map(record => `
+                        <div class="history-item">
+                            <button class="btn-delete" onclick="deleteHistoryRecord(${record.id})">Sil</button>
+                            ${record.image ?
+                                `<img src="${record.image}" alt="Hedef Fotoğrafı" class="history-image" onclick="window.open('${record.image}', '_blank')">` :
+                                '<div class="no-image">📷 Fotoğraf Yok</div>'}
+                            <div class="history-date">${record.date}</div>
+                            <div class="history-details">
+                                <div class="history-detail"><strong>Silah:</strong> ${weaponNames[record.weaponType] || record.weaponType}</div>
+                                <div class="history-detail"><strong>Mesafe:</strong> ${record.distance}m</div>
+                                <div class="history-detail"><strong>Dikey Sapma:</strong> ${record.verticalImpact > 0 ? '+' : ''}${record.verticalImpact} cm</div>
+                                <div class="history-detail"><strong>Yatay Sapma:</strong> ${record.horizontalImpact > 0 ? '+' : ''}${record.horizontalImpact} cm</div>
+                            </div>
+                        </div>
+                    `).join('');
+                }
             }
         }
 
@@ -1340,11 +1528,16 @@
                 toggleAuth.textContent = 'Hesap Oluştur';
                 rankGroup.style.display = 'none';
             }
+            // Clear form fields when switching modes
+            usernameInput.value = '';
+            rankInput.value = '';
+            document.getElementById('password').value = '';
         });
 
         authForm.addEventListener('submit', (e) => {
             e.preventDefault();
             const username = usernameInput.value.trim();
+            const password = document.getElementById('password').value;
             const rank = rankInput.value.trim();
 
             if (!username) {
@@ -1352,14 +1545,24 @@
                 return;
             }
 
+            if (!password) {
+                alert('Lütfen şifre girin!');
+                return;
+            }
+
             if (isRegisterMode) {
-                userManager.register(username, rank);
+                if (!rank) {
+                    alert('Lütfen rütbe girin!');
+                    return;
+                }
+                userManager.register(username, rank, password);
             } else {
-                userManager.login(username);
+                userManager.login(username, password);
             }
 
             usernameInput.value = '';
             rankInput.value = '';
+            document.getElementById('password').value = '';
         });
 
         // Logout button
