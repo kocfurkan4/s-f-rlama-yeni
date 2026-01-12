@@ -1,0 +1,22 @@
+# Node modules
+node_modules/
+
+# Environment variables (local development)
+.env
+.env.local
+.env*.local
+
+# Vercel
+.vercel
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor directories
+.vscode/
+.idea/
+
+# Capacitor
+android/
+ios/
